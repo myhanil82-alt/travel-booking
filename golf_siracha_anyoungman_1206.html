@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>태국 시라차 골프 확정서 - 안영만님 일행</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+<style>
+:root{
+  --fairway:#1F6F3E;
+  --fairway-dark:#113A21;
+  --fairway-bg:#EAF4ED;
+  --sunset:#E07B39;
+  --sunset-bg:#FDF0E6;
+  --gold:#D4A631;
+  --gold-bg:#FBF4E1;
+  --sky-top:#EAF3EC;
+  --sky-bottom:#F6FAF6;
+  --text-main:#1C2A20;
+  --text-sub:#5A6B5E;
+  --text-muted:#8BA091;
+  --border:#DCEBE0;
+  --shadow:0 4px 20px rgba(31,111,62,0.10);
+  --max-w:680px;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:'Pretendard',sans-serif;background:linear-gradient(180deg,var(--sky-top) 0%, var(--sky-bottom) 45%, #FAFCFA 100%);color:var(--text-main);font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased;}
+a{text-decoration:none;color:inherit;}
+img{max-width:100%;display:block;}
+
+.top-bar{width:100%;background:rgba(17,58,33,0.92);backdrop-filter:blur(6px);padding:10px 20px;}
+.top-bar-inner{max-width:var(--max-w);margin:0 auto;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;}
+.agent-info{color:#EAF4ED;font-size:15px;font-weight:500;}
+.agent-info b{color:#fff;}
+.top-btns{display:flex;gap:8px;}
+.top-btn{font-size:14.5px;font-weight:600;padding:6px 12px;border-radius:20px;background:rgba(255,255,255,0.15);color:#fff;transition:transform .15s ease-out, background .2s;}
+.top-btn:hover{background:rgba(255,255,255,0.28);}
+.top-btn:active{transform:scale(0.97);}
+.top-btn.kakao{background:#FEE500;color:#391B1B;}
+
+.header{width:100%;padding:28px 16px 24px;}
+.header-inner{max-width:var(--max-w);margin:0 auto;text-align:center;position:relative;z-index:1;border-radius:24px;overflow:hidden;padding:48px 24px 40px;
+  background:
+    radial-gradient(circle at 25% 20%, rgba(31,111,62,0.32), transparent 55%),
+    radial-gradient(circle at 80% 80%, rgba(224,123,57,0.22), transparent 50%),
+    linear-gradient(160deg,#0B2415 0%, #113A21 55%, #184F2C 100%);
+  box-shadow:0 12px 32px rgba(11,36,21,0.28);}
+.header-tag{display:inline-block;font-size:14px;font-weight:700;letter-spacing:2.5px;color:var(--gold);border:1px solid rgba(212,166,49,0.5);padding:6px 16px;border-radius:20px;margin-bottom:18px;}
+.header-title{font-size:28px;font-weight:800;color:#fff;margin-bottom:10px;letter-spacing:-0.5px;text-shadow:0 2px 12px rgba(0,0,0,0.4);}
+.header-subtitle{font-size:16px;color:rgba(255,255,255,0.85);font-weight:500;margin-bottom:28px;letter-spacing:0.5px;}
+.header-names{font-size:22px;font-weight:700;color:#fff;background:rgba(255,255,255,0.1);display:inline-block;padding:10px 24px;border-radius:14px;margin-bottom:22px;}
+.header-cta{display:inline-flex;align-items:center;gap:8px;background:var(--fairway);color:#fff;font-weight:700;font-size:17px;padding:13px 26px;border-radius:12px;box-shadow:0 8px 20px rgba(31,111,62,0.4);transition:transform .2s ease-out, box-shadow .2s;}
+.header-cta:hover{transform:translateY(-2px) scale(1.02);}
+.header-cta:active{transform:scale(0.97);}
+
+.trip-band{width:100%;background:linear-gradient(90deg,var(--sunset),#EFA873);}
+.trip-band-inner{max-width:var(--max-w);margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);text-align:center;padding:20px 16px;}
+.trip-item .label{font-size:13px;color:rgba(255,255,255,0.9);font-weight:600;margin-bottom:4px;}
+.trip-item .value{font-size:16px;color:#fff;font-weight:800;}
+
+.container{max-width:var(--max-w);margin:0 auto;padding:36px 20px 60px;}
+.section{margin-bottom:36px;opacity:0;transform:translateY(16px);transition:opacity .5s ease-out, transform .5s ease-out;}
+.section.visible{opacity:1;transform:translateY(0);}
+.section-head{display:flex;align-items:center;gap:10px;margin-bottom:16px;}
+.section-num{width:30px;height:30px;border-radius:50%;background:var(--fairway-dark);color:#fff;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:800;flex-shrink:0;}
+.section-title{font-size:20px;font-weight:800;color:var(--text-main);}
+
+.product-link-box{display:flex;justify-content:space-between;align-items:center;background:var(--fairway-bg);border:1px solid var(--fairway);border-radius:14px;padding:16px 18px;font-weight:700;color:var(--fairway-dark);margin-bottom:14px;transition:transform .15s ease-out, background .2s;}
+.product-link-box:hover{background:#DFEEE4;transform:scale(1.01);}
+.product-link-box:active{transform:scale(0.98);}
+.product-link-box span.arrow{font-size:20px;}
+
+.alert{border-radius:12px;padding:14px 16px;font-size:16px;line-height:1.7;margin-top:12px;}
+.alert-fairway{background:var(--fairway-bg);border:1px solid var(--fairway);color:#113A21;}
+.alert-sunset{background:var(--sunset-bg);border:1px solid var(--sunset);color:#9C4F1E;}
+.alert-gold{background:var(--gold-bg);border:1px solid var(--gold);color:#7A5E0E;}
+
+.flight-card{border-radius:16px;overflow:hidden;border:1px solid var(--border);box-shadow:var(--shadow);margin-bottom:14px;}
+.flight-header{background:linear-gradient(120deg,#0B2415,#113A21);color:#fff;padding:12px 18px;display:flex;justify-content:space-between;align-items:center;font-size:15px;font-weight:700;}
+.flight-header .code{color:var(--gold);}
+.flight-body{background:#fff;padding:20px 18px;}
+.flight-route{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px;}
+.flight-route .airport{text-align:center;}
+.flight-route .airport .code{font-size:28px;font-weight:800;color:var(--text-main);}
+.flight-route .airport .city{font-size:14px;color:var(--text-sub);margin-top:2px;}
+.flight-route .mid{flex:1;text-align:center;padding:0 12px;}
+.flight-route .mid .time{font-size:14px;color:var(--text-muted);}
+.flight-route .mid .line{height:2px;background:var(--border);position:relative;margin-top:6px;}
+.flight-route .mid .line::after{content:"✈";position:absolute;top:-9px;left:50%;transform:translateX(-50%);font-size:16px;}
+.flight-badges{display:flex;flex-wrap:wrap;gap:8px;}
+.badge{font-size:14px;font-weight:600;color:var(--text-sub);background:#F0F7F2;border:1px solid var(--border);padding:5px 10px;border-radius:8px;}
+
+.baggage-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.baggage-card{background:#fff;border:1px solid var(--border);border-radius:14px;padding:16px;box-shadow:var(--shadow);}
+.baggage-card .icon{font-size:24px;margin-bottom:6px;}
+.baggage-card .title{font-size:15px;font-weight:700;color:var(--text-sub);margin-bottom:4px;}
+.baggage-card .amount{font-size:17px;font-weight:800;color:var(--fairway-dark);}
+.baggage-card .desc{font-size:13px;color:var(--text-muted);margin-top:4px;line-height:1.5;}
+
+.meeting-box{border:1.5px solid var(--sunset);border-radius:16px;background:var(--sunset-bg);padding:22px;}
+.meeting-row{display:flex;justify-content:space-between;font-size:16px;padding:9px 0;border-bottom:1px dashed rgba(156,79,30,0.2);gap:10px;}
+.meeting-row:last-child{border-bottom:none;}
+.meeting-row .label{color:var(--text-sub);flex-shrink:0;}
+.meeting-row .val{font-weight:700;color:#9C4F1E;text-align:right;}
+
+.round-card{border:2px solid var(--fairway);border-radius:16px;overflow:hidden;margin-bottom:12px;box-shadow:var(--shadow);}
+.round-header{background:linear-gradient(120deg,var(--fairway),#2E8A52);color:#fff;padding:10px 18px;font-size:15px;font-weight:700;display:flex;justify-content:space-between;align-items:center;}
+.round-body{background:#fff;padding:14px 18px;font-size:15.5px;color:var(--text-sub);line-height:1.8;}
+.round-body b{color:var(--fairway-dark);}
+
+.hotel-card{border:2px solid var(--fairway);border-radius:18px;overflow:hidden;box-shadow:var(--shadow);}
+.hotel-header{background:linear-gradient(120deg,var(--fairway),#2E8A52);color:#fff;padding:10px 18px;font-size:14.5px;font-weight:700;}
+.hotel-body{background:#fff;padding:16px 18px;}
+.hotel-name{font-size:19px;font-weight:800;color:var(--text-main);}
+.hotel-note{font-size:14.5px;color:var(--text-sub);margin-top:6px;}
+
+.cost-card{background:#fff;border:1px solid var(--border);border-radius:14px;padding:16px 18px;box-shadow:var(--shadow);margin-bottom:10px;}
+.cost-card .ctitle{font-weight:800;font-size:16px;color:var(--fairway-dark);margin-bottom:8px;}
+.cost-row{display:flex;justify-content:space-between;font-size:14.5px;color:var(--text-sub);padding:4px 0;}
+.cost-row b{color:var(--text-main);}
+.cost-total{border-top:1px dashed var(--border);margin-top:8px;padding-top:8px;display:flex;justify-content:space-between;font-weight:800;font-size:16px;color:var(--sunset);}
+.grand-total{background:linear-gradient(135deg,var(--gold-bg),#F5E8C2);border:2px solid var(--gold);border-radius:16px;padding:18px;text-align:center;box-shadow:0 6px 18px rgba(212,166,49,0.25);}
+.grand-total .gtitle{font-size:15px;font-weight:700;color:#7A5E0E;margin-bottom:6px;}
+.grand-total .gamount{font-size:24px;font-weight:800;color:#9C4F1E;}
+.grand-total .gsub{font-size:13.5px;color:var(--text-sub);margin-top:6px;}
+
+.visa-box{border:1.5px solid var(--fairway-dark);border-radius:18px;background:#fff;padding:22px;box-shadow:var(--shadow);}
+.visa-box .vtitle{font-weight:800;font-size:18px;color:var(--fairway-dark);margin-bottom:10px;}
+.visa-cta{display:flex;justify-content:space-between;align-items:center;background:linear-gradient(120deg,var(--gold),#E6C669);color:#4A3A08;font-weight:800;font-size:16px;padding:15px 18px;border-radius:12px;box-shadow:0 6px 16px rgba(212,166,49,0.35);margin:10px 0;transition:transform .15s ease-out;}
+.visa-cta:active{transform:scale(0.98);}
+
+.data-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;}
+.data-card{background:#fff;border:1px solid var(--border);border-radius:12px;padding:12px;text-align:center;box-shadow:var(--shadow);}
+.data-card .dtitle{font-size:14px;font-weight:700;color:var(--fairway-dark);margin-bottom:4px;}
+.data-card .dprice{font-size:15px;font-weight:800;color:var(--text-main);}
+.data-card .ddesc{font-size:12.5px;color:var(--text-muted);margin-top:4px;line-height:1.5;}
+
+.weather-row{display:flex;gap:10px;overflow-x:auto;padding-bottom:6px;-webkit-overflow-scrolling:touch;}
+.weather-card{flex:0 0 auto;width:106px;background:#fff;border:1px solid var(--border);border-radius:14px;padding:14px 8px;text-align:center;box-shadow:var(--shadow);}
+.weather-card .date{font-size:13.5px;font-weight:700;color:var(--text-sub);margin-bottom:6px;}
+.weather-card .icon{font-size:26px;margin-bottom:8px;}
+.weather-card .high{font-size:17px;font-weight:800;color:var(--sunset);}
+.weather-card .low{font-size:14px;color:var(--text-muted);margin-top:2px;}
+
+.prep-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.prep-card{background:#fff;border:1px solid var(--border);border-radius:14px;padding:16px;box-shadow:var(--shadow);}
+.prep-card .icon{font-size:22px;margin-bottom:6px;}
+.prep-card .title{font-weight:700;font-size:15.5px;color:var(--fairway-dark);margin-bottom:6px;}
+.prep-card ul{padding-left:16px;font-size:15px;color:var(--text-sub);line-height:1.75;}
+
+@media (max-width:480px){
+  .container{padding-left:14px;padding-right:14px;}
+  .trip-band-inner{grid-template-columns:repeat(2,1fr);gap:14px;padding:16px 12px;}
+  .baggage-grid,.prep-grid{grid-template-columns:1fr;}
+  .data-grid{grid-template-columns:1fr;}
+  .header-title{font-size:21px;}
+  .header-inner{padding:38px 18px 32px;}
+  .flight-badges{gap:6px;}
+  .badge{font-size:12.5px;padding:4px 8px;}
+}
+@media (max-width:400px){
+  .meeting-row{flex-direction:column;align-items:flex-start;gap:2px;}
+  .meeting-row .val{text-align:left;}
+}
+
+.footer{width:100%;background:#0B2415;padding:32px 20px;}
+.footer-inner{max-width:var(--max-w);margin:0 auto;text-align:center;}
+.footer-agent{color:#fff;font-size:17px;font-weight:700;margin-bottom:6px;}
+.footer-sub{color:rgba(255,255,255,0.55);font-size:14.5px;margin-bottom:18px;}
+.footer-btns{display:flex;justify-content:center;gap:10px;}
+.footer-btn{padding:10px 20px;border-radius:12px;font-weight:700;font-size:15.5px;transition:transform .15s ease-out;}
+.footer-btn:active{transform:scale(0.97);}
+.footer-btn.tel{background:var(--sunset);color:#fff;}
+.footer-btn.kakao{background:#FEE500;color:#391B1B;}
+</style>
+</head>
+<body>
+
+<div class="top-bar">
+  <div class="top-bar-inner">
+    <div class="agent-info">담당 <b>이경진 실장</b> · 모두투어 투어콕</div>
+    <div class="top-btns">
+      <a class="top-btn" href="tel:1544-5714">📞 전화상담</a>
+      <a class="top-btn kakao" href="http://pf.kakao.com/_xhxfxlKd/chat" target="_blank">💬 카카오톡</a>
+    </div>
+  </div>
+</div>
+
+<div class="header">
+  <div class="header-inner">
+    <span class="header-tag">GOLF TRAVEL CONFIRMATION</span>
+    <div class="header-title">⛳ 태국 시라차 골프 확정서</div>
+    <div class="header-subtitle">인천국제공항 출발 · 3박 5일</div>
+    <div class="header-names">안영만님 일행</div><br>
+    <a class="header-cta" href="https://www.modetour.com/package/109219770?MLoc=99&Pnum=109219770&ANO=1772510&sno=C2181215&thru=crs" target="_blank">🔗 여행상품 확인하기</a>
+  </div>
+</div>
+
+<div class="trip-band">
+  <div class="trip-band-inner">
+    <div class="trip-item"><div class="label">출발일</div><div class="value">2026.12.06(일)</div></div>
+    <div class="trip-item"><div class="label">귀국일</div><div class="value">2026.12.10(목)</div></div>
+    <div class="trip-item"><div class="label">일정</div><div class="value">3박 5일</div></div>
+    <div class="trip-item"><div class="label">투어타입</div><div class="value">골프 패키지</div></div>
+  </div>
+</div>
+
+<div class="container">
+
+  <!-- 상품 안내 -->
+  <div class="section">
+    <div class="section-head"><div class="section-num">1</div><div class="section-title">상품 안내</div></div>
+    <a class="product-link-box" href="https://www.modetour.com/package/109219770?MLoc=99&Pnum=109219770&ANO=1772510&sno=C2181215&thru=crs" target="_blank">
+      <span>모두투어 태국 시라차 골프 패키지 바로가기</span>
+      <span class="arrow">↗</span>
+    </a>
+    <div class="alert alert-fairway">
+      ✔ 아시아나항공을 이용해 인천-방콕을 왕복하며, 시라차(촌부리) 지역에서 3개 골프장 라운드를 즐기시는 골프 패키지 상품입니다.
+    </div>
+  </div>
+
+  <!-- 인천공항 안내 -->
+  <div class="section">
+    <div class="section-head"><div class="section-num">2</div><div class="section-title">인천공항 안내</div></div>
+    <div class="alert alert-sunset">
+      ✈️ 본 상품은 <b>인천공항 별도 미팅이 없습니다.</b><br><br>
+      출발 항공편 시간(18:05)에 맞춰 <b>2~3시간 전까지 개별적으로 공항에 도착</b>하시어 본인 항공편 카운터에서 체크인 진행해 주세요.
+    </div>
+  </div>
+
+  <!-- 체크인 안내 -->
+  <div class="section">
+    <div class="section-head"><div class="section-num">3</div><div class="section-title">체크인 안내</div></div>
+    <div class="alert alert-gold">
+      🎫 기내식은 무료로 제공되며, 좌석 지정은 여행 출발 <b>48시간 전부터 아시아나항공 공식 사이트</b>에서 온라인 체크인을 통해 진행 가능합니다.
+    </div>
+    <div class="alert alert-fairway">
+      🔗 아시아나항공 공식 홈페이지: <a href="https://flyasiana.com" target="_blank" style="text-decoration:underline;font-weight:700;">https://flyasiana.com</a><br>
+      📌 항공사 예약번호: <b>5B544L</b>
+    </div>
+  </div>
+
+  <!-- 항공편 정보 -->
+  <div class="section">
+    <div class="section-head"><div class="section-num">4</div><div class="section-title">항공편 정보</div></div>
+
+    <div class="flight-card">
+      <div class="flight-header"><span>출발편 · 아시아나항공</span><span class="code">OZ741</span></div>
+      <div class="flight-body">
+        <div class="flight-route">
+          <div class="airport"><div class="code">ICN</div><div class="city">인천 · 12.06(일) 18:05</div></div>
+          <div class="mid"><div class="time">직항</div><div class="line"></div></div>
+          <div class="airport"><div class="code">BKK</div><div class="city">방콕 · 12.06(일) 22:00</div></div>
+        </div>
+        <div class="flight-badges">
+          <span class="badge">기내식 무료</span>
+          <span class="badge">온라인 좌석지정 가능</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="flight-card">
+      <div class="flight-header"><span>귀국편 · 아시아나항공</span><span class="code">OZ742</span></div>
+      <div class="flight-body">
+        <div class="flight-route">
+          <div class="airport"><div class="code">BKK</div><div class="city">방콕 · 12.09(수) 23:55</div></div>
+          <div class="mid"><div class="time">심야 직항</div><div class="line"></div></div>
+          <div class="airport"><div class="code">ICN</div><div class="city">인천 · 12.10(목) 06:55</div></div>
+        </div>
+        <div class="flight-badges">
+          <span class="badge">기내식 무료</span>
+          <span class="badge">온라인 좌석지정 가능</span>
+        </div>
+      </div>
+    </div>
+    <div class="alert alert-gold">
+      🌙 귀국편은 심야(23:55) 출발로, 12/9(수) 호텔 체크아웃 후 마지막 라운드(카오키여우) 진행 후 공항으로 이동하시게 되며 실제 호텔 숙박은 3박입니다.
+    </div>
+  </div>
+
+  <!-- 수하물 안내(골프) -->
+  <div class="section">
+    <div class="section-head"><div class="section-num">5</div><div class="section-title">수하물 안내 (골프 손님 기준)</div></div>
+    <div class="baggage-grid">
+      <div class="baggage-card">
+        <div class="icon">🏌️</div>
+        <div class="title">위탁수하물(골프)</div>
+        <div class="amount">32kg 이하</div>
+        <div class="desc">골프백 1개 + 일반가방 1개 합산, 1개의 위탁수하물로 간주</div>
+      </div>
+      <div class="baggage-card">
+        <div class="icon">🎒</div>
+        <div class="title">기내수하물</div>
+        <div class="amount">10kg</div>
+        <div class="desc">삼면 합 115cm 이하(가로40·세로20·높이55cm 이내)</div>
+      </div>
+    </div>
+    <div class="alert alert-fairway">
+      ⚠️ 개수·무게·부피 초과 시 별도 초과 수하물 비용이 발생할 수 있으니(무게 24~32kg 구간 5~8만원, 33~45kg 16만원 등), 출발 전 골프백 무게를 미리 확인해 주시기 바랍니다.
+    </div>
+  </div>
+
+  <!-- 현지 미팅 안내 -->
+  <div class="section">
+    <div class="section-head"><div class="section-num">6</div><div class="section-title">현지(방콕공항) 미팅 안내</div></div>
+    <div class="meeting-box">
+      <div class="meeting-row"><span class="label">미팅장소</span><span class="val">방콕공항 짐 수령 후<br>B출구 → 4번 게이트</span></div>
+      <div class="meeting-row"><span class="label">피켓명</span><span class="val">시라차 [모두투어+손님성함]</span></div>
+      <div class="meeting-row"><span class="label">현지 비상연락처</span><span class="val">박윤식 이사<br>098-324-3967</span></div>
+      <div class="meeting-row"><span class="label">이동안내</span><span class="val">현지차량기사와 미팅 후<br>공항 → 호텔 이동</span></div>
+    </div>
+  </div>
+
+  <!-- 투숙 호텔 -->
+  <div class="section">
+    <div class="section-head"><div class="section-num">7</div><div class="section-title">투숙 호텔</div></div>
+    <div class="hotel-card">
+      <div class="hotel-header">🏨 오크우드 호텔 & 레지던스 스리라차</div>
+      <div class="hotel-body">
+        <div class="hotel-name">Oakwood Hotel & Residence Sri Racha</div>
+        <div class="hotel-note">Tower A, 222/2 Sriracha Nakorn 1 Rd, Si Racha, Si Racha District, Chon Buri 20110</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 라운드 안내 -->
+  <div class="section">
+    <div class="section-head"><div class="section-num">8</div><div class="section-title">라운드 일정 안내</div></div>
+
+    <div class="round-card">
+      <div class="round-header"><span>Day 1 · 12/7(월)</span><span>27홀</span></div>
+      <div class="round-body">⛳ <b>파타비아 CC (Pattavia)</b> — 27홀 라운드</div>
+    </div>
+    <div class="round-card">
+      <div class="round-header"><span>Day 2 · 12/8(화)</span><span>18홀</span></div>
+      <div class="round-body">⛳ <b>방프라 CC (Bangpra)</b> — 18홀 라운드 + 마사지 1시간 제공<br><span style="font-size:14px;color:var(--text-muted);">※ 방프라CC는 주중 배정 시 18홀 + 마사지 1시간이 제공됩니다(주말 배정 시 마사지 제외).</span></div>
+    </div>
+    <div class="round-card">
+      <div class="round-header"><span>Day 3 · 12/9(수)</span><span>27홀</span></div>
+      <div class="round-body">⛳ <b>카오키여우 CC (Khao Kheow)</b> — 27홀 라운드</div>
+    </div>
+
+    <div class="alert alert-gold">
+      ⏰ 최종 일정표는 출발 2일 전 확인 가능하며, 정확한 TEE OFF 시간은 출발 1일 전에 확정됩니다.
+    </div>
+  </div>
+
+  <!-- 불포함 사항 -->
+  <div class="section">
+    <div class="section-head"><div class="section-num">9</div><div class="section-title">불포함 사항 (현지 지불)</div></div>
+
+    <div class="cost-card">
+      <div class="ctitle">🚐 공항미팅&샌딩 차량비 [의무사항]</div>
+      <div class="cost-row"><span>4인 기준</span><span><b>$50 × 4인</b></span></div>
+      <div class="cost-total"><span>합계</span><span>$200 (약 280,000원)</span></div>
+    </div>
+
+    <div class="cost-card">
+      <div class="ctitle">⛳ Day 1 · 파타비아 27홀 카트비/캐디피/캐디팁</div>
+      <div class="cost-row"><span>18홀 기준 THB 600/400/400 → 27홀 환산(×1.5)</span><span></span></div>
+      <div class="cost-row"><span>1인 기준</span><span><b>THB 2,100</b></span></div>
+      <div class="cost-total"><span>4인 합계</span><span>THB 8,400 (약 328,000원)</span></div>
+    </div>
+
+    <div class="cost-card">
+      <div class="ctitle">⛳ Day 2 · 방프라 18홀 카트비/캐디피/캐디팁</div>
+      <div class="cost-row"><span>18홀 기준</span><span>THB 600/400/400</span></div>
+      <div class="cost-row"><span>1인 기준</span><span><b>THB 1,400</b></span></div>
+      <div class="cost-total"><span>4인 합계</span><span>THB 5,600 (약 218,000원)</span></div>
+    </div>
+
+    <div class="cost-card">
+      <div class="ctitle">⛳ Day 3 · 카오키여우 27홀 카트비/캐디피/캐디팁</div>
+      <div class="cost-row"><span>18홀 기준 THB 800/400/400 → 27홀 환산(×1.5)</span><span></span></div>
+      <div class="cost-row"><span>1인 기준</span><span><b>THB 2,400</b></span></div>
+      <div class="cost-total"><span>4인 합계</span><span>THB 9,600 (약 374,000원)</span></div>
+    </div>
+
+    <div class="grand-total">
+      <div class="gtitle">💰 전체 불포함 비용 합계 (4인 기준)</div>
+      <div class="gamount">약 1,200,000원</div>
+      <div class="gsub">차량비 $200(약 28만원) + 카트비·캐디피·캐디팁 THB 23,600(약 92만원)<br>※ 참고환율 THB 1≈39원, $1≈1,400원 기준이며 변동될 수 있습니다<br>※ 27홀 요금은 18홀 요금을 1.5배로 환산한 참고값으로, 실제 현장 요금은 골프장 사정에 따라 다를 수 있습니다</div>
+    </div>
+  </div>
+
+  <!-- 태국 디지털 입국카드 안내 -->
+  <div class="section">
+    <div class="section-head"><div class="section-num">10</div><div class="section-title">태국 디지털 입국카드(TDAC) 안내</div></div>
+    <div class="visa-box">
+      <div class="vtitle">🛂 TDAC 사전 작성 (필수)</div>
+      <div class="alert alert-fairway" style="margin-top:0;">
+        TDAC 홈페이지 접속 후 우측 상단에서 언어를 <b>한국어로 변경</b>해 주세요.<br><br>
+        성명·국적·연락처·이메일·여권정보·항공편정보·여행목적·숙소(호텔)주소 등을 입력 후 제출하시면, 이메일로 접수 확인 메일과 QR코드 파일을 받으실 수 있습니다.<br><br>
+        다운받은 QR코드 파일은 캡처해서 휴대폰에 보관하시거나, 휴대폰 사용이 어려우신 분은 출력해서 지참해 주세요. 태국 입국 시 입국심사관에게 여권과 함께 제시하시면 됩니다.
+      </div>
+      <a class="visa-cta" href="http://tdac.immigration.go.th/" target="_blank">
+        <span>TDAC 공식 사이트 바로가기</span><span>↗</span>
+      </a>
+      <a class="visa-cta" href="https://modetour-my.sharepoint.com/:b:/p/ahendls/EUsi5V4dIctHmmqvbFJ1shABLAfoZEithz2pywnkg1ErYA?e=E4kPWv" target="_blank" style="background:linear-gradient(120deg,var(--fairway),#2E8A52);color:#fff;box-shadow:0 6px 16px rgba(31,111,62,0.35);">
+        <span>📄 TDAC 작성방법(PDF) 바로가기</span><span>↗</span>
+      </a>
+      <div class="alert alert-gold" style="margin-top:14px;">
+        ⏰ 태국 입국일 포함 <b>입국 전 3일 이내</b>에 작성·제출하셔야 합니다(한국 출발일 기준이 아닌 현지 입국일 기준).<br><br>
+        작성 비용은 없으나, 제출 후 일정이 변경되면 수정이 필요하며 수정이 불가한 항목은 처음부터 다시 작성하셔야 합니다.
+      </div>
+    </div>
+  </div>
+
+  <!-- 데이터 통신 -->
+  <div class="section">
+    <div class="section-head"><div class="section-num">11</div><div class="section-title">현지 데이터 통신 안내</div></div>
+    <div class="data-grid">
+      <div class="data-card">
+        <div class="dtitle">로밍</div>
+        <div class="dprice">1일 9,000원대~</div>
+        <div class="ddesc">통신사 자동/baro 로밍</div>
+      </div>
+      <div class="data-card">
+        <div class="dtitle">유심</div>
+        <div class="dprice">5일 기준 1.5만원대~</div>
+        <div class="ddesc">공항 수령 또는 사전 택배</div>
+      </div>
+      <div class="data-card">
+        <div class="dtitle">이심(eSIM)</div>
+        <div class="dprice">5일 기준 1.2만원대~</div>
+        <div class="ddesc">앱으로 즉시 설치</div>
+      </div>
+    </div>
+    <div class="alert alert-fairway">
+      📶 가격은 통신사·판매처별 프로모션에 따라 달라질 수 있으니 출발 전 최신가를 비교해 보시는 것을 권장드립니다.
+    </div>
+  </div>
+
+  <!-- 환전 안내 -->
+  <div class="section">
+    <div class="section-head"><div class="section-num">12</div><div class="section-title">환전 안내</div></div>
+    <div class="alert alert-gold">
+      💵 공항미팅&샌딩 차량비는 <b>미국달러(USD)</b>로, 카트비/캐디피/캐디팁은 <b>태국 바트화(THB)</b>로 현지에서 지불하셔야 합니다.<br><br>
+      1인 기준 약 <b>$50 + THB 5,900</b> 정도(약 30만원 상당) 준비해 오시면 됩니다. 그 외 개인 식비·쇼핑 비용은 별도로 추가 환전해 주세요.<br><br>
+      참고 환율: $1 ≈ 1,400원 / THB 1 ≈ 39원 내외(환율은 매일 변동되니 출발 전 재확인해 주세요).
+    </div>
+  </div>
+
+  <!-- 날씨 -->
+  <div class="section">
+    <div class="section-head"><div class="section-num">13</div><div class="section-title">일자별 날씨 정보</div></div>
+    <div class="weather-row">
+      <div class="weather-card">
+        <div class="date">12/06(일)</div>
+        <div class="icon">☀️</div>
+        <div class="high">33℃</div>
+        <div class="low">24℃</div>
+      </div>
+      <div class="weather-card">
+        <div class="date">12/07(월)</div>
+        <div class="icon">☀️</div>
+        <div class="high">32℃</div>
+        <div class="low">23℃</div>
+      </div>
+      <div class="weather-card">
+        <div class="date">12/08(화)</div>
+        <div class="icon">🌤️</div>
+        <div class="high">32℃</div>
+        <div class="low">23℃</div>
+      </div>
+      <div class="weather-card">
+        <div class="date">12/09(수)</div>
+        <div class="icon">☀️</div>
+        <div class="high">33℃</div>
+        <div class="low">24℃</div>
+      </div>
+    </div>
+    <div class="alert alert-gold">
+      ☀️ 12월 초 시라차·파타야 지역은 건기로 맑고 더운 날씨가 이어집니다. 라운딩 시 자외선 대비가 특히 중요합니다. 위 기온은 평년 평균 참고값입니다.
+    </div>
+  </div>
+
+  <!-- 준비물 -->
+  <div class="section">
+    <div class="section-head"><div class="section-num">14</div><div class="section-title">골프 여행 준비물</div></div>
+    <div class="prep-grid">
+      <div class="prep-card">
+        <div class="icon">🏌️</div>
+        <div class="title">골프 용품</div>
+        <ul>
+          <li>골프화, 골프장갑(여유분 포함)</li>
+          <li>골프공·티·마커 등 소모품</li>
+        </ul>
+      </div>
+      <div class="prep-card">
+        <div class="icon">🧴</div>
+        <div class="title">자외선 대비</div>
+        <ul>
+          <li>SPF50 이상 선크림(라운드 중 재도포용)</li>
+          <li>모자, 선글라스, 쿨토시</li>
+        </ul>
+      </div>
+      <div class="prep-card">
+        <div class="icon">👕</div>
+        <div class="title">의류</div>
+        <ul>
+          <li>통기성 좋은 골프웨어(카라티 등 라운드 복장)</li>
+          <li>가벼운 여벌옷(매일 더운 날씨)</li>
+        </ul>
+      </div>
+      <div class="prep-card">
+        <div class="icon">💵</div>
+        <div class="title">현금 · 결제</div>
+        <ul>
+          <li>차량비용 달러, 카트비·캐디피 바트화</li>
+          <li>해외 결제 가능한 신용카드</li>
+        </ul>
+      </div>
+      <div class="prep-card">
+        <div class="icon">💊</div>
+        <div class="title">개인 상비약</div>
+        <ul>
+          <li>진통제, 파스, 소화제 등</li>
+        </ul>
+      </div>
+      <div class="prep-card">
+        <div class="icon">🎒</div>
+        <div class="title">기타 준비물</div>
+        <ul>
+          <li>여권(유효기간 6개월 이상 권장)</li>
+          <li>TDAC QR코드 캡처본, 보조배터리</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<div class="footer">
+  <div class="footer-inner">
+    <div class="footer-agent">담당 이경진 실장</div>
+    <div class="footer-sub">안영만님 일행의 즐거운 시라차 골프 여행을 응원합니다 ⛳</div>
+    <div class="footer-btns">
+      <a class="footer-btn tel" href="tel:1544-5714">📞 1544-5714</a>
+      <a class="footer-btn kakao" href="http://pf.kakao.com/_xhxfxlKd/chat" target="_blank">💬 투어콕 카카오톡 채널</a>
+    </div>
+  </div>
+</div>
+
+<script>
+const sections = document.querySelectorAll('.section');
+const observer = new IntersectionObserver((entries)=>{
+  entries.forEach(entry=>{
+    if(entry.isIntersecting){
+      entry.target.classList.add('visible');
+      observer.unobserve(entry.target);
+    }
+  });
+},{threshold:0.1});
+sections.forEach(s=>observer.observe(s));
+</script>
+
+</body>
+</html>
