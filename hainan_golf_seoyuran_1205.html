@@ -4,13 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>하이난 해구 골프 확정서 - 서유란·손병진님</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Jua&display=swap" rel="stylesheet">
-<link href="https://hangeul.pstatic.net/hangeul_static/css/nanum-square-round.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
 <style>
 /* Hallmark · macrostructure: Long Document · tone: editorial-utilitarian · anchor hue: forest 155° + terracotta 25°
  * theme: custom (vibe: "misty sandstone peaks, ink & forest") · paper oklch(98% 0.008 95) · accent oklch(46% 0.07 158)
- * display: Jua · body: NanumSquareRound · axes: light / high-contrast-serif / chromatic-green
+ * display: Pretendard · body: Pretendard · axes: light / high-contrast-serif / chromatic-green
  * pre-emit critique: P5 H5 E4 S5 R5 V4
  */
 :root{
@@ -32,8 +30,8 @@
   --color-kakao-ink: oklch(24% 0.03 60);
   --color-on-dark: oklch(97% 0.01 95);
   --color-on-dark-2: oklch(82% 0.03 150);
-  --font-display: "Jua", "NanumSquareRound", sans-serif;
-  --font-body: "NanumSquareRound", "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
+  --font-display: "Pretendard", "Malgun Gothic", sans-serif;
+  --font-body: "Pretendard", "Malgun Gothic", sans-serif;
   --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px;
   --space-lg: 24px; --space-xl: 32px; --space-2xl: 48px; --space-3xl: 64px;
   --radius-sm: 6px; --radius-md: 12px;
@@ -226,21 +224,26 @@ footer .btn{font-size:17px;padding:12px 22px}
   .field .fk{padding-bottom:4px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
-/* rounded font tuning */
-.hero h1,.hero .names,.sec-head h2,.sec-num,.flight .ap,.hotel .hn,.mini .big,.day .hi,footer .msg{font-weight:400}
-.hero .names b{font-weight:400}
-@media (min-width:481px){.hero h1{font-size:48px}.sec-head h2{font-size:28px}}
 .rounds{display:grid;gap:var(--space-sm)}
 .round{display:grid;grid-template-columns:92px minmax(0,1fr) auto;align-items:center;gap:var(--space-md);background:var(--color-card);border:1px solid var(--color-rule);border-radius:var(--radius-md);padding:var(--space-md) var(--space-lg)}
 .round .rd{font-weight:700;font-size:17px;line-height:1.3}
 .round .rd small{display:block;font-weight:400;font-size:14px;color:var(--color-ink-3)}
 .round .rc{font-size:17px}
-.round .rc b{font-family:var(--font-display);font-weight:400;font-size:22px;color:var(--color-forest);margin-right:6px}
-.round .rt{font-family:var(--font-display);font-size:26px;color:var(--color-terra);text-align:right;line-height:1.1}
-.round .rt small{display:block;font-family:var(--font-body);font-size:13px;color:var(--color-ink-3)}
+.round .rc b{font-family:var(--font-display);font-weight:800;font-size:22px;color:var(--color-forest);margin-right:6px}
+.round .rt{font-family:var(--font-display);font-weight:800;font-size:26px;color:var(--color-terra);text-align:right;line-height:1.1}
+.round .rt small{display:block;font-family:var(--font-body);font-weight:400;font-size:13px;color:var(--color-ink-3)}
 .days5{grid-template-columns:repeat(5,minmax(0,1fr))}
 @media (max-width:600px){.days5{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:480px){.round{grid-template-columns:minmax(0,1fr) auto;padding:var(--space-md)}.round .rc{grid-column:1/3;grid-row:2}}
+/* Pretendard tuning (원래 확정서 기준) */
+body{line-height:1.65;letter-spacing:-0.2px}
+.hero h1{font-weight:800;letter-spacing:-0.5px}
+.hero .names,.hero .names b{font-weight:700}
+.sec-head h2{font-weight:800;font-size:22px;letter-spacing:-0.3px}
+.sec-num{font-weight:800}
+.flight .ap,.hotel .hn,.mini .big,.day .hi,footer .msg{font-weight:800}
+.round .rc b,.round .rt{font-weight:800}
+@media (min-width:481px){.hero h1{font-size:40px}.sec-head h2{font-size:24px}}
 </style>
 </head>
 <body>
