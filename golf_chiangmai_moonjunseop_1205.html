@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>치앙마이 골프 확정서 - 문준섭님 일행</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+<style>
+:root{
+  --fairway:#1F6F3E;
+  --fairway-dark:#113A21;
+  --fairway-bg:#EAF4ED;
+  --sunset:#E07B39;
+  --sunset-bg:#FDF0E6;
+  --gold:#D4A631;
+  --gold-bg:#FBF4E1;
+  --sky-top:#EAF3EC;
+  --sky-bottom:#F6FAF6;
+  --text-main:#1C2A20;
+  --text-sub:#5A6B5E;
+  --text-muted:#8BA091;
+  --border:#DCEBE0;
+  --shadow:0 4px 20px rgba(31,111,62,0.10);
+  --max-w:680px;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:'Pretendard',sans-serif;background:linear-gradient(180deg,var(--sky-top) 0%, var(--sky-bottom) 45%, #FAFCFA 100%);color:var(--text-main);font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased;}
+a{text-decoration:none;color:inherit;}
+img{max-width:100%;display:block;}
+
+.top-bar{width:100%;background:rgba(17,58,33,0.92);backdrop-filter:blur(6px);padding:10px 20px;}
+.top-bar-inner{max-width:var(--max-w);margin:0 auto;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;}
+.agent-info{color:#EAF4ED;font-size:15px;font-weight:500;}
+.agent-info b{color:#fff;}
+.top-btns{display:flex;gap:8px;}
+.top-btn{font-size:14.5px;font-weight:600;padding:6px 12px;border-radius:20px;background:rgba(255,255,255,0.15);color:#fff;transition:transform .15s ease-out, background .2s;}
+.top-btn:hover{background:rgba(255,255,255,0.28);}
+.top-btn:active{transform:scale(0.97);}
+.top-btn.kakao{background:#FEE500;color:#391B1B;}
+
+.header{width:100%;padding:28px 16px 24px;}
+.header-inner{max-width:var(--max-w);margin:0 auto;text-align:center;position:relative;z-index:1;border-radius:24px;overflow:hidden;padding:48px 24px 40px;
+  background:
+    radial-gradient(circle at 25% 20%, rgba(31,111,62,0.32), transparent 55%),
+    radial-gradient(circle at 80% 80%, rgba(224,123,57,0.22), transparent 50%),
+    linear-gradient(160deg,#0B2415 0%, #113A21 55%, #184F2C 100%);
+  box-shadow:0 12px 32px rgba(11,36,21,0.28);}
+.header-tag{display:inline-block;font-size:14px;font-weight:700;letter-spacing:2.5px;color:var(--gold);border:1px solid rgba(212,166,49,0.5);padding:6px 16px;border-radius:20px;margin-bottom:18px;}
+.header-title{font-size:28px;font-weight:800;color:#fff;margin-bottom:10px;letter-spacing:-0.5px;text-shadow:0 2px 12px rgba(0,0,0,0.4);}
+.header-subtitle{font-size:16px;color:rgba(255,255,255,0.85);font-weight:500;margin-bottom:28px;letter-spacing:0.5px;}
+.header-names{font-size:22px;font-weight:700;color:#fff;background:rgba(255,255,255,0.1);display:inline-block;padding:10px 24px;border-radius:14px;margin-bottom:22px;}
+.header-cta{display:inline-flex;align-items:center;gap:8px;background:var(--fairway);color:#fff;font-weight:700;font-size:17px;padding:13px 26px;border-radius:12px;box-shadow:0 8px 20px rgba(31,111,62,0.4);transition:transform .2s ease-out, box-shadow .2s;}
+.header-cta:hover{transform:translateY(-2px) scale(1.02);}
+.header-cta:active{transform:scale(0.97);}
+
+.trip-grid{width:100%;background:linear-gradient(90deg,var(--sunset),#EFA873);}
+.trip-grid-inner{max-width:var(--max-w);margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:0;padding:0;}
+.trip-col{padding:18px 16px;text-align:center;}
+.trip-col:first-child{border-right:1px solid rgba(255,255,255,0.3);}
+.trip-col .tname{font-size:14.5px;font-weight:800;color:#fff;margin-bottom:6px;}
+.trip-col .tdate{font-size:13px;color:rgba(255,255,255,0.9);}
+.trip-col .tnight{font-size:15px;font-weight:800;color:#fff;margin-top:4px;}
+
+.container{max-width:var(--max-w);margin:0 auto;padding:36px 20px 60px;}
+.section{margin-bottom:36px;opacity:0;transform:translateY(16px);transition:opacity .5s ease-out, transform .5s ease-out;}
+.section.visible{opacity:1;transform:translateY(0);}
+.section-head{display:flex;align-items:center;gap:10px;margin-bottom:16px;}
+.section-num{width:30px;height:30px;border-radius:50%;background:var(--fairway-dark);color:#fff;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:800;flex-shrink:0;}
+.section-title{font-size:20px;font-weight:800;color:var(--text-main);}
+
+.product-link-box{display:flex;justify-content:space-between;align-items:center;background:var(--fairway-bg);border:1px solid var(--fairway);border-radius:14px;padding:16px 18px;font-weight:700;color:var(--fairway-dark);margin-bottom:14px;transition:transform .15s ease-out, background .2s;}
+.product-link-box:hover{background:#DFEEE4;transform:scale(1.01);}
+.product-link-box:active{transform:scale(0.98);}
+.product-link-box span.arrow{font-size:20px;}
+
+.alert{border-radius:12px;padding:14px 16px;font-size:16px;line-height:1.7;margin-top:12px;}
+.alert-fairway{background:var(--fairway-bg);border:1px solid var(--fairway);color:#113A21;}
+.alert-sunset{background:var(--sunset-bg);border:1px solid var(--sunset);color:#9C4F1E;}
+.alert-gold{background:var(--gold-bg);border:1px solid var(--gold);color:#7A5E0E;}
+
+.flight-card{border-radius:16px;overflow:hidden;border:1px solid var(--border);box-shadow:var(--shadow);margin-bottom:14px;}
+.flight-header{background:linear-gradient(120deg,#0B2415,#113A21);color:#fff;padding:12px 18px;display:flex;justify-content:space-between;align-items:center;font-size:15px;font-weight:700;}
+.flight-header .code{color:var(--gold);}
+.flight-body{background:#fff;padding:20px 18px;}
+.flight-route{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px;}
+.flight-route .airport{text-align:center;}
+.flight-route .airport .code{font-size:28px;font-weight:800;color:var(--text-main);}
+.flight-route .airport .city{font-size:14px;color:var(--text-sub);margin-top:2px;}
+.flight-route .mid{flex:1;text-align:center;padding:0 12px;}
+.flight-route .mid .time{font-size:14px;color:var(--text-muted);}
+.flight-route .mid .line{height:2px;background:var(--border);position:relative;margin-top:6px;}
+.flight-route .mid .line::after{content:"✈";position:absolute;top:-9px;left:50%;transform:translateX(-50%);font-size:16px;}
+
+.meeting-box{border:1.5px solid var(--sunset);border-radius:16px;background:var(--sunset-bg);padding:22px;}
+.meeting-row{display:flex;justify-content:space-between;font-size:16px;padding:9px 0;border-bottom:1px dashed rgba(156,79,30,0.2);gap:10px;}
+.meeting-row:last-child{border-bottom:none;}
+.meeting-row .label{color:var(--text-sub);flex-shrink:0;}
+.meeting-row .val{font-weight:700;color:#9C4F1E;text-align:right;}
+
+.hotel-card{border:2px solid var(--fairway);border-radius:18px;overflow:hidden;box-shadow:var(--shadow);}
+.hotel-header{background:linear-gradient(120deg,var(--fairway),#2E8A52);color:#fff;padding:10px 18px;font-size:14.5px;font-weight:700;}
+.hotel-body{background:#fff;padding:16px 18px;}
+.hotel-name{font-size:19px;font-weight:800;color:var(--text-main);}
+.hotel-note{font-size:14.5px;color:var(--text-sub);margin-top:6px;line-height:1.7;}
+
+.round-card{border:2px solid var(--fairway);border-radius:14px;overflow:hidden;margin-bottom:10px;box-shadow:var(--shadow);}
+.round-header{background:linear-gradient(120deg,var(--fairway),#2E8A52);color:#fff;padding:9px 16px;font-size:14.5px;font-weight:700;display:flex;justify-content:space-between;align-items:center;}
+.round-body{background:#fff;padding:12px 16px;font-size:15px;color:var(--text-sub);line-height:1.7;}
+.round-body b{color:var(--fairway-dark);}
+.round-tag{display:inline-block;font-size:12.5px;font-weight:700;padding:3px 9px;border-radius:8px;margin-top:6px;}
+.round-tag.both{background:var(--fairway-bg);color:var(--fairway-dark);}
+.round-tag.solo{background:var(--gold-bg);color:#7A5E0E;}
+.split-banner{background:linear-gradient(120deg,var(--sunset),#EFA873);color:#fff;text-align:center;padding:12px;border-radius:12px;font-weight:700;font-size:14.5px;margin:10px 0;}
+
+.cost-card{background:#fff;border:1px solid var(--border);border-radius:14px;padding:16px 18px;box-shadow:var(--shadow);margin-bottom:10px;}
+.cost-card .ctitle{font-weight:800;font-size:16px;color:var(--fairway-dark);margin-bottom:8px;}
+.cost-row{display:flex;justify-content:space-between;font-size:14.5px;color:var(--text-sub);padding:4px 0;}
+.cost-row b{color:var(--text-main);}
+.cost-total{border-top:1px dashed var(--border);margin-top:8px;padding-top:8px;display:flex;justify-content:space-between;font-weight:800;font-size:16px;color:var(--sunset);}
+
+.visa-box{border:1.5px solid var(--fairway-dark);border-radius:18px;background:#fff;padding:22px;box-shadow:var(--shadow);}
+.visa-box .vtitle{font-weight:800;font-size:18px;color:var(--fairway-dark);margin-bottom:10px;}
+.visa-cta{display:flex;justify-content:space-between;align-items:center;background:linear-gradient(120deg,var(--gold),#E2C35D);color:#4A3A08;font-weight:800;font-size:15.5px;padding:14px 16px;border-radius:12px;box-shadow:0 6px 16px rgba(212,166,49,0.35);margin:10px 0;transition:transform .15s ease-out;}
+.visa-cta:active{transform:scale(0.98);}
+.visa-cta.alt{background:linear-gradient(120deg,var(--fairway),#2E8A52);color:#fff;box-shadow:0 6px 16px rgba(31,111,62,0.35);}
+.visa-cta.alt2{background:linear-gradient(120deg,#C0392B,#E05A4A);color:#fff;box-shadow:0 6px 16px rgba(192,57,43,0.35);}
+
+.data-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;}
+.data-card{background:#fff;border:1px solid var(--border);border-radius:12px;padding:12px;text-align:center;box-shadow:var(--shadow);}
+.data-card .dtitle{font-size:14px;font-weight:700;color:var(--fairway-dark);margin-bottom:4px;}
+.data-card .dprice{font-size:15px;font-weight:800;color:var(--text-main);}
+.data-card .ddesc{font-size:12.5px;color:var(--text-muted);margin-top:4px;line-height:1.5;}
+
+.weather-row{display:flex;gap:10px;overflow-x:auto;padding-bottom:6px;-webkit-overflow-scrolling:touch;}
+.weather-card{flex:0 0 auto;width:106px;background:#fff;border:1px solid var(--border);border-radius:14px;padding:14px 8px;text-align:center;box-shadow:var(--shadow);}
+.weather-card .date{font-size:13.5px;font-weight:700;color:var(--text-sub);margin-bottom:6px;}
+.weather-card .icon{font-size:26px;margin-bottom:8px;}
+.weather-card .high{font-size:17px;font-weight:800;color:var(--sunset);}
+.weather-card .low{font-size:14px;color:var(--text-muted);margin-top:2px;}
+
+.prep-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.prep-card{background:#fff;border:1px solid var(--border);border-radius:14px;padding:16px;box-shadow:var(--shadow);}
+.prep-card .icon{font-size:22px;margin-bottom:6px;}
+.prep-card .title{font-weight:700;font-size:15.5px;color:var(--fairway-dark);margin-bottom:6px;}
+.prep-card ul{padding-left:16px;font-size:15px;color:var(--text-sub);line-height:1.75;}
+
+@media (max-width:480px){
+  .container{padding-left:14px;padding-right:14px;}
+  .prep-grid{grid-template-columns:1fr;}
+  .data-grid{grid-template-columns:1fr;}
+  .header-title{font-size:21px;}
+  .header-inner{padding:38px 18px 32px;}
+}
+@media (max-width:400px){
+  .meeting-row{flex-direction:column;align-items:flex-start;gap:2px;}
+  .meeting-row .val{text-align:left;}
+}
+
+.footer{width:100%;background:#0B2415;padding:32px 20px;}
+.footer-inner{max-width:var(--max-w);margin:0 auto;text-align:center;}
+.footer-agent{color:#fff;font-size:17px;font-weight:700;margin-bottom:6px;}
+.footer-sub{color:rgba(255,255,255,0.55);font-size:14.5px;margin-bottom:18px;}
+.footer-btns{display:flex;justify-content:center;gap:10px;}
+.footer-btn{padding:10px 20px;border-radius:12px;font-weight:700;font-size:15.5px;transition:transform .15s ease-out;}
+.footer-btn:active{transform:scale(0.97);}
+.footer-btn.tel{background:var(--sunset);color:#fff;}
+.footer-btn.kakao{background:#FEE500;color:#391B1B;}
+</style>
+</head>
+<body>
+
+<div class="top-bar">
+  <div class="top-bar-inner">
+    <div class="agent-info">담당 <b>이경진 실장</b> · 모두투어 투어콕</div>
+    <div class="top-btns">
+      <a class="top-btn" href="tel:1544-5714">📞 전화상담</a>
+      <a class="top-btn kakao" href="http://pf.kakao.com/_xhxfxlKd/chat" target="_blank">💬 카카오톡</a>
+    </div>
+  </div>
+</div>
+
+<div class="header">
+  <div class="header-inner">
+    <span class="header-tag">GOLF TRAVEL CONFIRMATION</span>
+    <div class="header-title">⛳ 치앙마이 골프텔 확정서</div>
+    <div class="header-subtitle">하이랜드 골프 엔 스파 리조트</div>
+    <div class="header-names">문준섭님 일행</div><br>
+    <a class="header-cta" href="https://www.modetour.com/package/113954675?MLoc=99&Pnum=113954675&ANO=1772510&sno=C2181215&thru=crs" target="_blank">🔗 여행상품 확인하기</a>
+  </div>
+</div>
+
+<div class="trip-grid">
+  <div class="trip-grid-inner">
+    <div class="trip-col">
+      <div class="tname">문준섭,김정희님</div>
+      <div class="tdate">2026.12.05(토) ~ 2026.12.16(수)</div>
+      <div class="tnight">10박 11일</div>
+    </div>
+    <div class="trip-col">
+      <div class="tname">박태열,김은주님</div>
+      <div class="tdate">2026.12.05(토) ~ 2026.12.12(토)</div>
+      <div class="tnight">6박 7일</div>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+
+  <!-- 상품 안내 -->
+  <div class="section">
+    <div class="section-head"><div class="section-num">1</div><div class="section-title">상품 안내</div></div>
+    <a class="product-link-box" href="https://www.modetour.com/package/113954675?MLoc=99&Pnum=113954675&ANO=1772510&sno=C2181215&thru=crs" target="_blank">
+      <span>모두투어 치앙마이 골프텔 상품 바로가기</span>
+      <span class="arrow">↗</span>
+    </a>
+    <div class="alert alert-fairway">
+      ✔ 치앙마이 하이랜드 골프 엔 스파 리조트에서 장기 체류하며 라운드를 즐기시는 골프텔 상품입니다. 두 커플이 같은 날 입국하시며, 체류 기간이 서로 다르게 구성되어 있습니다.
+    </div>
+  </div>
+
+  <!-- 항공편 안내 -->
+  <div class="section">
+    <div class="section-head"><div class="section-num">2</div><div class="section-title">항공편 안내</div></div>
+    <div class="alert alert-sunset">
+      ✈️ 항공권은 고객님께서 <b>직접 발권</b>하신 건으로, 각자 예약하신 항공 스케줄에 맞춰 이동해 주세요.
+    </div>
+    <div class="flight-card">
+      <div class="flight-header"><span>확인된 항공 스케줄</span><span class="code">대한항공</span></div>
+      <div class="flight-body">
+        <div class="flight-route">
+          <div class="airport"><div class="code">ICN</div><div class="city">인천출발편</div></div>
+          <div class="mid"><div class="time">KE683</div><div class="line"></div></div>
+          <div class="airport"><div class="code">CNX</div><div class="city">치앙마이</div></div>
+        </div>
+        <div class="flight-route" style="margin-top:14px;">
+          <div class="airport"><div class="code">CNX</div><div class="city">치앙마이</div></div>
+          <div class="mid"><div class="time">KE684</div><div class="line"></div></div>
+          <div class="airport"><div class="code">ICN</div><div class="city">현지출발편</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 현지 공항 미팅 안내 -->
+  <div class="section">
+    <div class="section-head"><div class="section-num">3</div><div class="section-title">치앙마이공항 미팅 안내</div></div>
+    <div class="meeting-box">
+      <div class="meeting-row"><span class="label">입국편</span><span class="val">KE683 (18:45 ~ 22:45)</span></div>
+      <div class="meeting-row"><span class="label">미팅피켓</span><span class="val">[ 모두투어 - 문준섭님 ]</span></div>
+      <div class="meeting-row"><span class="label">미팅담당자</span><span class="val">김병철 전무</span></div>
+      <div class="meeting-row"><span class="label">연락처</span><span class="val">081-163-6223<br>카톡 kbc08031</span></div>
+      <div class="meeting-row"><span class="label">현지 비상연락처</span><span class="val">070-4210-7805<br>081-883-9572</span></div>
+      <div class="meeting-row"><span class="label">행사인원</span><span class="val">총 4명</span></div>
+      <div class="meeting-row"><span class="label">행사차량</span><span class="val">12인승 벤<br>(조인행사 인원에 따라 변경될 수 있음)</span></div>
+      <div class="meeting-row"><span class="label">조인코드</span><span class="val">ATG706BXH10</span></div>
+    </div>
+  </div>
+
+  <!-- 숙소(골프텔) 안내 -->
+  <div class="section">
+    <div class="section-head"><div class="section-num">4</div><div class="section-title">숙소(골프텔) 안내</div></div>
+    <div class="hotel-card">
+      <div class="hotel-header">🏌️ 하이랜드 골프 엔 스파 리조트</div>
+      <div class="hotel-body">
+        <div class="hotel-name">Highlands Golf and Spa Resort</div>
+        <div class="hotel-note">📍 167 Moo 2 On Nuar, Mae On, Chiang Mai 50130 Thailand<br>☎ +66 53 261 354</div>
+      </div>
+    </div>
+    <div class="alert alert-gold">
+      ⚠️ 골프텔 일정에는 <b>전용 차량 및 전용 가이드가 배정되지 않습니다.</b> 일정 중 참고해 주세요.
+    </div>
+  </div>
+
+  <!-- 골프 라운드 일정 -->
+  <div class="section">
+    <div class="section-head"><div class="section-num">5</div><div class="section-title">골프 라운드 일정</div></div>
+
+    <div class="round-card"><div class="round-header"><span>2일차</span><span>11:10 AM</span></div><div class="round-body">⛳ <b>하이랜드 18홀</b><br><span class="round-tag both">두 커플 모두 라운드</span></div></div>
+    <div class="round-card"><div class="round-header"><span>3일차</span><span>11:34 AM</span></div><div class="round-body">⛳ <b>하이랜드 18홀</b><br><span class="round-tag both">두 커플 모두 라운드</span></div></div>
+    <div class="round-card"><div class="round-header"><span>4일차</span><span>11:10 AM</span></div><div class="round-body">⛳ <b>하이랜드 18홀</b><br><span class="round-tag both">두 커플 모두 라운드</span></div></div>
+    <div class="round-card"><div class="round-header"><span>5일차</span><span>11:02 AM</span></div><div class="round-body">⛳ <b>하이랜드 18홀</b><br><span class="round-tag both">두 커플 모두 라운드</span></div></div>
+    <div class="round-card"><div class="round-header"><span>6일차</span><span>11:26 AM</span></div><div class="round-body">⛳ <b>하이랜드 18홀</b><br><span class="round-tag both">두 커플 모두 라운드</span></div></div>
+    <div class="round-card"><div class="round-header"><span>7일차</span><span>11:10 AM</span></div><div class="round-body">⛳ <b>하이랜드 18홀</b><br><span class="round-tag both">두 커플 모두 라운드</span></div></div>
+
+    <div class="split-banner">✈️ 7일차 라운드 종료 후, 박태열·김은주님은 공항으로 이동하십니다</div>
+
+    <div class="round-card"><div class="round-header"><span>8일차</span><span>11:10 AM</span></div><div class="round-body">⛳ <b>하이랜드 18홀</b><br><span class="round-tag solo">문준섭·김정희님만 라운드</span></div></div>
+    <div class="round-card"><div class="round-header"><span>9일차</span><span>11:02 AM</span></div><div class="round-body">⛳ <b>하이랜드 18홀</b><br><span class="round-tag solo">문준섭·김정희님만 라운드</span></div></div>
+    <div class="round-card"><div class="round-header"><span>10일차</span><span>11:02 AM</span></div><div class="round-body">⛳ <b>하이랜드 18홀</b><br><span class="round-tag solo">문준섭·김정희님만 라운드</span></div></div>
+  </div>
+
+  <!-- 불포함 사항 -->
+  <div class="section">
+    <div class="section-head"><div class="section-num">6</div><div class="section-title">불포함 사항 (현지 지불)</div></div>
+
+    <div class="cost-card">
+      <div class="ctitle">🚐 공항 미팅&샌딩 차량비 [의무사항, 왕복 기준]</div>
+      <div class="cost-row"><span>1인 기준</span><span><b>$75</b></span></div>
+    </div>
+
+    <div class="cost-card">
+      <div class="ctitle">⛳ 카트비/캐디피/캐디팁 (1인1카트, 1캐디, 18홀 기준)</div>
+      <div class="cost-row"><span>18홀 1회 기준</span><span><b>THB 750/400/400</b></span></div>
+      <div class="cost-row"><span>1회 합계</span><span><b>THB 1,550</b></span></div>
+    </div>
+
+    <div class="cost-card">
+      <div class="ctitle">💰 문준섭·김정희님 (9회 라운드 기준)</div>
+      <div class="cost-row"><span>1인 기준 (1,550 × 9회)</span><span><b>THB 13,950</b></span></div>
+      <div class="cost-total"><span>2인 합계</span><span>THB 27,900 (약 1,088,000원)</span></div>
+    </div>
+
+    <div class="cost-card">
+      <div class="ctitle">💰 박태열·김은주님 (6회 라운드 기준)</div>
+      <div class="cost-row"><span>1인 기준 (1,550 × 6회)</span><span><b>THB 9,300</b></span></div>
+      <div class="cost-total"><span>2인 합계</span><span>THB 18,600 (약 725,000원)</span></div>
+    </div>
+
+    <div class="alert alert-sunset">
+      💱 <b>참고환율 THB 1≈39원 기준(변동 가능)</b>이며, 전 일정 캐디&카트&미팅/샌딩 비용은 <b>1일차 현지 공항 미팅 시 미팅 담당자(또는 기사)에게 총액을 미리 준비해 전달</b>해 주시기 바랍니다(사전 환전 필수). 캐디팁은 매 라운딩 후 캐디에게 직접 지불하시면 됩니다.
+    </div>
+
+    <div class="cost-card">
+      <div class="ctitle">🍽 기타 불포함 사항</div>
+      <div class="cost-row"><span colspan="2">전일정 중식, 석식</span></div>
+      <div class="cost-row"><span colspan="2">개인경비 및 매너팁(호텔 벨보이, 안마사 등)</span></div>
+      <div class="cost-row"><span colspan="2">식사 시 제공 음료 외 추가 음료·주류</span></div>
+      <div class="cost-row"><span colspan="2">클럽 렌탈 비용</span></div>
+      <div class="cost-row"><span colspan="2">특정일 호텔 써차지 및 갈라디너(발생 시 추후 안내)</span></div>
+    </div>
+  </div>
+
+  <!-- 태국 디지털 입국카드(TDAC) 안내 -->
+  <div class="section">
+    <div class="section-head"><div class="section-num">7</div><div class="section-title">태국 디지털 입국카드(TDAC) 안내</div></div>
+    <div class="visa-box">
+      <div class="vtitle">🛂 TDAC 사전 작성 (필수 · 미작성 시 입국 불가)</div>
+      <div class="alert alert-sunset" style="margin-top:0;">
+        디지털 입국카드를 작성하지 않으면 <b>태국 입국이 불가</b>합니다. 아래 내용을 참고하여 <b>개별적으로 반드시</b> 작성해 주세요.
+      </div>
+      <a class="visa-cta" href="http://tdac.immigration.go.th/" target="_blank">
+        <span>TDAC 공식 사이트 바로가기</span><span>↗</span>
+      </a>
+      <a class="visa-cta alt" href="https://modetour-my.sharepoint.com/:b:/p/ahendls/EUsi5V4dIctHmmqvbFJ1shABLAfoZEithz2pywnkg1ErYA?e=E4kPWv" target="_blank">
+        <span>📄 작성방법(PDF) 바로가기</span><span>↗</span>
+      </a>
+      <a class="visa-cta alt2" href="https://youtu.be/7Wj3uH619Lk?si=EoVfmSGJ_YcWfKAn" target="_blank">
+        <span>▶️ 작성방법(동영상) 바로가기</span><span>↗</span>
+      </a>
+      <div class="alert alert-fairway">
+        성명·국적·연락처·이메일·여권정보·항공편정보·여행목적·숙소(호텔)주소 등을 입력 후 제출하시면, 이메일로 접수 확인 메일과 QR코드 파일을 받으실 수 있습니다. 다운받은 QR코드 파일은 캡처해서 휴대폰에 보관하시거나, 출력해서 지참해 주세요. 태국 입국 시 입국심사관에게 여권과 함께 제시하시면 됩니다.
+      </div>
+      <div class="alert alert-gold">
+        ⏰ 태국 입국일 포함 <b>입국 전 3일 이내</b>에 작성·제출하셔야 합니다(한국 출발일 기준이 아닌 현지 입국일 기준).<br><br>
+        작성 비용은 없으나, 제출 후 일정이 변경되면 수정이 필요하며 수정이 불가한 항목은 처음부터 다시 작성하셔야 합니다.
+      </div>
+      <div class="alert alert-sunset">
+        ⚠️ 입국심사 시 인터넷 환경이 좋지 않을 수 있으니 QR코드 파일을 별도로(출력 또는 캡처) 소지해 주세요. 입국 신고는 비자와 별개의 제도이므로 비자 소지 여부와 상관없이 모두 적용됩니다.<br><br>
+        ※ 출입국 절차 및 내용은 태국 정부 및 국내 지침에 따라 변경될 수 있습니다.
+      </div>
+    </div>
+  </div>
+
+  <!-- 환전 안내 -->
+  <div class="section">
+    <div class="section-head"><div class="section-num">8</div><div class="section-title">환전 안내</div></div>
+    <div class="alert alert-gold">
+      💵 공항미팅&샌딩 차량비는 <b>미국달러(USD)</b>, 카트비/캐디피/캐디팁은 <b>태국 바트화(THB)</b>로 준비해 주세요.<br><br>
+      전 일정 캐디&카트&샌딩 비용은 <b>1일차 공항 도착 시 미리 준비해 전달</b>하셔야 하므로, 출발 전 미리 환전해 오시는 것이 필수입니다. 그 외 식사·매너팁·개인경비는 별도로 추가 환전해 주세요.<br><br>
+      참고 환율: $1 ≈ 1,400원 / THB 1 ≈ 39원 내외(환율은 매일 변동되니 출발 전 재확인해 주세요).
+    </div>
+  </div>
+
+  <!-- 데이터 통신 -->
+  <div class="section">
+    <div class="section-head"><div class="section-num">9</div><div class="section-title">현지 데이터 통신 안내</div></div>
+    <div class="data-grid">
+      <div class="data-card">
+        <div class="dtitle">로밍</div>
+        <div class="dprice">1일 9,000원대~</div>
+        <div class="ddesc">통신사 자동/baro 로밍</div>
+      </div>
+      <div class="data-card">
+        <div class="dtitle">유심</div>
+        <div class="dprice">장기용 2~3만원대~</div>
+        <div class="ddesc">공항 수령 또는 사전 택배</div>
+      </div>
+      <div class="data-card">
+        <div class="dtitle">이심(eSIM)</div>
+        <div class="dprice">장기용 1.5~2만원대~</div>
+        <div class="ddesc">앱으로 즉시 설치</div>
+      </div>
+    </div>
+    <div class="alert alert-fairway">
+      📶 장기 체류 일정인 만큼 유심/이심은 넉넉한 데이터·기간의 상품을 선택하시는 것을 추천드리며, 가격은 통신사·판매처별 프로모션에 따라 달라질 수 있습니다.
+    </div>
+  </div>
+
+  <!-- 날씨 -->
+  <div class="section">
+    <div class="section-head"><div class="section-num">10</div><div class="section-title">일자별 날씨 정보</div></div>
+    <div class="weather-row">
+      <div class="weather-card">
+        <div class="date">12/05(토)</div>
+        <div class="icon">☀️</div>
+        <div class="high">29℃</div>
+        <div class="low">15℃</div>
+      </div>
+      <div class="weather-card">
+        <div class="date">12/08(화)</div>
+        <div class="icon">☀️</div>
+        <div class="high">28℃</div>
+        <div class="low">14℃</div>
+      </div>
+      <div class="weather-card">
+        <div class="date">12/11(금)</div>
+        <div class="icon">🌤️</div>
+        <div class="high">28℃</div>
+        <div class="low">13℃</div>
+      </div>
+      <div class="weather-card">
+        <div class="date">12/14(월)</div>
+        <div class="icon">☀️</div>
+        <div class="high">27℃</div>
+        <div class="low">13℃</div>
+      </div>
+    </div>
+    <div class="alert alert-gold">
+      🌄 12월 치앙마이는 건기로 맑고 쾌적하나, 산간 골프장 지역 특성상 아침·저녁으로 쌀쌀합니다(13~15℃ 내외). 낮에는 자외선이 강하니 대비가 필요합니다. 위 기온은 평년 평균 참고값입니다.
+    </div>
+  </div>
+
+  <!-- 준비물 -->
+  <div class="section">
+    <div class="section-head"><div class="section-num">11</div><div class="section-title">골프 여행 준비물</div></div>
+    <div class="prep-grid">
+      <div class="prep-card">
+        <div class="icon">🏌️</div>
+        <div class="title">골프 용품</div>
+        <ul>
+          <li>골프화, 골프장갑(여유분 포함)</li>
+          <li>골프공·티·마커 등 소모품</li>
+        </ul>
+      </div>
+      <div class="prep-card">
+        <div class="icon">🧥</div>
+        <div class="title">아침·저녁 방한</div>
+        <ul>
+          <li>얇은 긴팔·바람막이(산간지역 아침저녁 쌀쌀함)</li>
+          <li>낮에는 통기성 좋은 골프웨어</li>
+        </ul>
+      </div>
+      <div class="prep-card">
+        <div class="icon">🧴</div>
+        <div class="title">자외선 대비</div>
+        <ul>
+          <li>SPF50 이상 선크림(라운드 중 재도포용)</li>
+          <li>모자, 선글라스, 쿨토시</li>
+        </ul>
+      </div>
+      <div class="prep-card">
+        <div class="icon">💵</div>
+        <div class="title">현금 · 결제</div>
+        <ul>
+          <li>차량비 달러, 카트비·캐디피 바트화(사전 환전 필수)</li>
+          <li>매너팁, 개인경비용 추가 현금</li>
+        </ul>
+      </div>
+      <div class="prep-card">
+        <div class="icon">💊</div>
+        <div class="title">개인 상비약</div>
+        <ul>
+          <li>진통제, 파스, 소화제 등</li>
+        </ul>
+      </div>
+      <div class="prep-card">
+        <div class="icon">🎒</div>
+        <div class="title">기타 준비물</div>
+        <ul>
+          <li>여권(유효기간 6개월 이상 권장)</li>
+          <li>TDAC QR코드 캡처본, 보조배터리</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<div class="footer">
+  <div class="footer-inner">
+    <div class="footer-agent">담당 이경진 실장</div>
+    <div class="footer-sub">문준섭님 일행의 즐거운 치앙마이 골프텔 여행을 응원합니다 ⛳</div>
+    <div class="footer-btns">
+      <a class="footer-btn tel" href="tel:1544-5714">📞 1544-5714</a>
+      <a class="footer-btn kakao" href="http://pf.kakao.com/_xhxfxlKd/chat" target="_blank">💬 투어콕 카카오톡 채널</a>
+    </div>
+  </div>
+</div>
+
+<script>
+const sections = document.querySelectorAll('.section');
+const observer = new IntersectionObserver((entries)=>{
+  entries.forEach(entry=>{
+    if(entry.isIntersecting){
+      entry.target.classList.add('visible');
+      observer.unobserve(entry.target);
+    }
+  });
+},{threshold:0.1});
+sections.forEach(s=>observer.observe(s));
+</script>
+
+</body>
+</html>
