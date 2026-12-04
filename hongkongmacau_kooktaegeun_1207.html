@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>홍콩·마카오 여행 확정서 - 국태근·박준연님</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+<style>
+:root{
+  --fairway:#B8323D;
+  --fairway-dark:#4A0F18;
+  --fairway-bg:#FBEDEF;
+  --sunset:#C98A1E;
+  --sunset-bg:#FBF3E2;
+  --coral:#C1443C;
+  --coral-bg:#FDF1EF;
+  --gold:#D4A631;
+  --gold-bg:#FBF4E1;
+  --sea:#0E9BB5;
+  --sea-bg:#E6F6F9;
+  --sky-top:#F8ECEE;
+  --sky-bottom:#FBF6F6;
+  --text-main:#2A1A1D;
+  --text-sub:#6B5559;
+  --text-muted:#A08A8E;
+  --border:#F0DADD;
+  --shadow:0 4px 20px rgba(184,50,61,0.10);
+  --max-w:680px;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html,body{overflow-x:clip;}
+body{font-family:'Pretendard','Malgun Gothic',sans-serif;background:linear-gradient(180deg,var(--sky-top) 0%,var(--sky-bottom) 45%,#FDFAFA 100%);color:var(--text-main);font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased;word-break:keep-all;}
+a{text-decoration:none;color:inherit;}
+b,strong{font-weight:800;}
+.hl{color:var(--coral);font-weight:800;}
+
+/* top bar */
+.top-bar{width:100%;background:rgba(74,15,24,0.95);padding:10px 20px;position:sticky;top:0;z-index:20;}
+.top-bar-inner{max-width:var(--max-w);margin:0 auto;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;}
+.agent-info{color:#FBEDEF;font-size:15px;font-weight:500;}
+.agent-info b{color:#fff;}
+.top-btns{display:flex;gap:8px;}
+.top-btn{font-size:14.5px;font-weight:700;padding:7px 13px;border-radius:20px;background:rgba(255,255,255,0.15);color:#fff;transition:transform .15s ease-out,background .2s;}
+.top-btn:hover{background:rgba(255,255,255,0.28);}
+.top-btn:active{transform:scale(0.97);}
+.top-btn.kakao{background:#FEE500;color:#391B1B;}
+
+/* header */
+.header{width:100%;padding:24px 16px 20px;}
+.header-inner{max-width:var(--max-w);margin:0 auto;text-align:center;border-radius:26px;overflow:hidden;padding:46px 22px 38px;position:relative;
+  background:
+    radial-gradient(circle at 18% 18%,rgba(212,166,49,0.30),transparent 55%),
+    radial-gradient(circle at 85% 85%,rgba(224,96,122,0.30),transparent 50%),
+    linear-gradient(160deg,#1E070C 0%,#4A0F18 55%,#6B1B26 100%);
+  box-shadow:0 14px 34px rgba(30,7,12,0.30);}
+.header-inner::after{content:"🏮";position:absolute;right:18px;top:14px;font-size:30px;opacity:.35;}
+.header-tag{display:inline-block;font-size:13.5px;font-weight:800;letter-spacing:2.5px;color:var(--gold);border:1px solid rgba(212,166,49,0.55);padding:6px 16px;border-radius:20px;margin-bottom:18px;}
+.header-title{font-size:32px;font-weight:800;color:#fff;margin-bottom:10px;letter-spacing:-0.5px;line-height:1.3;}
+.header-subtitle{font-size:16px;color:rgba(255,255,255,0.85);font-weight:500;margin-bottom:26px;}
+.header-names{font-size:22px;font-weight:800;color:#fff;background:rgba(255,255,255,0.12);display:inline-block;padding:10px 24px;border-radius:14px;margin-bottom:22px;}
+.header-cta{display:inline-flex;align-items:center;gap:8px;background:var(--sunset);color:#fff;font-weight:800;font-size:17px;padding:13px 26px;border-radius:12px;box-shadow:0 8px 20px rgba(201,138,30,0.4);transition:transform .2s ease-out;}
+.header-cta:hover{transform:translateY(-2px);}
+.header-cta:active{transform:scale(0.97);}
+
+/* trip band */
+.trip-band{max-width:var(--max-w);margin:0 auto;padding:0 16px;}
+.trip-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;}
+.trip-item{background:#fff;border-radius:16px;padding:14px 6px;text-align:center;box-shadow:var(--shadow);border:1px solid var(--border);}
+.trip-item .ti{font-size:22px;margin-bottom:2px;}
+.trip-item .label{font-size:13px;color:var(--text-muted);font-weight:700;}
+.trip-item .value{font-size:16.5px;color:var(--fairway-dark);font-weight:800;}
+
+/* layout */
+.container{max-width:var(--max-w);margin:0 auto;padding:34px 18px 60px;}
+.section{margin-bottom:38px;}
+.section-head{display:flex;align-items:center;gap:10px;margin-bottom:16px;}
+.section-num{width:32px;height:32px;border-radius:50%;background:var(--fairway-dark);color:#fff;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:800;flex-shrink:0;}
+.section-title{font-size:21px;font-weight:800;color:var(--text-main);letter-spacing:-0.3px;}
+.section-title .si{margin-right:4px;}
+
+/* product */
+.product-link-box{display:flex;justify-content:space-between;align-items:center;gap:12px;background:#fff;border:1.5px solid var(--fairway);border-radius:16px;padding:16px 18px;box-shadow:var(--shadow);transition:transform .15s ease-out;}
+.product-link-box:hover{transform:scale(1.01);}
+.product-link-box .pt{font-weight:800;color:var(--fairway-dark);font-size:16.5px;line-height:1.45;}
+.product-link-box .ps{font-size:14px;color:var(--text-muted);margin-top:3px;}
+.product-link-box .arrow{font-size:22px;color:var(--fairway);flex-shrink:0;}
+.chip-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;}
+.chip{font-size:14.5px;font-weight:700;padding:7px 12px;border-radius:20px;background:var(--fairway-bg);color:var(--fairway-dark);border:1px solid var(--border);}
+.chip.sun{background:var(--sunset-bg);color:#9C4F1E;border-color:#F5CFB2;}
+
+/* alerts */
+.alert{border-radius:14px;padding:15px 16px 15px 16px;font-size:16px;line-height:1.75;margin-top:12px;display:flex;gap:12px;align-items:flex-start;}
+.alert .ai{font-size:22px;line-height:1.3;flex-shrink:0;}
+.alert .at{display:block;font-weight:800;margin-bottom:3px;font-size:16.5px;}
+.alert p+p{margin-top:8px;}
+.alert-fairway{background:var(--fairway-bg);border:1px solid var(--fairway);color:#4A0F18;}
+.alert-sunset{background:var(--sunset-bg);border:1px solid var(--sunset);color:#6E4E0E;}
+.alert-coral{background:var(--coral-bg);border:1px solid var(--coral);color:#8A2E27;}
+.alert-gold{background:var(--gold-bg);border:1px solid var(--gold);color:#6E540C;}
+.alert-sea{background:var(--sea-bg);border:1px solid var(--sea);color:#0A5566;}
+
+/* steps */
+.step-list{display:grid;gap:12px;}
+.step{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid var(--border);border-radius:16px;padding:16px;box-shadow:var(--shadow);}
+.step .sn{width:40px;height:40px;border-radius:12px;background:var(--fairway-bg);display:flex;align-items:center;justify-content:center;font-size:21px;flex-shrink:0;}
+.step .st{font-weight:800;font-size:16.5px;color:var(--fairway-dark);margin-bottom:2px;}
+.step .sd{font-size:15.5px;color:var(--text-sub);line-height:1.7;}
+
+/* flights */
+.flight-card{border-radius:18px;overflow:hidden;border:1px solid var(--border);box-shadow:var(--shadow);margin-bottom:14px;background:#fff;}
+.flight-header{background:linear-gradient(120deg,#1E070C,#6B1B26);color:#fff;padding:12px 18px;display:flex;justify-content:space-between;align-items:center;font-size:15px;font-weight:700;}
+.flight-header .code{color:var(--gold);font-weight:800;letter-spacing:.5px;}
+.flight-body{padding:20px 18px;}
+.flight-route{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px;gap:8px;}
+.flight-route .airport{text-align:center;min-width:0;}
+.flight-route .airport .code{font-size:30px;font-weight:800;color:var(--text-main);line-height:1.1;}
+.flight-route .airport .city{font-size:13.5px;color:var(--text-sub);margin-top:3px;}
+.flight-route .airport .time{font-size:16px;font-weight:800;color:var(--fairway);margin-top:4px;}
+.flight-route .mid{flex:1;text-align:center;padding:0 6px;}
+.flight-route .mid .dur{font-size:13.5px;color:var(--text-muted);font-weight:600;}
+.flight-route .mid .line{height:2px;background:var(--border);position:relative;margin:10px 0 6px;}
+.flight-route .mid .line::after{content:"✈";position:absolute;top:-11px;left:50%;transform:translateX(-50%);font-size:17px;color:var(--fairway);background:#fff;padding:0 4px;}
+.flight-badges{display:flex;flex-wrap:wrap;gap:8px;}
+.badge{font-size:14px;font-weight:700;color:var(--text-sub);background:#FBF3F4;border:1px solid var(--border);padding:5px 10px;border-radius:8px;}
+.badge.warn{background:var(--coral-bg);border-color:#F2C4BF;color:var(--coral);}
+
+/* baggage */
+.baggage-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.baggage-card{background:#fff;border:1px solid var(--border);border-radius:16px;padding:18px 16px;box-shadow:var(--shadow);}
+.baggage-card .icon{font-size:30px;margin-bottom:6px;}
+.baggage-card .title{font-size:15px;font-weight:700;color:var(--text-sub);}
+.baggage-card .amount{font-size:22px;font-weight:800;color:var(--fairway-dark);margin:2px 0 6px;}
+.baggage-card .desc{font-size:14px;color:var(--text-muted);line-height:1.6;}
+.pack-tip{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px;background:#fff;border:2px dashed var(--gold);border-radius:16px;padding:16px;margin-top:14px;text-align:center;}
+.pack-tip .pi{font-size:34px;}
+.pack-tip .pl{font-size:15px;font-weight:800;color:var(--fairway-dark);}
+.pack-tip .ps{font-size:13.5px;color:var(--text-muted);}
+.pack-tip .plus{font-size:20px;font-weight:800;color:var(--gold);}
+
+/* rounds */
+.round-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.round-card{border-radius:18px;overflow:hidden;background:#fff;box-shadow:var(--shadow);border:1px solid var(--border);}
+.round-header{background:linear-gradient(120deg,var(--fairway),#E0607A);color:#fff;padding:10px 16px;font-size:15px;font-weight:800;display:flex;justify-content:space-between;align-items:center;}
+.round-header span{font-size:13px;font-weight:700;background:rgba(255,255,255,0.18);padding:2px 9px;border-radius:10px;}
+.round-body{padding:14px 16px 16px;}
+.round-tee{font-size:13px;color:var(--text-muted);font-weight:700;}
+.round-time{font-size:34px;font-weight:800;color:var(--sunset);line-height:1.1;margin-bottom:8px;}
+.round-course{display:flex;align-items:center;gap:8px;font-size:15px;color:var(--text-sub);font-weight:600;}
+.round-course .flag{width:30px;height:30px;border-radius:50%;background:var(--fairway-bg);color:var(--fairway-dark);font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.round-card.last .round-header{background:linear-gradient(120deg,#9C4F1E,var(--sunset));}
+
+/* hotel */
+.hotel-card{border:2px solid var(--fairway);border-radius:20px;overflow:hidden;box-shadow:var(--shadow);background:#fff;}
+.hotel-header{background:linear-gradient(120deg,var(--fairway),#E0607A);color:#fff;padding:11px 18px;font-size:14.5px;font-weight:700;display:flex;justify-content:space-between;align-items:center;}
+.hotel-header span{background:#fff;color:var(--fairway);font-weight:800;padding:2px 11px;border-radius:12px;}
+.hotel-body{padding:18px;}
+.hotel-name{font-size:22px;font-weight:800;color:var(--text-main);}
+.hotel-en{font-size:14.5px;color:var(--text-muted);margin-top:2px;}
+.hotel-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:14px;}
+.hotel-fact{background:var(--fairway-bg);border-radius:12px;padding:10px 6px;text-align:center;}
+.hotel-fact .hi{font-size:20px;}
+.hotel-fact .hl2{font-size:12.5px;color:var(--text-muted);font-weight:700;}
+.hotel-fact .hv{font-size:14.5px;font-weight:800;color:var(--fairway-dark);}
+.spa-card{display:flex;gap:14px;align-items:center;background:linear-gradient(120deg,var(--sea-bg),#fff);border:1.5px solid var(--sea);border-radius:18px;padding:16px 18px;margin-top:14px;}
+.spa-card .si{font-size:40px;}
+.spa-card .stt{font-weight:800;font-size:17px;color:#0A5566;}
+.spa-card .sd{font-size:15px;color:var(--text-sub);line-height:1.6;}
+.spa-card .sd b{color:var(--coral);}
+
+/* cost */
+.cost-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.cost-card{background:#fff;border:1px solid var(--border);border-radius:16px;padding:16px;box-shadow:var(--shadow);border-top:4px solid var(--coral);}
+.cost-card .ci{font-size:26px;}
+.cost-card .ct{font-size:15px;font-weight:700;color:var(--text-sub);margin-top:4px;}
+.cost-card .cv{font-size:22px;font-weight:800;color:var(--coral);margin:2px 0;}
+.cost-card .cd{font-size:13.5px;color:var(--text-muted);line-height:1.55;}
+.calc-box{background:var(--fairway-dark);color:#fff;border-radius:18px;padding:18px;margin-top:14px;}
+.calc-box .ctitle{font-size:15px;font-weight:700;color:var(--gold);margin-bottom:10px;}
+.calc-row{display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px dashed rgba(255,255,255,0.2);font-size:15.5px;gap:10px;}
+.calc-row:last-child{border-bottom:0;}
+.calc-row .cvv{font-weight:800;font-size:17px;text-align:right;}
+.calc-row.total .cvv{color:var(--gold);font-size:20px;}
+
+/* visa */
+.visa-box{border:1.5px solid var(--fairway-dark);border-radius:20px;background:#fff;padding:20px;box-shadow:var(--shadow);}
+.visa-box .vtitle{font-weight:800;font-size:18px;color:var(--fairway-dark);margin-bottom:6px;}
+.visa-box .vdesc{font-size:15.5px;color:var(--text-sub);line-height:1.7;}
+.form-table{margin-top:14px;border:1px solid var(--border);border-radius:14px;overflow:hidden;}
+.form-row{display:grid;grid-template-columns:38% 62%;border-top:1px solid var(--border);}
+.form-row:first-child{border-top:0;}
+.form-row .fk{background:var(--fairway-bg);padding:11px 12px;font-size:14.5px;font-weight:700;color:var(--fairway-dark);display:flex;align-items:center;gap:6px;}
+.form-row .fv{padding:11px 12px;font-size:15px;font-weight:700;color:var(--text-main);overflow-wrap:anywhere;letter-spacing:.1px;}
+.visa-cta{display:flex;justify-content:space-between;align-items:center;background:linear-gradient(120deg,var(--gold),#E6BE75);color:#4A3308;font-weight:800;font-size:16px;padding:15px 18px;border-radius:14px;box-shadow:0 6px 16px rgba(212,166,49,0.35);margin:16px 0 10px;transition:transform .15s ease-out;}
+.visa-cta:active{transform:scale(0.98);}
+.visa-manual-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+.visa-manual-card{background:var(--fairway-bg);border:1px solid var(--border);border-radius:14px;padding:13px;font-size:14.5px;color:var(--fairway-dark);text-align:center;font-weight:800;transition:transform .15s ease-out;}
+.visa-manual-card:active{transform:scale(0.97);}
+.visa-manual-card .vicon{font-size:22px;margin-bottom:2px;}
+
+/* exchange */
+.pay-hero{display:flex;align-items:center;gap:16px;background:linear-gradient(120deg,#1677FF,#4EA0FF);color:#fff;border-radius:20px;padding:20px;box-shadow:0 10px 24px rgba(22,119,255,0.25);}
+.pay-hero .pi{width:58px;height:58px;border-radius:16px;background:rgba(255,255,255,0.2);display:flex;align-items:center;justify-content:center;font-size:30px;flex-shrink:0;}
+.pay-hero .pt{font-size:20px;font-weight:800;}
+.pay-hero .pd{font-size:15px;opacity:.92;}
+.no-ex{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px;}
+.no-ex div{background:#fff;border:1px solid var(--border);border-radius:14px;padding:12px;text-align:center;font-size:15px;font-weight:700;color:var(--text-sub);box-shadow:var(--shadow);}
+.no-ex div b{display:block;font-size:24px;}
+.rate-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:12px;}
+.rate-card{background:var(--gold-bg);border:1px solid #EBD9A6;border-radius:14px;padding:12px 6px;text-align:center;}
+.rate-card .rl{font-size:13px;color:#8A6E1E;font-weight:700;}
+.rate-card .rv{font-size:16.5px;font-weight:800;color:#5A440A;}
+.ap-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:12px;}
+.ap-step{background:#fff;border:1px solid var(--border);border-radius:16px;padding:14px 10px;text-align:center;box-shadow:var(--shadow);}
+.ap-step .an{display:inline-block;width:24px;height:24px;border-radius:50%;background:#1677FF;color:#fff;font-size:13px;font-weight:800;line-height:24px;}
+.ap-step .ai{font-size:26px;margin:6px 0 2px;}
+.ap-step .at{font-size:14.5px;font-weight:800;color:var(--text-main);line-height:1.4;}
+.ap-step .ad{font-size:12.5px;color:var(--text-muted);margin-top:2px;line-height:1.45;}
+
+/* data */
+.data-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;}
+.data-card{background:#fff;border:1px solid var(--border);border-radius:16px;padding:14px 10px;text-align:center;box-shadow:var(--shadow);}
+.data-card .di{font-size:26px;}
+.data-card .dtitle{font-size:15px;font-weight:800;color:var(--fairway-dark);margin:2px 0;}
+.data-card .dprice{font-size:15px;font-weight:800;color:var(--sunset);}
+.data-card .ddesc{font-size:13px;color:var(--text-muted);margin-top:6px;line-height:1.5;}
+
+/* weather */
+.weather-row{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;}
+.weather-card{background:#fff;border:1px solid var(--border);border-radius:16px;padding:14px 4px;text-align:center;box-shadow:var(--shadow);}
+.weather-card.kr{background:#EEF3FA;border-color:#D5E0F0;}
+.weather-card .date{font-size:13.5px;font-weight:800;color:var(--text-sub);}
+.weather-card .place{font-size:12px;color:var(--text-muted);margin-bottom:4px;}
+.weather-card .icon{font-size:28px;margin-bottom:6px;}
+.weather-card .high{font-size:18px;font-weight:800;color:var(--sunset);}
+.weather-card.kr .high{color:#3D6CB3;}
+.weather-card .low{font-size:14px;color:var(--text-muted);}
+
+/* prep */
+.prep-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.prep-card{background:#fff;border:1px solid var(--border);border-radius:16px;padding:16px;box-shadow:var(--shadow);}
+.prep-card.hot{border:1.5px solid var(--sea);background:linear-gradient(160deg,var(--sea-bg),#fff 60%);}
+.prep-card .icon{font-size:28px;margin-bottom:4px;}
+.prep-card .title{font-weight:800;font-size:16px;color:var(--fairway-dark);margin-bottom:6px;}
+.prep-card ul{padding-left:17px;font-size:15px;color:var(--text-sub);line-height:1.75;}
+
+/* checklist */
+.check-list{display:grid;gap:10px;}
+.check-item{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid var(--border);border-radius:16px;padding:14px 16px;box-shadow:var(--shadow);}
+.check-item .ci{width:38px;height:38px;border-radius:12px;background:var(--fairway-bg);display:flex;align-items:center;justify-content:center;font-size:20px;flex-shrink:0;}
+.check-item.warn .ci{background:var(--coral-bg);}
+.check-item .ct{font-weight:800;font-size:16px;color:var(--fairway-dark);}
+.check-item.warn .ct{color:var(--coral);}
+.check-item .cd{font-size:15px;color:var(--text-sub);line-height:1.65;}
+
+/* tips */
+.tip-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.tip-card{background:#fff;border-radius:16px;padding:16px;box-shadow:var(--shadow);border:1px solid var(--border);border-left:5px solid var(--sunset);}
+.tip-card .tt{font-weight:800;font-size:16px;color:var(--text-main);margin-bottom:4px;}
+.tip-card .td{font-size:14.5px;color:var(--text-sub);line-height:1.65;}
+
+/* footer */
+.footer{width:100%;background:#1E070C;padding:34px 20px;}
+.footer-inner{max-width:var(--max-w);margin:0 auto;text-align:center;}
+.footer-agent{color:#fff;font-size:17px;font-weight:800;margin-bottom:6px;}
+.footer-sub{color:rgba(255,255,255,0.65);font-size:15px;margin-bottom:18px;}
+.footer-btns{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;}
+.footer-btn{padding:11px 20px;border-radius:12px;font-weight:800;font-size:15.5px;transition:transform .15s ease-out;}
+.footer-btn:active{transform:scale(0.97);}
+.footer-btn.tel{background:var(--sunset);color:#fff;}
+.footer-btn.kakao{background:#FEE500;color:#391B1B;}
+
+@media (max-width:600px){
+  .weather-row{grid-template-columns:repeat(3,minmax(0,1fr));}
+  .ap-steps{grid-template-columns:1fr;}
+  .ap-step{display:flex;align-items:center;gap:12px;text-align:left;}
+  .ap-step .ai{margin:0;}
+}
+@media (max-width:480px){
+  body{font-size:17px;}
+  .container{padding-left:14px;padding-right:14px;}
+  .header-title{font-size:25px;}
+  .header-inner{padding:38px 18px 32px;}
+  .trip-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .round-grid,.prep-grid,.tip-grid,.cost-grid{grid-template-columns:1fr;}
+  .data-grid{grid-template-columns:1fr;}
+  .data-card{display:grid;grid-template-columns:40px 1fr;text-align:left;column-gap:10px;align-items:center;}
+  .data-card .di{grid-row:span 3;}
+  .data-card .ddesc{margin-top:2px;}
+  .hotel-facts{grid-template-columns:repeat(3,minmax(0,1fr));}
+  .flight-route .airport .code{font-size:25px;}
+  .agent-info{display:none;}
+  .top-bar-inner{justify-content:center;}
+  .pack-tip{grid-template-columns:1fr;gap:4px;}
+}
+@media (max-width:400px){
+  .baggage-grid,.no-ex{grid-template-columns:1fr;}
+  .form-row{grid-template-columns:1fr;}
+  .form-row .fk{padding-bottom:4px;}
+  .visa-manual-grid{grid-template-columns:1fr;}
+}
+.flight-route .mid .dur{white-space:nowrap;}
+@media (max-width:480px){
+  .flight-route .mid .dur{font-size:12px;}
+  .header-inner::after{display:none;}
+  .calc-row{flex-direction:column;align-items:flex-start;gap:2px;}
+  .calc-row .cvv{text-align:left;}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;}}
+.gate-map{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;align-items:center;gap:6px;background:#fff;border:1px solid var(--border);border-radius:18px;padding:18px 12px;box-shadow:var(--shadow);text-align:center;}
+.gate-map .gm{font-size:28px;}
+.gate-map .gl{font-size:14px;font-weight:800;color:var(--fairway-dark);line-height:1.35;}
+.gate-map .gs{font-size:12.5px;color:var(--text-muted);}
+.gate-map .ar{font-size:20px;color:var(--fairway);font-weight:800;}
+.gate-b{display:inline-block;background:var(--fairway);color:#fff;border-radius:10px;padding:2px 10px;font-weight:800;}
+.slip-card{border:2.5px solid var(--coral);border-radius:20px;background:linear-gradient(160deg,#FFF5F4,#fff 60%);padding:20px;box-shadow:0 10px 26px rgba(193,68,60,0.18);margin-top:14px;}
+.slip-card .sh{display:flex;align-items:center;gap:12px;margin-bottom:10px;}
+.slip-card .sh .si{width:52px;height:52px;border-radius:16px;background:var(--coral);display:flex;align-items:center;justify-content:center;font-size:28px;flex-shrink:0;}
+.slip-card .st{font-size:19px;font-weight:800;color:var(--coral);line-height:1.35;}
+.slip-card p{font-size:16px;color:var(--text-main);line-height:1.75;}
+.slip-card p+p{margin-top:8px;}
+.slip-flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:14px;}
+.slip-flow div{background:#fff;border:1px solid #F2C4BF;border-radius:12px;padding:10px 6px;text-align:center;font-size:13.5px;font-weight:700;color:var(--text-sub);line-height:1.4;}
+.slip-flow div b{display:block;font-size:22px;}
+.move-card{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:8px;background:#fff;border:1px solid var(--border);border-radius:18px;padding:18px 14px;box-shadow:var(--shadow);text-align:center;}
+.move-card .mc{font-size:30px;}
+.move-card .ml{font-size:16px;font-weight:800;color:var(--fairway-dark);}
+.move-card .ms{font-size:13px;color:var(--text-muted);line-height:1.4;}
+.move-card .mar{font-size:13px;font-weight:700;color:var(--sunset);}
+.move-card .mar b{display:block;font-size:22px;}
+@media (max-width:480px){.gate-map{grid-template-columns:1fr;}.gate-map .ar{transform:rotate(90deg);}.slip-flow{grid-template-columns:1fr;}}
+</style>
+</head>
+<body>
+
+<div class="top-bar"><div class="top-bar-inner">
+  <div class="agent-info">담당 <b>이경진 실장</b> · 모두투어 투어콕</div>
+  <div class="top-btns">
+    <a class="top-btn" href="tel:1544-5714">📞 전화상담</a>
+    <a class="top-btn kakao" href="http://pf.kakao.com/_xhxfxlKd/chat" target="_blank" rel="noopener">💬 카카오톡</a>
+  </div>
+</div></div>
+
+<header class="header"><div class="header-inner">
+  <div class="header-tag">TRAVEL CONFIRMATION</div>
+  <div class="header-title">홍콩·마카오 여행 확정서</div>
+  <div class="header-subtitle">인천국제공항 출발 · 핵심투어 2박 4일 · 노옵션 ALL포함</div>
+  <div class="header-names">국태근 · 박준연님</div><br>
+  <a class="header-cta" href="https://www.modetour.com/package/114710431?MLoc=99&Pnum=114710431&ANO=1772510&sno=C2181215&thru=crs" target="_blank" rel="noopener">🔗 여행상품 확인하기</a>
+</div></header>
+
+<div class="trip-band"><div class="trip-grid">
+  <div class="trip-item"><div class="ti">🛫</div><div class="label">출발일</div><div class="value">12.07(월)</div></div>
+  <div class="trip-item"><div class="ti">🛬</div><div class="label">귀국일</div><div class="value">12.10(목)</div></div>
+  <div class="trip-item"><div class="ti">🗓️</div><div class="label">일정</div><div class="value">2박 4일</div></div>
+  <div class="trip-item"><div class="ti">🎫</div><div class="label">투어타입</div><div class="value">노옵션 패키지</div></div>
+</div></div>
+
+<main class="container">
+
+<!-- 1 -->
+<section class="section">
+  <div class="section-head"><div class="section-num">1</div><div class="section-title">상품 안내</div></div>
+  <a class="product-link-box" href="https://www.modetour.com/package/114710431?MLoc=99&Pnum=114710431&ANO=1772510&sno=C2181215&thru=crs" target="_blank" rel="noopener">
+    <div><div class="pt">[출발확정][노옵션/ALL포함] 홍콩+마카오 핵심투어 2박4일</div><div class="ps">저녁출발 · 꽉찬일정 · 모두투어 상품 바로가기</div></div>
+    <span class="arrow">↗</span>
+  </a>
+  <div class="chip-row">
+    <span class="chip">✅ 옵션 ALL포함($105 상당)</span>
+    <span class="chip">🏛️ 유네스코 세계문화유산</span>
+    <span class="chip">🌃 홍콩·마카오 야경</span>
+    <span class="chip sun">🚌 전일 관광</span>
+  </div>
+  <div class="alert alert-fairway">
+    <span class="ai">✔️</span>
+    <div>선택관광이 모두 포함된 <b>노옵션 상품</b>입니다. 현지에서 따로 내실 비용은 <b>가이드/기사 경비 1인 $40</b>뿐입니다.</div>
+  </div>
+</section>
+
+<!-- 2 -->
+<section class="section">
+  <div class="section-head"><div class="section-num">2</div><div class="section-title">인천공항 체크인 안내</div></div>
+  <div class="alert alert-coral" style="margin-top:0;margin-bottom:14px">
+    <span class="ai">⏰</span>
+    <div><span class="at">인천공항 미팅이 없습니다 · 출발 2~3시간 전 도착 필수</span>12/7(월) 19:15 출발 기준 <b>16:15~17:15 사이</b>에 인천공항에 도착하셔서 개별적으로 수속해 주세요. 수속 마감 이후에는 탑승이 불가합니다.</div>
+  </div>
+  <div class="step-list">
+    <div class="step"><div class="sn">🏢</div><div><div class="st">인천공항 제1여객터미널(T1) 3층 출국장</div><div class="sd"><b>F 카운터</b>가 이스타항공 카운터입니다.</div></div></div>
+    <div class="step"><div class="sn">📲</div><div><div class="st">온라인 체크인 (좌석 무료 지정)</div><div class="sd">출발 <b>24시간 전(12/6 일요일 19:15)</b>부터 이스타항공 홈페이지·앱에서 온라인 체크인으로 <b>무료 좌석 지정과 탑승 QR</b>을 받으실 수 있습니다. 항공사 예약번호 <span class="hl">O6EMTP</span></div></div></div>
+    <div class="step"><div class="sn">🎫</div><div><div class="st">온라인이 어려우시면 공항에서</div><div class="sd">출발 당일 F 카운터에서 여권을 제시하고 티켓팅·좌석 배정·수하물 위탁을 하시면 됩니다.</div></div></div>
+  </div>
+  <a class="visa-cta" href="https://www.eastarjet.com" target="_blank" rel="noopener">✈️ 이스타항공 온라인 체크인 바로가기<span>↗</span></a>
+  <div class="alert alert-sunset">
+    <span class="ai">🍽️</span>
+    <div><span class="at">기내식이 제공되지 않습니다</span><p>생수·음료도 제공되지 않으니, 식사는 탑승 전 미리 드시거나 면세구역 내에서 구매 후 탑승해 주세요.</p><p>기내에서는 <b>체크카드 사용이 불가</b>하니 신용카드 또는 현금만 준비해 주세요.</p></div>
+  </div>
+</section>
+
+<!-- 3 -->
+<section class="section">
+  <div class="section-head"><div class="section-num">3</div><div class="section-title">항공편 정보</div></div>
+  <div class="flight-card">
+    <div class="flight-header"><span>🛫 가는 날 · 이스타항공</span><span class="code">ZE861</span></div>
+    <div class="flight-body">
+      <div class="flight-route">
+        <div class="airport"><div class="code">ICN</div><div class="city">인천 T1</div><div class="time">12.07(월) 19:15</div></div>
+        <div class="mid"><div class="dur">직항</div><div class="line"></div><div class="dur">약 4시간 20분</div></div>
+        <div class="airport"><div class="code">HKG</div><div class="city">홍콩</div><div class="time">12.07(월) 22:35</div></div>
+      </div>
+      <div class="flight-badges"><span class="badge">🧳 위탁 15kg</span><span class="badge">👜 기내 10kg</span><span class="badge warn">🍽️ 기내식 없음</span><span class="badge">💺 좌석 미지정</span></div>
+    </div>
+  </div>
+  <div class="flight-card">
+    <div class="flight-header"><span>🛬 오는 날 · 이스타항공</span><span class="code">ZE862</span></div>
+    <div class="flight-body">
+      <div class="flight-route">
+        <div class="airport"><div class="code">HKG</div><div class="city">홍콩</div><div class="time">12.10(목) 00:05</div></div>
+        <div class="mid"><div class="dur">직항</div><div class="line"></div><div class="dur">약 3시간 50분</div></div>
+        <div class="airport"><div class="code">ICN</div><div class="city">인천</div><div class="time">12.10(목) 04:55</div></div>
+      </div>
+      <div class="flight-badges"><span class="badge">🧳 위탁 15kg</span><span class="badge">👜 기내 10kg</span><span class="badge warn">🍽️ 기내식 없음</span><span class="badge">💺 좌석 미지정</span></div>
+    </div>
+  </div>
+  <div class="alert alert-gold">
+    <span class="ai">🌙</span>
+    <div><p>오는 편은 <b>12/10(목) 00:05</b>, 즉 <b>12/9(수) 밤 자정 직후</b> 출발하는 비행기입니다.</p><p>인천 도착은 <b>새벽 04:55</b>이니 공항버스 첫차 시간이나 주차·픽업 등 <b>귀가 방법을 미리</b> 확인해 두세요.</p><p>표시된 시간은 모두 현지 시간이며, 홍콩·마카오는 한국보다 <b>1시간 느립니다.</b></p></div>
+  </div>
+</section>
+
+<!-- 4 -->
+<section class="section">
+  <div class="section-head"><div class="section-num">4</div><div class="section-title">수하물 안내</div></div>
+  <div class="baggage-grid">
+    <div class="baggage-card"><div class="icon">🧳</div><div class="title">무료 위탁수하물</div><div class="amount">1개 · 15kg</div><div class="desc">1인 기준 · 초과 시 공항에서 추가 요금 발생</div></div>
+    <div class="baggage-card"><div class="icon">👜</div><div class="title">허용 기내수하물</div><div class="amount">10kg</div><div class="desc">1인 기준 · 액체류는 100ml 이하 용기, 1L 지퍼백 1개까지</div></div>
+  </div>
+</section>
+
+<!-- 5 -->
+<section class="section">
+  <div class="section-head"><div class="section-num">5</div><div class="section-title">현지 가이드 &amp; 행사 정보</div></div>
+  <div class="hotel-card">
+    <div class="hotel-header">👤 현지 행사 정보<span>33명</span></div>
+    <div class="hotel-body">
+      <div class="check-list">
+        <div class="check-item"><div class="ci">🧑‍💼</div><div><div class="ct">홍콩 가이드 · 계성국</div><div class="cd"><a href="tel:+85255636142"><b>852-5563-6142</b></a></div></div></div>
+        <div class="check-item warn"><div class="ci">🚨</div><div><div class="ct">현지 비상연락처 · 전송현 실장</div><div class="cd"><a href="tel:+85265007887"><b>852-6500-7887</b></a></div></div></div>
+      </div>
+      <div class="hotel-facts">
+        <div class="hotel-fact"><div class="hi">👥</div><div class="hl2">행사인원</div><div class="hv">33명</div></div>
+        <div class="hotel-fact"><div class="hi">🚌</div><div class="hl2">차량</div><div class="hv">45인승</div></div>
+        <div class="hotel-fact"><div class="hi">🪧</div><div class="hl2">피켓</div><div class="hv">모두투어</div></div>
+      </div>
+    </div>
+  </div>
+  <div class="alert alert-fairway"><span class="ai">📞</span><div>한국 휴대폰으로 거실 때는 번호 앞에 <b>+852</b>를 붙여 주세요. 번호를 누르면 바로 연결됩니다.</div></div>
+</section>
+
+<!-- 6 -->
+<section class="section">
+  <div class="section-head"><div class="section-num">6</div><div class="section-title">홍콩 공항 가이드 미팅</div></div>
+  <div class="gate-map">
+    <div><div class="gm">🧳</div><div class="gl">수하물 찾기</div><div class="gs">입국심사 후</div></div>
+    <div class="ar">→</div>
+    <div><div class="gm">🚪</div><div class="gl"><span class="gate-b">B 게이트</span></div><div class="gs">로 나오세요</div></div>
+    <div class="ar">→</div>
+    <div><div class="gm">🪧</div><div class="gl">[모두투어] 피켓</div><div class="gs">가이드와 미팅</div></div>
+  </div>
+  <div class="alert alert-gold">
+    <span class="ai">↪️</span>
+    <div><b>A 게이트로 나오셨다면</b> B 게이트 쪽으로 이동해 주세요. 약 2~3분 걸립니다.</div>
+  </div>
+</section>
+
+<!-- 7 -->
+<section class="section">
+  <div class="section-head"><div class="section-num">7</div><div class="section-title">입국 &amp; 마카오 이동 안내</div></div>
+  <div class="move-card">
+    <div><div class="mc">🏙️</div><div class="ml">홍콩</div><div class="ms">가이드와 헤어짐</div></div>
+    <div class="mar"><b>➡️</b>이동 시<br>가이드 미동행</div>
+    <div><div class="mc">🎰</div><div class="ml">마카오</div><div class="ms">도착 후 가이드 대기</div></div>
+  </div>
+  <div class="alert alert-sunset">
+    <span class="ai">🧭</span>
+    <div>일정 중 <b>홍콩에서 마카오로 이동</b>할 때는 <b>가이드가 동행하지 않습니다.</b> 마카오에 도착하시면 마카오 가이드가 기다리고 있으니 안내에 따라 이동해 주세요.</div>
+  </div>
+  <div class="slip-card">
+    <div class="sh"><div class="si">🛂</div><div class="st">마카오 입국 허가증(흰 종이)<br>절대 분실하지 마세요!</div></div>
+    <p>마카오 입국심사를 마치면 <b>하얀 허가증 같은 종이</b>를 여권에 넣어 줍니다.</p>
+    <p>이 종이는 <b>절대 분실하시면 안 됩니다!</b> 여권에 그대로 끼워 두시고, 여권은 가방 안에 잘 보관해 주세요.</p>
+    <div class="slip-flow">
+      <div><b>🛂</b>마카오 입국심사</div>
+      <div><b>📄</b>흰 허가증 수령</div>
+      <div><b>🎒</b>여권에 끼워 가방 보관</div>
+    </div>
+  </div>
+  <div class="alert alert-fairway">
+    <span class="ai">📝</span>
+    <div>홍콩·마카오는 한국 여권 소지자의 경우 <b>별도 입국신고서 작성 없이</b> 여권만으로 입국합니다. 홍콩 입국 때 받는 작은 입국 확인 종이도 여권에 함께 보관해 주세요.</div>
+  </div>
+</section>
+
+<!-- 8 -->
+<section class="section">
+  <div class="section-head"><div class="section-num">8</div><div class="section-title">투숙 호텔</div></div>
+  <div class="hotel-card">
+    <div class="hotel-header">🏨 전 일정 투숙<span>2박</span></div>
+    <div class="hotel-body">
+      <div class="hotel-name">돌셋 츈완 호텔</div>
+      <div class="hotel-en">Dorsett Tsuen Wan, Hong Kong</div>
+      <div class="hotel-facts">
+        <div class="hotel-fact"><div class="hi">📍</div><div class="hl2">위치</div><div class="hv">홍콩 츈완</div></div>
+        <div class="hotel-fact"><div class="hi">🌙</div><div class="hl2">숙박</div><div class="hv">2박</div></div>
+        <div class="hotel-fact"><div class="hi">🔌</div><div class="hl2">전압</div><div class="hv">220V G타입</div></div>
+      </div>
+    </div>
+  </div>
+  <div class="spa-card" style="border-color:var(--sunset);background:linear-gradient(120deg,var(--sunset-bg),#fff)">
+    <div class="si">🧴</div>
+    <div><div class="stt" style="color:#6E4E0E">홍콩 호텔 일회용품 미제공</div><div class="sd">환경보호를 위해 <b>칫솔·치약 등 일회용 세면용품과 플라스틱 생수병</b>이 객실에 없습니다. 개인적으로 챙겨 와 주세요.</div></div>
+  </div>
+</section>
+
+<!-- 9 -->
+<section class="section">
+  <div class="section-head"><div class="section-num">9</div><div class="section-title">불포함 사항</div></div>
+  <div class="cost-grid">
+    <div class="cost-card"><div class="ci">🧑‍💼</div><div class="ct">가이드/기사 경비</div><div class="cv">$40 / 1인</div><div class="cd">성인·아동 동일 · 미국달러(USD)로 현지 지불</div></div>
+    <div class="cost-card" style="border-top-color:var(--fairway)"><div class="ci">✅</div><div class="ct">선택관광</div><div class="cv" style="color:var(--fairway)">추가 비용 없음</div><div class="cd">노옵션 상품 · 옵션 ALL포함($105 상당)</div></div>
+  </div>
+  <div class="calc-box">
+    <div class="ctitle">🧮 두 분 가이드/기사 경비</div>
+    <div class="calc-row"><span>1인 $40 × 2명</span><span class="cvv">$80 · 약 10만 7천원</span></div>
+  </div>
+</section>
+
+<!-- 10 -->
+<section class="section">
+  <div class="section-head"><div class="section-num">10</div><div class="section-title">환전 · 결제 안내</div></div>
+  <div class="pay-hero" style="background:linear-gradient(120deg,#F7C600,#FFE14D);color:#3A2A00;box-shadow:0 10px 24px rgba(247,198,0,0.3)">
+    <div class="pi">💛</div>
+    <div><div class="pt">카카오페이 사용이 편리해요</div><div class="pd">홍콩·마카오에서는 카카오페이를 쓸 수 있는 곳이 많아 개인경비 결제에 아주 편리합니다.</div></div>
+  </div>
+  <div class="no-ex">
+    <div style="border:1.5px solid var(--coral);background:var(--coral-bg)"><b>💵</b><span style="color:var(--coral)">미국달러 1인 $40</span><br><span style="font-size:13px;font-weight:600">가이드/기사 경비용</span></div>
+    <div><b>💴</b>현금은 홍콩달러(HKD)<br><span style="font-size:13px;font-weight:600">마카오에서도 사용 가능</span></div>
+  </div>
+  <div class="rate-grid">
+    <div class="rate-card"><div class="rl">1 홍콩달러</div><div class="rv">약 170원</div></div>
+    <div class="rate-card"><div class="rl">한국돈 1만원</div><div class="rv">약 58 HKD</div></div>
+    <div class="rate-card"><div class="rl">1 미국달러</div><div class="rv">약 1,335원</div></div>
+  </div>
+  <div class="alert alert-sea">
+    <span class="ai">💡</span>
+    <div><p><b>가이드/기사 경비($40)</b>는 미국달러(USD)로 준비해 주세요.</p><p>그 외 개인경비는 <b>카카오페이</b>로 결제하시거나, 현금이 필요할 때는 <b>홍콩달러(HKD)</b>를 사용하시면 됩니다. 홍콩달러는 마카오에서도 그대로 쓸 수 있습니다.</p><p>카카오페이 앱에서 해외결제가 켜져 있는지 출발 전에 확인해 주세요. 환율은 2026년 12월 초 기준 대략적인 참고값입니다.</p></div>
+  </div>
+</section>
+
+<!-- 11 -->
+<section class="section">
+  <div class="section-head"><div class="section-num">11</div><div class="section-title">전자담배 소지 · 흡연 금지</div></div>
+  <div class="slip-card" style="margin-top:0">
+    <div class="sh"><div class="si">🚭</div><div class="st">홍콩·마카오는 전자담배 소지·반입 금지</div></div>
+    <p>전자담배 기기, 액상형·궐련형 카트리지 등은 <b>소지·반입이 불가</b>합니다. 적발 시 홍콩 수출입 조례에 따라 <b>최고 징역 2년, 최고 벌금 홍콩달러 50만불</b>의 처벌을 받을 수 있습니다.</p>
+    <p>금연장소에서 흡연 시에도 과태료 홍콩달러 1,500불 또는 최고 벌금 5,000불이 부과될 수 있으니, <b>아예 휴대하지 않으시길</b> 권장드립니다.</p>
+  </div>
+</section>
+
+<!-- 12 -->
+<section class="section">
+  <div class="section-head"><div class="section-num">12</div><div class="section-title">현지 데이터 통신</div></div>
+  <div class="data-grid">
+    <div class="data-card"><div class="di">📡</div><div class="dtitle">통신사 로밍</div><div class="dprice">1일 약 1만~1.3만원</div><div class="ddesc">번호 그대로, 설정 없이 바로 사용. 가장 간편</div></div>
+    <div class="data-card"><div class="di">💾</div><div class="dtitle">여행자 유심</div><div class="dprice">4일 약 7천~1.2만원</div><div class="ddesc">가장 저렴. 교체 중 한국 문자 수신 불가</div></div>
+    <div class="data-card"><div class="di">📶</div><div class="dtitle">이심(eSIM)</div><div class="dprice">4일 약 8천~1.5만원</div><div class="ddesc">QR로 설치, 한국 번호 유지. 지원 기종 확인</div></div>
+  </div>
+  <div class="alert alert-fairway"><span class="ai">💬</span><div>홍콩·마카오는 카카오톡·구글 등 <b>모든 앱을 제한 없이</b> 사용할 수 있습니다. 홍콩·마카오 <b>두 지역 모두 되는 상품</b>인지 확인 후 구매해 주세요. 가격은 대략적인 시세입니다.</div></div>
+</section>
+
+<!-- 13 -->
+<section class="section">
+  <div class="section-head"><div class="section-num">13</div><div class="section-title">일자별 날씨</div></div>
+  <div class="weather-row" style="grid-template-columns:repeat(4,minmax(0,1fr))">
+    <div class="weather-card kr"><div class="date">12/07(월)</div><div class="place">인천 출국</div><div class="icon">🥶</div><div class="high">5℃</div><div class="low">-3℃</div></div>
+    <div class="weather-card"><div class="date">12/08(화)</div><div class="place">홍콩·마카오</div><div class="icon">🌤️</div><div class="high">21℃</div><div class="low">16℃</div></div>
+    <div class="weather-card"><div class="date">12/09(수)</div><div class="place">홍콩·마카오</div><div class="icon">⛅</div><div class="high">21℃</div><div class="low">16℃</div></div>
+    <div class="weather-card kr"><div class="date">12/10(목)</div><div class="place">인천 새벽 도착</div><div class="icon">🥶</div><div class="high">4℃</div><div class="low">-4℃</div></div>
+  </div>
+  <div class="alert alert-fairway"><span class="ai">🧥</span><div><p>12월 홍콩·마카오는 낮 20~21℃, 아침저녁 15~16℃로 <b>선선한 가을 날씨</b>입니다(평년 기온 기준 참고값). 얇은 긴팔에 가벼운 겉옷을 챙겨 주세요.</p><p>출발일과 새벽 도착일 한국은 <b>영하권</b>입니다. 두꺼운 외투는 공항 코트룸 보관 서비스를 이용하시거나, 얇은 패딩을 겹쳐 입으시면 편합니다.</p></div></div>
+</section>
+
+<!-- 14 -->
+<section class="section">
+  <div class="section-head"><div class="section-num">14</div><div class="section-title">여행 준비물</div></div>
+  <div class="prep-grid">
+    <div class="prep-card"><div class="icon">👕</div><div class="title">옷차림</div><ul><li>얇은 긴팔 + 가벼운 겉옷</li><li>많이 걷는 일정 · 편한 운동화</li><li>한국 출도착용 패딩</li></ul></div>
+    <div class="prep-card hot" style="border-color:var(--sunset);background:linear-gradient(160deg,var(--sunset-bg),#fff 60%)"><div class="icon">🧴</div><div class="title">세면 · 개인용품 (필수)</div><ul><li><b>칫솔, 치약</b> 등 세면용품</li><li>개인 물병 또는 생수</li></ul></div>
+    <div class="prep-card"><div class="icon">💳</div><div class="title">결제</div><ul><li>가이드 경비용 USD $40/인</li><li>카카오페이 해외결제 설정</li><li>소액 홍콩달러(HKD)</li></ul></div>
+    <div class="prep-card"><div class="icon">🎒</div><div class="title">기타</div><ul><li>여권(유효기간 6개월 이상)</li><li>멀티 어댑터(220V, <b>G타입</b>)</li><li>보조배터리(기내 휴대)</li></ul></div>
+  </div>
+</section>
+
+<!-- 15 -->
+<section class="section">
+  <div class="section-head"><div class="section-num">15</div><div class="section-title">출발 전 체크리스트</div></div>
+  <div class="check-list">
+    <div class="check-item"><div class="ci">🛂</div><div><div class="ct">여권 유효기간 6개월 이상</div><div class="cd">출국일 기준으로 확인해 주세요.</div></div></div>
+    <div class="check-item"><div class="ci">📲</div><div><div class="ct">이스타항공 온라인 체크인</div><div class="cd">12/6(일) 19:15부터 · 예약번호 O6EMTP</div></div></div>
+    <div class="check-item"><div class="ci">💵</div><div><div class="ct">미국달러 1인 $40</div><div class="cd">가이드/기사 경비용 · 두 분 합계 $80</div></div></div>
+    <div class="check-item warn"><div class="ci">🛂</div><div><div class="ct">마카오 입국 허가증(흰 종이) 보관</div><div class="cd">여권에 끼워 두고 절대 분실하지 마세요.</div></div></div>
+    <div class="check-item warn"><div class="ci">🚭</div><div><div class="ct">전자담배 가져가지 않기</div><div class="cd">홍콩·마카오 소지·반입 금지</div></div></div>
+    <div class="check-item warn"><div class="ci">🔋</div><div><div class="ct">보조배터리는 반드시 기내 휴대</div><div class="cd">위탁 수하물에 넣으면 안 됩니다.</div></div></div>
+    <div class="check-item"><div class="ci">🚕</div><div><div class="ct">귀국 날 새벽 귀가 방법</div><div class="cd">12/10(목) 04:55 인천 도착 · 첫차·주차·픽업 확인</div></div></div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer"><div class="footer-inner">
+  <div class="footer-agent">담당 이경진 실장</div>
+  <div class="footer-sub">국태근·박준연님의 즐거운 홍콩·마카오 여행을 응원합니다</div>
+  <div class="footer-btns">
+    <a class="footer-btn tel" href="tel:1544-5714">📞 1544-5714</a>
+    <a class="footer-btn kakao" href="http://pf.kakao.com/_xhxfxlKd/chat" target="_blank" rel="noopener">💬 투어콕 카카오톡 채널</a>
+  </div>
+</div></footer>
+
+</body>
+</html>
