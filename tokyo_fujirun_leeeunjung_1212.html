@@ -1,0 +1,741 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>후지산 마라톤 런트립 확정서 - 이은정님 일행</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+<style>
+:root{
+  --fairway:#2F4A8A;
+  --fairway-dark:#16213E;
+  --fairway-bg:#EEF2FB;
+  --sunset:#E07B39;
+  --sunset-bg:#FDF0E6;
+  --coral:#C1443C;
+  --coral-bg:#FDF1EF;
+  --gold:#D4A631;
+  --gold-bg:#FBF4E1;
+  --sea:#0E9BB5;
+  --sea-bg:#E6F6F9;
+  --sky-top:#EDF0F8;
+  --sky-bottom:#F7F8FC;
+  --text-main:#1A1F33;
+  --text-sub:#555C75;
+  --text-muted:#8B90A6;
+  --border:#DDE2F0;
+  --shadow:0 4px 20px rgba(47,74,138,0.10);
+  --max-w:680px;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html,body{overflow-x:clip;}
+body{font-family:'Pretendard','Malgun Gothic',sans-serif;background:linear-gradient(180deg,var(--sky-top) 0%,var(--sky-bottom) 45%,#FBFBFE 100%);color:var(--text-main);font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased;word-break:keep-all;}
+a{text-decoration:none;color:inherit;}
+b,strong{font-weight:800;}
+.hl{color:var(--coral);font-weight:800;}
+
+/* top bar */
+.top-bar{width:100%;background:rgba(22,33,62,0.95);padding:10px 20px;position:sticky;top:0;z-index:20;}
+.top-bar-inner{max-width:var(--max-w);margin:0 auto;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;}
+.agent-info{color:#EEF2FB;font-size:15px;font-weight:500;}
+.agent-info b{color:#fff;}
+.top-btns{display:flex;gap:8px;}
+.top-btn{font-size:14.5px;font-weight:700;padding:7px 13px;border-radius:20px;background:rgba(255,255,255,0.15);color:#fff;transition:transform .15s ease-out,background .2s;}
+.top-btn:hover{background:rgba(255,255,255,0.28);}
+.top-btn:active{transform:scale(0.97);}
+.top-btn.kakao{background:#FEE500;color:#391B1B;}
+
+/* header */
+.header{width:100%;padding:24px 16px 20px;}
+.header-inner{max-width:var(--max-w);margin:0 auto;text-align:center;border-radius:26px;overflow:hidden;padding:46px 22px 38px;position:relative;
+  background:
+    radial-gradient(circle at 18% 18%,rgba(14,155,181,0.35),transparent 55%),
+    radial-gradient(circle at 85% 85%,rgba(224,123,57,0.30),transparent 50%),
+    linear-gradient(160deg,#0E1530 0%,#16213E 55%,#2F4A8A 100%);
+  box-shadow:0 14px 34px rgba(14,21,48,0.30);}
+.header-inner::after{content:"🗻";position:absolute;right:18px;top:14px;font-size:30px;opacity:.35;}
+.header-tag{display:inline-block;font-size:13.5px;font-weight:800;letter-spacing:2.5px;color:var(--gold);border:1px solid rgba(212,166,49,0.55);padding:6px 16px;border-radius:20px;margin-bottom:18px;}
+.header-title{font-size:32px;font-weight:800;color:#fff;margin-bottom:10px;letter-spacing:-0.5px;line-height:1.3;}
+.header-subtitle{font-size:16px;color:rgba(255,255,255,0.85);font-weight:500;margin-bottom:26px;}
+.header-names{font-size:22px;font-weight:800;color:#fff;background:rgba(255,255,255,0.12);display:inline-block;padding:10px 24px;border-radius:14px;margin-bottom:22px;}
+.header-cta{display:inline-flex;align-items:center;gap:8px;background:var(--sunset);color:#fff;font-weight:800;font-size:17px;padding:13px 26px;border-radius:12px;box-shadow:0 8px 20px rgba(224,123,57,0.4);transition:transform .2s ease-out;}
+.header-cta:hover{transform:translateY(-2px);}
+.header-cta:active{transform:scale(0.97);}
+
+/* trip band */
+.trip-band{max-width:var(--max-w);margin:0 auto;padding:0 16px;}
+.trip-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;}
+.trip-item{background:#fff;border-radius:16px;padding:14px 6px;text-align:center;box-shadow:var(--shadow);border:1px solid var(--border);}
+.trip-item .ti{font-size:22px;margin-bottom:2px;}
+.trip-item .label{font-size:13px;color:var(--text-muted);font-weight:700;}
+.trip-item .value{font-size:16.5px;color:var(--fairway-dark);font-weight:800;}
+
+/* layout */
+.container{max-width:var(--max-w);margin:0 auto;padding:34px 18px 60px;}
+.section{margin-bottom:38px;}
+.section-head{display:flex;align-items:center;gap:10px;margin-bottom:16px;}
+.section-num{width:32px;height:32px;border-radius:50%;background:var(--fairway-dark);color:#fff;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:800;flex-shrink:0;}
+.section-title{font-size:21px;font-weight:800;color:var(--text-main);letter-spacing:-0.3px;}
+.section-title .si{margin-right:4px;}
+
+/* product */
+.product-link-box{display:flex;justify-content:space-between;align-items:center;gap:12px;background:#fff;border:1.5px solid var(--fairway);border-radius:16px;padding:16px 18px;box-shadow:var(--shadow);transition:transform .15s ease-out;}
+.product-link-box:hover{transform:scale(1.01);}
+.product-link-box .pt{font-weight:800;color:var(--fairway-dark);font-size:16.5px;line-height:1.45;}
+.product-link-box .ps{font-size:14px;color:var(--text-muted);margin-top:3px;}
+.product-link-box .arrow{font-size:22px;color:var(--fairway);flex-shrink:0;}
+.chip-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;}
+.chip{font-size:14.5px;font-weight:700;padding:7px 12px;border-radius:20px;background:var(--fairway-bg);color:var(--fairway-dark);border:1px solid var(--border);}
+.chip.sun{background:var(--sunset-bg);color:#9C4F1E;border-color:#F5CFB2;}
+
+/* alerts */
+.alert{border-radius:14px;padding:15px 16px 15px 16px;font-size:16px;line-height:1.75;margin-top:12px;display:flex;gap:12px;align-items:flex-start;}
+.alert .ai{font-size:22px;line-height:1.3;flex-shrink:0;}
+.alert .at{display:block;font-weight:800;margin-bottom:3px;font-size:16.5px;}
+.alert p+p{margin-top:8px;}
+.alert-fairway{background:var(--fairway-bg);border:1px solid var(--fairway);color:#16213E;}
+.alert-sunset{background:var(--sunset-bg);border:1px solid var(--sunset);color:#7E3F15;}
+.alert-coral{background:var(--coral-bg);border:1px solid var(--coral);color:#8A2E27;}
+.alert-gold{background:var(--gold-bg);border:1px solid var(--gold);color:#6E540C;}
+.alert-sea{background:var(--sea-bg);border:1px solid var(--sea);color:#0A5566;}
+
+/* steps */
+.step-list{display:grid;gap:12px;}
+.step{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid var(--border);border-radius:16px;padding:16px;box-shadow:var(--shadow);}
+.step .sn{width:40px;height:40px;border-radius:12px;background:var(--fairway-bg);display:flex;align-items:center;justify-content:center;font-size:21px;flex-shrink:0;}
+.step .st{font-weight:800;font-size:16.5px;color:var(--fairway-dark);margin-bottom:2px;}
+.step .sd{font-size:15.5px;color:var(--text-sub);line-height:1.7;}
+
+/* flights */
+.flight-card{border-radius:18px;overflow:hidden;border:1px solid var(--border);box-shadow:var(--shadow);margin-bottom:14px;background:#fff;}
+.flight-header{background:linear-gradient(120deg,#0E1530,#2F4A8A);color:#fff;padding:12px 18px;display:flex;justify-content:space-between;align-items:center;font-size:15px;font-weight:700;}
+.flight-header .code{color:var(--gold);font-weight:800;letter-spacing:.5px;}
+.flight-body{padding:20px 18px;}
+.flight-route{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px;gap:8px;}
+.flight-route .airport{text-align:center;min-width:0;}
+.flight-route .airport .code{font-size:30px;font-weight:800;color:var(--text-main);line-height:1.1;}
+.flight-route .airport .city{font-size:13.5px;color:var(--text-sub);margin-top:3px;}
+.flight-route .airport .time{font-size:16px;font-weight:800;color:var(--fairway);margin-top:4px;}
+.flight-route .mid{flex:1;text-align:center;padding:0 6px;}
+.flight-route .mid .dur{font-size:13.5px;color:var(--text-muted);font-weight:600;}
+.flight-route .mid .line{height:2px;background:var(--border);position:relative;margin:10px 0 6px;}
+.flight-route .mid .line::after{content:"✈";position:absolute;top:-11px;left:50%;transform:translateX(-50%);font-size:17px;color:var(--fairway);background:#fff;padding:0 4px;}
+.flight-badges{display:flex;flex-wrap:wrap;gap:8px;}
+.badge{font-size:14px;font-weight:700;color:var(--text-sub);background:#F3F5FB;border:1px solid var(--border);padding:5px 10px;border-radius:8px;}
+.badge.warn{background:var(--coral-bg);border-color:#F2C4BF;color:var(--coral);}
+
+/* baggage */
+.baggage-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.baggage-card{background:#fff;border:1px solid var(--border);border-radius:16px;padding:18px 16px;box-shadow:var(--shadow);}
+.baggage-card .icon{font-size:30px;margin-bottom:6px;}
+.baggage-card .title{font-size:15px;font-weight:700;color:var(--text-sub);}
+.baggage-card .amount{font-size:22px;font-weight:800;color:var(--fairway-dark);margin:2px 0 6px;}
+.baggage-card .desc{font-size:14px;color:var(--text-muted);line-height:1.6;}
+.pack-tip{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px;background:#fff;border:2px dashed var(--gold);border-radius:16px;padding:16px;margin-top:14px;text-align:center;}
+.pack-tip .pi{font-size:34px;}
+.pack-tip .pl{font-size:15px;font-weight:800;color:var(--fairway-dark);}
+.pack-tip .ps{font-size:13.5px;color:var(--text-muted);}
+.pack-tip .plus{font-size:20px;font-weight:800;color:var(--gold);}
+
+/* rounds */
+.round-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.round-card{border-radius:18px;overflow:hidden;background:#fff;box-shadow:var(--shadow);border:1px solid var(--border);}
+.round-header{background:linear-gradient(120deg,var(--fairway),#6F8AD1);color:#fff;padding:10px 16px;font-size:15px;font-weight:800;display:flex;justify-content:space-between;align-items:center;}
+.round-header span{font-size:13px;font-weight:700;background:rgba(255,255,255,0.18);padding:2px 9px;border-radius:10px;}
+.round-body{padding:14px 16px 16px;}
+.round-tee{font-size:13px;color:var(--text-muted);font-weight:700;}
+.round-time{font-size:34px;font-weight:800;color:var(--sunset);line-height:1.1;margin-bottom:8px;}
+.round-course{display:flex;align-items:center;gap:8px;font-size:15px;color:var(--text-sub);font-weight:600;}
+.round-course .flag{width:30px;height:30px;border-radius:50%;background:var(--fairway-bg);color:var(--fairway-dark);font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.round-card.last .round-header{background:linear-gradient(120deg,#9C4F1E,var(--sunset));}
+
+/* hotel */
+.hotel-card{border:2px solid var(--fairway);border-radius:20px;overflow:hidden;box-shadow:var(--shadow);background:#fff;}
+.hotel-header{background:linear-gradient(120deg,var(--fairway),#6F8AD1);color:#fff;padding:11px 18px;font-size:14.5px;font-weight:700;display:flex;justify-content:space-between;align-items:center;}
+.hotel-header span{background:#fff;color:var(--fairway);font-weight:800;padding:2px 11px;border-radius:12px;}
+.hotel-body{padding:18px;}
+.hotel-name{font-size:22px;font-weight:800;color:var(--text-main);}
+.hotel-en{font-size:14.5px;color:var(--text-muted);margin-top:2px;}
+.hotel-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:14px;}
+.hotel-fact{background:var(--fairway-bg);border-radius:12px;padding:10px 6px;text-align:center;}
+.hotel-fact .hi{font-size:20px;}
+.hotel-fact .hl2{font-size:12.5px;color:var(--text-muted);font-weight:700;}
+.hotel-fact .hv{font-size:14.5px;font-weight:800;color:var(--fairway-dark);}
+.spa-card{display:flex;gap:14px;align-items:center;background:linear-gradient(120deg,var(--sea-bg),#fff);border:1.5px solid var(--sea);border-radius:18px;padding:16px 18px;margin-top:14px;}
+.spa-card .si{font-size:40px;}
+.spa-card .stt{font-weight:800;font-size:17px;color:#0A5566;}
+.spa-card .sd{font-size:15px;color:var(--text-sub);line-height:1.6;}
+.spa-card .sd b{color:var(--coral);}
+
+/* cost */
+.cost-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.cost-card{background:#fff;border:1px solid var(--border);border-radius:16px;padding:16px;box-shadow:var(--shadow);border-top:4px solid var(--coral);}
+.cost-card .ci{font-size:26px;}
+.cost-card .ct{font-size:15px;font-weight:700;color:var(--text-sub);margin-top:4px;}
+.cost-card .cv{font-size:22px;font-weight:800;color:var(--coral);margin:2px 0;}
+.cost-card .cd{font-size:13.5px;color:var(--text-muted);line-height:1.55;}
+.calc-box{background:var(--fairway-dark);color:#fff;border-radius:18px;padding:18px;margin-top:14px;}
+.calc-box .ctitle{font-size:15px;font-weight:700;color:var(--gold);margin-bottom:10px;}
+.calc-row{display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px dashed rgba(255,255,255,0.2);font-size:15.5px;gap:10px;}
+.calc-row:last-child{border-bottom:0;}
+.calc-row .cvv{font-weight:800;font-size:17px;text-align:right;}
+.calc-row.total .cvv{color:var(--gold);font-size:20px;}
+
+/* visa */
+.visa-box{border:1.5px solid var(--fairway-dark);border-radius:20px;background:#fff;padding:20px;box-shadow:var(--shadow);}
+.visa-box .vtitle{font-weight:800;font-size:18px;color:var(--fairway-dark);margin-bottom:6px;}
+.visa-box .vdesc{font-size:15.5px;color:var(--text-sub);line-height:1.7;}
+.form-table{margin-top:14px;border:1px solid var(--border);border-radius:14px;overflow:hidden;}
+.form-row{display:grid;grid-template-columns:38% 62%;border-top:1px solid var(--border);}
+.form-row:first-child{border-top:0;}
+.form-row .fk{background:var(--fairway-bg);padding:11px 12px;font-size:14.5px;font-weight:700;color:var(--fairway-dark);display:flex;align-items:center;gap:6px;}
+.form-row .fv{padding:11px 12px;font-size:15px;font-weight:700;color:var(--text-main);overflow-wrap:anywhere;letter-spacing:.1px;}
+.visa-cta{display:flex;justify-content:space-between;align-items:center;background:linear-gradient(120deg,var(--gold),#E6BE75);color:#4A3308;font-weight:800;font-size:16px;padding:15px 18px;border-radius:14px;box-shadow:0 6px 16px rgba(212,166,49,0.35);margin:16px 0 10px;transition:transform .15s ease-out;}
+.visa-cta:active{transform:scale(0.98);}
+.visa-manual-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+.visa-manual-card{background:var(--fairway-bg);border:1px solid var(--border);border-radius:14px;padding:13px;font-size:14.5px;color:var(--fairway-dark);text-align:center;font-weight:800;transition:transform .15s ease-out;}
+.visa-manual-card:active{transform:scale(0.97);}
+.visa-manual-card .vicon{font-size:22px;margin-bottom:2px;}
+
+/* exchange */
+.pay-hero{display:flex;align-items:center;gap:16px;background:linear-gradient(120deg,#1677FF,#4EA0FF);color:#fff;border-radius:20px;padding:20px;box-shadow:0 10px 24px rgba(22,119,255,0.25);}
+.pay-hero .pi{width:58px;height:58px;border-radius:16px;background:rgba(255,255,255,0.2);display:flex;align-items:center;justify-content:center;font-size:30px;flex-shrink:0;}
+.pay-hero .pt{font-size:20px;font-weight:800;}
+.pay-hero .pd{font-size:15px;opacity:.92;}
+.no-ex{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px;}
+.no-ex div{background:#fff;border:1px solid var(--border);border-radius:14px;padding:12px;text-align:center;font-size:15px;font-weight:700;color:var(--text-sub);box-shadow:var(--shadow);}
+.no-ex div b{display:block;font-size:24px;}
+.rate-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:12px;}
+.rate-card{background:var(--gold-bg);border:1px solid #EBD9A6;border-radius:14px;padding:12px 6px;text-align:center;}
+.rate-card .rl{font-size:13px;color:#8A6E1E;font-weight:700;}
+.rate-card .rv{font-size:16.5px;font-weight:800;color:#5A440A;}
+.ap-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:12px;}
+.ap-step{background:#fff;border:1px solid var(--border);border-radius:16px;padding:14px 10px;text-align:center;box-shadow:var(--shadow);}
+.ap-step .an{display:inline-block;width:24px;height:24px;border-radius:50%;background:#1677FF;color:#fff;font-size:13px;font-weight:800;line-height:24px;}
+.ap-step .ai{font-size:26px;margin:6px 0 2px;}
+.ap-step .at{font-size:14.5px;font-weight:800;color:var(--text-main);line-height:1.4;}
+.ap-step .ad{font-size:12.5px;color:var(--text-muted);margin-top:2px;line-height:1.45;}
+
+/* data */
+.data-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;}
+.data-card{background:#fff;border:1px solid var(--border);border-radius:16px;padding:14px 10px;text-align:center;box-shadow:var(--shadow);}
+.data-card .di{font-size:26px;}
+.data-card .dtitle{font-size:15px;font-weight:800;color:var(--fairway-dark);margin:2px 0;}
+.data-card .dprice{font-size:15px;font-weight:800;color:var(--sunset);}
+.data-card .ddesc{font-size:13px;color:var(--text-muted);margin-top:6px;line-height:1.5;}
+
+/* weather */
+.weather-row{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;}
+.weather-card{background:#fff;border:1px solid var(--border);border-radius:16px;padding:14px 4px;text-align:center;box-shadow:var(--shadow);}
+.weather-card.kr{background:#EEF3FA;border-color:#D5E0F0;}
+.weather-card .date{font-size:13.5px;font-weight:800;color:var(--text-sub);}
+.weather-card .place{font-size:12px;color:var(--text-muted);margin-bottom:4px;}
+.weather-card .icon{font-size:28px;margin-bottom:6px;}
+.weather-card .high{font-size:18px;font-weight:800;color:var(--sunset);}
+.weather-card.kr .high{color:#3D6CB3;}
+.weather-card .low{font-size:14px;color:var(--text-muted);}
+
+/* prep */
+.prep-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.prep-card{background:#fff;border:1px solid var(--border);border-radius:16px;padding:16px;box-shadow:var(--shadow);}
+.prep-card.hot{border:1.5px solid var(--sea);background:linear-gradient(160deg,var(--sea-bg),#fff 60%);}
+.prep-card .icon{font-size:28px;margin-bottom:4px;}
+.prep-card .title{font-weight:800;font-size:16px;color:var(--fairway-dark);margin-bottom:6px;}
+.prep-card ul{padding-left:17px;font-size:15px;color:var(--text-sub);line-height:1.75;}
+
+/* checklist */
+.check-list{display:grid;gap:10px;}
+.check-item{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid var(--border);border-radius:16px;padding:14px 16px;box-shadow:var(--shadow);}
+.check-item .ci{width:38px;height:38px;border-radius:12px;background:var(--fairway-bg);display:flex;align-items:center;justify-content:center;font-size:20px;flex-shrink:0;}
+.check-item.warn .ci{background:var(--coral-bg);}
+.check-item .ct{font-weight:800;font-size:16px;color:var(--fairway-dark);}
+.check-item.warn .ct{color:var(--coral);}
+.check-item .cd{font-size:15px;color:var(--text-sub);line-height:1.65;}
+
+/* tips */
+.tip-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.tip-card{background:#fff;border-radius:16px;padding:16px;box-shadow:var(--shadow);border:1px solid var(--border);border-left:5px solid var(--sunset);}
+.tip-card .tt{font-weight:800;font-size:16px;color:var(--text-main);margin-bottom:4px;}
+.tip-card .td{font-size:14.5px;color:var(--text-sub);line-height:1.65;}
+
+/* footer */
+.footer{width:100%;background:#0E1530;padding:34px 20px;}
+.footer-inner{max-width:var(--max-w);margin:0 auto;text-align:center;}
+.footer-agent{color:#fff;font-size:17px;font-weight:800;margin-bottom:6px;}
+.footer-sub{color:rgba(255,255,255,0.65);font-size:15px;margin-bottom:18px;}
+.footer-btns{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;}
+.footer-btn{padding:11px 20px;border-radius:12px;font-weight:800;font-size:15.5px;transition:transform .15s ease-out;}
+.footer-btn:active{transform:scale(0.97);}
+.footer-btn.tel{background:var(--sunset);color:#fff;}
+.footer-btn.kakao{background:#FEE500;color:#391B1B;}
+
+@media (max-width:600px){
+  .weather-row{grid-template-columns:repeat(3,minmax(0,1fr));}
+  .ap-steps{grid-template-columns:1fr;}
+  .ap-step{display:flex;align-items:center;gap:12px;text-align:left;}
+  .ap-step .ai{margin:0;}
+}
+@media (max-width:480px){
+  body{font-size:17px;}
+  .container{padding-left:14px;padding-right:14px;}
+  .header-title{font-size:25px;}
+  .header-inner{padding:38px 18px 32px;}
+  .trip-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .round-grid,.prep-grid,.tip-grid,.cost-grid{grid-template-columns:1fr;}
+  .data-grid{grid-template-columns:1fr;}
+  .data-card{display:grid;grid-template-columns:40px 1fr;text-align:left;column-gap:10px;align-items:center;}
+  .data-card .di{grid-row:span 3;}
+  .data-card .ddesc{margin-top:2px;}
+  .hotel-facts{grid-template-columns:repeat(3,minmax(0,1fr));}
+  .flight-route .airport .code{font-size:25px;}
+  .agent-info{display:none;}
+  .top-bar-inner{justify-content:center;}
+  .pack-tip{grid-template-columns:1fr;gap:4px;}
+}
+@media (max-width:400px){
+  .baggage-grid,.no-ex{grid-template-columns:1fr;}
+  .form-row{grid-template-columns:1fr;}
+  .form-row .fk{padding-bottom:4px;}
+  .visa-manual-grid{grid-template-columns:1fr;}
+}
+.flight-route .mid .dur{white-space:nowrap;}
+@media (max-width:480px){
+  .flight-route .mid .dur{font-size:12px;}
+  .header-inner::after{display:none;}
+  .calc-row{flex-direction:column;align-items:flex-start;gap:2px;}
+  .calc-row .cvv{text-align:left;}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;}}
+.slip-card{border:2.5px solid var(--coral);border-radius:20px;background:linear-gradient(160deg,#FFF5F4,#fff 60%);padding:20px;box-shadow:0 10px 26px rgba(193,68,60,0.16);}
+.slip-card .sh{display:flex;align-items:center;gap:12px;margin-bottom:10px;}
+.slip-card .sh .si{width:52px;height:52px;border-radius:16px;background:var(--coral);display:flex;align-items:center;justify-content:center;font-size:28px;flex-shrink:0;}
+.slip-card .st{font-size:19px;font-weight:800;color:var(--coral);line-height:1.35;}
+.slip-card p{font-size:16px;line-height:1.75;}
+.slip-card p+p{margin-top:8px;}
+.day4{border:2px solid var(--sunset);border-radius:20px;background:#fff;box-shadow:var(--shadow);overflow:hidden;margin-top:14px;}
+.day4 .dh{background:linear-gradient(120deg,#9C4F1E,var(--sunset));color:#fff;padding:11px 18px;font-weight:800;font-size:15.5px;}
+.tl{padding:16px 18px;display:grid;gap:0;}
+.tl-item{display:grid;grid-template-columns:64px 26px minmax(0,1fr);align-items:start;}
+.tl-time{font-size:19px;font-weight:800;color:var(--sunset);padding-top:2px;}
+.tl-dot{position:relative;height:100%;}
+.tl-dot::before{content:"";position:absolute;left:11px;top:8px;width:12px;height:12px;border-radius:50%;background:var(--sunset);}
+.tl-dot::after{content:"";position:absolute;left:16px;top:24px;bottom:-4px;width:2px;background:#F1D3BE;}
+.tl-item:last-child .tl-dot::after{display:none;}
+.tl-body{padding:0 0 14px 8px;}
+.tl-body .tt{font-weight:800;font-size:16px;color:var(--text-main);}
+.tl-body .td{font-size:14.5px;color:var(--text-sub);line-height:1.6;}
+.vjw-box{border:1.5px solid var(--fairway-dark);border-radius:20px;background:#fff;padding:20px;box-shadow:var(--shadow);}
+.vjw-box .vtitle{font-weight:800;font-size:18px;color:var(--fairway-dark);margin-bottom:6px;}
+.vjw-flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:14px 0;}
+.vjw-flow div{background:var(--fairway-bg);border-radius:14px;padding:12px 6px;text-align:center;font-size:13.5px;font-weight:700;color:var(--fairway-dark);line-height:1.4;}
+.vjw-flow div b{display:block;font-size:24px;}
+@media (max-width:480px){.vjw-flow{grid-template-columns:1fr;}.tl-item{grid-template-columns:56px 24px minmax(0,1fr);}}
+.gate-map{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;align-items:center;gap:6px;background:#fff;border:1px solid var(--border);border-radius:18px;padding:18px 12px;box-shadow:var(--shadow);text-align:center;}
+.gate-map .gm{font-size:28px;}
+.gate-map .gl{font-size:14px;font-weight:800;color:var(--fairway-dark);line-height:1.35;}
+.gate-map .gs{font-size:12.5px;color:var(--text-muted);}
+.gate-map .ar{font-size:20px;color:var(--fairway);font-weight:800;}
+.picket{display:block;margin-top:14px;background:#fff;border:3px solid var(--fairway-dark);border-radius:14px;padding:16px;text-align:center;font-size:22px;font-weight:800;color:var(--fairway-dark);box-shadow:0 8px 20px rgba(22,33,62,0.15);letter-spacing:-0.3px;}
+.picket small{display:block;font-size:13px;color:var(--text-muted);font-weight:700;margin-bottom:4px;letter-spacing:1px;}
+.team-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.team-card{background:#fff;border-radius:18px;overflow:hidden;border:1px solid var(--border);box-shadow:var(--shadow);}
+.team-card .th{padding:11px 16px;color:#fff;font-weight:800;font-size:15.5px;background:linear-gradient(120deg,var(--fairway),#6F8AD1);}
+.team-card.b .th{background:linear-gradient(120deg,#9C4F1E,var(--sunset));}
+.team-card .tb{padding:14px 16px;font-size:15px;color:var(--text-sub);line-height:1.7;}
+.team-card .tb b{color:var(--text-main);}
+.itin-btn{display:flex;align-items:center;justify-content:space-between;gap:12px;background:linear-gradient(120deg,var(--fairway-dark),var(--fairway));color:#fff;border-radius:16px;padding:18px;box-shadow:var(--shadow);font-weight:800;font-size:17px;}
+.itin-btn small{display:block;font-size:13.5px;font-weight:500;opacity:.85;margin-top:2px;}
+@media (max-width:480px){.gate-map{grid-template-columns:1fr;}.gate-map .ar{transform:rotate(90deg);}.team-grid{grid-template-columns:1fr;}.picket{font-size:19px;}}
+.kit-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;}
+.kit{background:#fff;border:1px solid var(--border);border-radius:14px;padding:12px 6px;text-align:center;box-shadow:var(--shadow);}
+.kit b{display:block;font-size:26px;margin-bottom:4px;}
+.kit span{font-size:13px;font-weight:700;color:var(--text-sub);line-height:1.35;display:block;}
+.race-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.race{border-radius:18px;overflow:hidden;background:#fff;border:1px solid var(--border);box-shadow:var(--shadow);}
+.race .rh{padding:12px 16px;color:#fff;font-weight:800;font-size:16px;background:linear-gradient(120deg,var(--fairway-dark),var(--fairway));}
+.race.b .rh{background:linear-gradient(120deg,#9C4F1E,var(--sunset));}
+.race .rb{padding:14px 16px;}
+.race .big{font-size:32px;font-weight:800;color:var(--coral);line-height:1.1;}
+.race .sm{font-size:14px;color:var(--text-sub);line-height:1.6;margin-top:4px;}
+.course{list-style:none;padding:0;margin-top:10px;border-top:1px dashed var(--border);}
+.course li{display:flex;justify-content:space-between;gap:8px;padding:6px 0;border-bottom:1px dashed var(--border);font-size:14px;color:var(--text-sub);}
+.course li b{color:var(--text-main);min-width:46px;}
+.route{display:grid;gap:10px;}
+.route-step{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;align-items:start;background:#fff;border:1px solid var(--border);border-radius:16px;padding:14px;box-shadow:var(--shadow);}
+.route-step .rn{width:44px;height:44px;border-radius:14px;background:var(--fairway-bg);display:flex;align-items:center;justify-content:center;font-size:22px;}
+.route-step .rt{font-weight:800;font-size:16px;color:var(--fairway-dark);}
+.route-step .rd{font-size:14.5px;color:var(--text-sub);line-height:1.6;}
+.route-step .tag{display:inline-block;font-size:12.5px;font-weight:800;background:var(--sunset-bg);color:#9C4F1E;border-radius:8px;padding:2px 8px;margin-top:4px;}
+@media (max-width:600px){.kit-grid{grid-template-columns:repeat(2,minmax(0,1fr));}.race-grid{grid-template-columns:1fr;}}
+</style>
+</head>
+<body>
+
+<div class="top-bar"><div class="top-bar-inner">
+  <div class="agent-info">담당 <b>이경진 실장</b> · 모두투어 투어콕</div>
+  <div class="top-btns">
+    <a class="top-btn" href="tel:1544-5714">📞 전화상담</a>
+    <a class="top-btn kakao" href="http://pf.kakao.com/_xhxfxlKd/chat" target="_blank" rel="noopener">💬 카카오톡</a>
+  </div>
+</div></div>
+
+<header class="header"><div class="header-inner">
+  <div class="header-tag">RUN TRIP CONFIRMATION</div>
+  <div class="header-title">🏃 후지산 마라톤 런트립 확정서</div>
+  <div class="header-subtitle">제15회 후지산 국제마라톤 · 워싱턴 R&amp;B 호텔 하치오지 2박 3일</div>
+  <div class="header-names">이은정님 외 1명</div><br>
+  <a class="header-cta" href="https://www.modetour.com/package/109311847?MLoc=99&Pnum=109311847&ANO=1772510&sno=C2181215&thru=crs" target="_blank" rel="noopener">🔗 여행 일정표 확인하기</a>
+</div></header>
+
+<div class="trip-band"><div class="trip-grid">
+  <div class="trip-item"><div class="ti">🛫</div><div class="label">출발일</div><div class="value">12.12(토)</div></div>
+  <div class="trip-item"><div class="ti">🏁</div><div class="label">대회일</div><div class="value">12.13(일)</div></div>
+  <div class="trip-item"><div class="ti">🛬</div><div class="label">귀국일</div><div class="value">12.14(월)</div></div>
+  <div class="trip-item"><div class="ti">🗓️</div><div class="label">일정</div><div class="value">2박 3일</div></div>
+</div></div>
+
+<main class="container">
+
+<!-- 1 -->
+<section class="section">
+  <div class="section-head"><div class="section-num">1</div><div class="section-title">상품 안내</div></div>
+  <a class="product-link-box" href="https://www.modetour.com/package/109311847?MLoc=99&Pnum=109311847&ANO=1772510&sno=C2181215&thru=crs" target="_blank" rel="noopener">
+    <div><div class="pt">[NEW트렌드][후지산 런트립] 워싱턴 호텔 하치오지 2박3일</div><div class="ps">트윈룸 전용 · 대회기념 특별 굿즈 · 후지야마 쿠키 세트</div></div>
+    <span class="arrow">↗</span>
+  </a>
+  <div class="chip-row">
+    <span class="chip">🚌 대회장 왕복 셔틀</span>
+    <span class="chip">🎁 대회기념 특별 굿즈</span>
+    <span class="chip">🍪 후지야마 쿠키</span>
+    <span class="chip sun">🗺️ 공항↔호텔 개별 이동</span>
+  </div>
+  <div class="alert alert-fairway">
+    <span class="ai">✔️</span>
+    <div><p><b>포함:</b> 왕복 항공, 하치오지 호텔 2박(트윈룸), 12/13 대회장 왕복 셔틀버스, 여행자보험, 유류할증료·제세공과금</p><p><b>불포함:</b> 현지 교통비(나리타 익스프레스 등), 개인 식비, 개인경비 (마라톤 엔트리 비용은 사전 결제 완료)</p></div>
+  </div>
+  <div class="alert alert-sunset">
+    <span class="ai">🧭</span>
+    <div>가이드가 동행하지 않는 <b>자유 일정형 상품</b>입니다. 공항 ↔ 호텔은 <b>개별로 이동</b>하시고, 대회 당일만 셔틀버스와 한국어 대응 직원이 함께합니다.</div>
+  </div>
+</section>
+
+<!-- 2 -->
+<section class="section">
+  <div class="section-head"><div class="section-num">2</div><div class="section-title">인천공항 체크인 안내</div></div>
+  <div class="alert alert-coral" style="margin-top:0;margin-bottom:14px">
+    <span class="ai">⏰</span>
+    <div><span class="at">인천공항 미팅이 없습니다 · 출발 3시간 전 도착 권장</span>12/12(토) <b>07:15 출발</b>이라 <b>새벽 04:15~05:15 사이</b> 공항에 도착하셔야 합니다. 새벽 이동 수단(공항버스 첫차·자가용·택시)을 미리 확인해 주세요. 수속 마감 이후에는 탑승이 불가합니다.</div>
+  </div>
+  <div class="step-list">
+    <div class="step"><div class="sn">🏢</div><div><div class="st">인천공항 제1여객터미널(T1) 3층 출국장</div><div class="sd">이스타항공 카운터(F 카운터)로 가 주세요.</div></div></div>
+    <div class="step"><div class="sn">🎫</div><div><div class="st">카운터에서 티켓팅 후 출발</div><div class="sd"><b>유료 좌석을 구매해 두셨으니</b> 따로 좌석 지정할 필요 없이, 출발 당일 카운터에서 여권을 제시하고 티켓팅·수하물 위탁만 하시면 됩니다.</div></div></div>
+  </div>
+  <div class="alert alert-sunset">
+    <span class="ai">🍽️</span>
+    <div><span class="at">기내식이 제공되지 않습니다</span><p>생수·음료도 제공되지 않으니, 식사는 탑승 전 미리 드시거나 면세구역 내에서 구매 후 탑승해 주세요.</p><p>기내에서는 <b>체크카드 사용이 불가</b>하니 신용카드 또는 현금만 준비해 주세요.</p></div>
+  </div>
+</section>
+
+<!-- 3 -->
+<section class="section">
+  <div class="section-head"><div class="section-num">3</div><div class="section-title">항공편 정보</div></div>
+  <div class="flight-card">
+    <div class="flight-header"><span>🛫 가는 날 · 이스타항공</span><span class="code">ZE605</span></div>
+    <div class="flight-body">
+      <div class="flight-route">
+        <div class="airport"><div class="code">ICN</div><div class="city">인천 T1</div><div class="time">12.12(토) 07:15</div></div>
+        <div class="mid"><div class="dur">직항</div><div class="line"></div><div class="dur">약 2시간 55분</div></div>
+        <div class="airport"><div class="code">NRT</div><div class="city">도쿄 나리타</div><div class="time">12.12(토) 10:10</div></div>
+      </div>
+      <div class="flight-badges"><span class="badge">🧳 위탁 15kg×1</span><span class="badge">👜 기내 10kg</span><span class="badge warn">🍽️ 기내식 없음</span><span class="badge">💺 유료 좌석 구매</span></div>
+    </div>
+  </div>
+  <div class="flight-card">
+    <div class="flight-header"><span>🛬 오는 날 · 이스타항공</span><span class="code">ZE604</span></div>
+    <div class="flight-body">
+      <div class="flight-route">
+        <div class="airport"><div class="code">NRT</div><div class="city">도쿄 나리타</div><div class="time">12.14(월) 18:45</div></div>
+        <div class="mid"><div class="dur">직항</div><div class="line"></div><div class="dur">약 2시간 50분</div></div>
+        <div class="airport"><div class="code">ICN</div><div class="city">인천</div><div class="time">12.14(월) 21:35</div></div>
+      </div>
+      <div class="flight-badges"><span class="badge">🧳 위탁 15kg×1</span><span class="badge">👜 기내 10kg</span><span class="badge warn">🍽️ 기내식 없음</span><span class="badge">💺 유료 좌석 구매</span></div>
+    </div>
+  </div>
+  <div class="alert alert-sea"><span class="ai">🕐</span><div>일본은 한국과 <b>시차가 없습니다.</b> 항공편은 항공사 사정에 따라 비슷한 시간대의 다른 편으로 바뀔 수 있습니다.</div></div>
+</section>
+
+<!-- 4 -->
+<section class="section">
+  <div class="section-head"><div class="section-num">4</div><div class="section-title">수하물 안내</div></div>
+  <div class="baggage-grid">
+    <div class="baggage-card"><div class="icon">🧳</div><div class="title">무료 위탁수하물</div><div class="amount">1개 · 15kg</div><div class="desc">1인 기준 · 초과 시 공항에서 추가 요금 발생</div></div>
+    <div class="baggage-card"><div class="icon">👜</div><div class="title">허용 기내수하물</div><div class="amount">10kg</div><div class="desc">1인 기준 · 액체류 100ml 이하 용기, 1L 지퍼백 1개까지</div></div>
+  </div>
+  <div class="alert alert-gold"><span class="ai">🏃</span><div>러닝화·대회 복장은 <b>기내 가방</b>에 넣어 오시면 위탁 짐이 늦게 나오거나 분실되는 경우에도 대회에 지장이 없어 안심입니다.</div></div>
+</section>
+
+<!-- 5 -->
+<section class="section">
+  <div class="section-head"><div class="section-num">5</div><div class="section-title">나리타공항 → 호텔 (개별 이동)</div></div>
+  <div class="route">
+    <div class="route-step"><div class="rn">🚄</div><div><div class="rt">① 나리타 공항 → 신주쿠역</div><div class="rd">나리타 익스프레스(N'EX) 탑승</div><span class="tag">왕복 5,200엔</span></div></div>
+    <div class="route-step"><div class="rn">🚃</div><div><div class="rt">② 신주쿠역 → 하치오지역</div><div class="rd">JR 주오선 / 게이오선 / 주오선 특급 중 선택해 탑승</div></div></div>
+    <div class="route-step"><div class="rn">🚶</div><div><div class="rt">③ 하치오지역 → 호텔</div><div class="rd">워싱턴 R&amp;B 호텔 하치오지까지 도보 약 10분(650m)</div></div></div>
+  </div>
+  <a class="visa-cta" href="https://www.jreast.co.jp/ko/multi/nex/" target="_blank" rel="noopener">🚄 나리타 익스프레스 예약하기<span>↗</span></a>
+  <div class="alert alert-sea"><span class="ai">💡</span><div><p>나리타 익스프레스 <b>왕복권(5,200엔)</b>으로 사시면 돌아오는 날까지 한 번에 해결됩니다. 미리 예약해 두시면 편합니다.</p><p>호텔 체크인은 <b>15:00부터</b>입니다. 일찍 도착하시면 프런트에 짐을 맡겨 두고 하치오지 주변을 둘러보세요.</p></div></div>
+</section>
+
+<!-- 6 -->
+<section class="section">
+  <div class="section-head"><div class="section-num">6</div><div class="section-title">투숙 호텔</div></div>
+  <div class="hotel-card">
+    <div class="hotel-header">🏨 전 일정 투숙 · 트윈룸<span>2박</span></div>
+    <div class="hotel-body">
+      <div class="hotel-name">워싱턴 R&amp;B 호텔 하치오지</div>
+      <div class="hotel-en">Washington R&amp;B Hotel Hachioji</div>
+      <div class="hotel-facts">
+        <div class="hotel-fact"><div class="hi">🔑</div><div class="hl2">체크인/아웃</div><div class="hv">15:00 / 10:00</div></div>
+        <div class="hotel-fact"><div class="hi">🍳</div><div class="hl2">조식</div><div class="hv">07:00~10:00</div></div>
+        <div class="hotel-fact"><div class="hi">🏪</div><div class="hl2">편의점</div><div class="hv">호텔 바로 앞</div></div>
+      </div>
+      <div class="form-table">
+        <div class="form-row"><div class="fk">📮 우편번호</div><div class="fv">192-0046</div></div>
+        <div class="form-row"><div class="fk">🏠 주소</div><div class="fv">2-chōme-26-9 Myōjinchō, Hachioji, Tokyo</div></div>
+        <div class="form-row"><div class="fk">☎️ 전화</div><div class="fv"><a href="tel:+81426311515">042-631-1515</a></div></div>
+      </div>
+    </div>
+  </div>
+  <div class="alert alert-fairway"><span class="ai">🧺</span><div><p>체크인은 <b>각자 본인 이름</b>으로 확인 후 진행해 주세요. 체크인 때 <b>여권을 복사</b>합니다.</p><p>호텔에 <b>세탁 코너</b>가 있어 대회 후 옷을 빨기 좋습니다. 석식은 없으니 저녁은 주변 식당이나 바로 앞 편의점을 이용해 주세요.</p></div></div>
+</section>
+
+<!-- 7 -->
+<section class="section">
+  <div class="section-head"><div class="section-num">7</div><div class="section-title">대회 당일 셔틀버스 · 키트 수령 (12/13 일)</div></div>
+  <div class="slip-card">
+    <div class="sh"><div class="si">🚌</div><div class="st">06:00~06:30 호텔 버스 탑승장 집합<br>06:30 정시 출발!</div></div>
+    <p>호텔 버스 탑승 장소에서 <b>한국어 대응 직원</b>이 안내합니다. <b>이름 또는 배번호(Bib Number)</b>로 접수하신 뒤 키트를 받고 버스에 탑승합니다.</p>
+    <p>버스는 <b>정시에 출발</b>하며, 늦은 분을 기다릴 수 없습니다. 꼭 시간 안에 모여 주세요.</p>
+  </div>
+  <div class="section-head" style="margin:18px 0 10px"><div class="section-title" style="font-size:17px">🎁 버스 탑승 시 받는 물품</div></div>
+  <div class="kit-grid">
+    <div class="kit"><b>🏷️</b><span>기록칩 부착<br>배번호표</span></div>
+    <div class="kit"><b>👜</b><span>특별 기념품<br>미니 크로스백+배지 2종</span></div>
+    <div class="kit"><b>👕</b><span>대회 티셔츠</span></div>
+    <div class="kit"><b>🍪</b><span>FUJIYAMA<br>COOKIE</span></div>
+    <div class="kit"><b>🛍️</b><span>토트백</span></div>
+    <div class="kit"><b>🎒</b><span>짐 보관 봉투<br>+ 스티커</span></div>
+    <div class="kit"><b>📿</b><span>인포메이션<br>밴드</span></div>
+    <div class="kit"><b>🍱</b><span>조식 도시락<br>(생수 포함)</span></div>
+  </div>
+  <div class="alert alert-gold">
+    <span class="ai">🍱</span>
+    <div>12/13 아침은 호텔 조식 대신 <b>도시락 BOX(생수 포함)</b>가 버스 탑승 때 지급됩니다. 이동 중 드시고 체력을 챙겨 주세요.</div>
+  </div>
+  <div class="move-card" style="display:grid;grid-template-columns:1fr auto 1fr auto 1fr;align-items:center;gap:6px;background:#fff;border:1px solid var(--border);border-radius:18px;padding:16px 10px;box-shadow:var(--shadow);text-align:center;margin-top:14px">
+    <div><div style="font-size:26px">🏨</div><div style="font-weight:800;font-size:14px;color:var(--fairway-dark)">하치오지 호텔</div><div style="font-size:12px;color:var(--text-muted)">06:30 출발</div></div>
+    <div style="color:var(--fairway);font-weight:800">→</div>
+    <div><div style="font-size:26px">🅿️</div><div style="font-weight:800;font-size:14px;color:var(--fairway-dark)">가와구치코역 남쪽 출구</div><div style="font-size:12px;color:var(--text-muted)">후지큐 트래블 전용 버스 주차장</div></div>
+    <div style="color:var(--fairway);font-weight:800">→</div>
+    <div><div style="font-size:26px">🏁</div><div style="font-weight:800;font-size:14px;color:var(--fairway-dark)">후나쓰하마 행사장</div><div style="font-size:12px;color:var(--text-muted)">도보 약 16분</div></div>
+  </div>
+  <div class="alert alert-coral">
+    <span class="ai">⚠️</span>
+    <div><span class="at">시간 안에 접수하지 못하면?</span>물품은 마지막 버스로 후나쓰하마 행사장의 <b>후지큐 트래블 접수 데스크</b>로 옮겨지지만, 도착까지 시간이 걸려 <b>출발 시간 전까지 받는다는 보장이 없습니다.</b> 반드시 시간 안에 모여 주세요.</div>
+  </div>
+</section>
+
+<!-- 8 -->
+<section class="section">
+  <div class="section-head"><div class="section-num">8</div><div class="section-title">종목별 출발 시간 · 코스</div></div>
+  <div class="race-grid">
+    <div class="race">
+      <div class="rh">🏃 풀마라톤 42.195km</div>
+      <div class="rb">
+        <div class="big">09:00 출발</div>
+        <div class="sm">정렬 08:30~08:45 · 후나쓰하마 주차장</div>
+        <ul class="course">
+          <li><b>10:57</b><span>가와구치코 오하시 앞 (12.1km)</span></li>
+          <li><b>12:03</b><span>테라사이 어협 주차장 (20.5km)</span></li>
+          <li><b>13:00</b><span>서호 어면장 앞 (27.3km)</span></li>
+          <li><b>13:24</b><span>서호 공민관 앞 (30.3km)</span></li>
+          <li><b>14:03</b><span>아시와다 출장소 (35.1km)</span></li>
+          <li><b>14:24</b><span>미치노에키 카츠야마 (37.7km)</span></li>
+          <li><b>15:00</b><span>마무리 (42.195km)</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="race b">
+      <div class="rh">🏃‍♀️ 가와구치코 어라운드 약 17km</div>
+      <div class="rb">
+        <div class="big">10:30 출발</div>
+        <div class="sm">정렬 10:00~10:15 · 후나쓰하마 주차장</div>
+        <ul class="course">
+          <li><b>10:57</b><span>가와구치코 오하시 앞 (약 1km)</span></li>
+          <li><b>12:03</b><span>테라사이 어협 주차장 (약 9km)</span></li>
+          <li><b>12:30</b><span>미치노에키 카츠야마 (약 13km)</span></li>
+          <li><b>13:30</b><span>마무리 (약 17km)</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="alert alert-sea"><span class="ai">⏱️</span><div><p>위 지점별 시간은 상품 안내 기준 시간표입니다. 정확한 관문 제한 시간과 코스 지도는 대회 약 2주 전 게시되는 <b>공식 레이스 가이드</b>에서 꼭 확인해 주세요.</p><p>정렬 시간에 늦지 않도록 출발 장소에 미리 가 계세요.</p></div></div>
+</section>
+
+<!-- 9 -->
+<section class="section">
+  <div class="section-head"><div class="section-num">9</div><div class="section-title">대회장 이용 안내</div></div>
+  <div class="check-list">
+    <div class="check-item"><div class="ci">🏷️</div><div><div class="ct">배번호표 착용</div><div class="cd"><b>맨 겉옷 앞면</b>에 번호가 잘 보이게 다세요. 기록칩이 붙어 있어 이걸로 기록을 잽니다. 잃어버리면 종합안내소에서 <b>유료 재발급</b>입니다.</div></div></div>
+    <div class="check-item warn"><div class="ci">📌</div><div><div class="ct">안전핀은 각자 지참</div><div class="cd">후지큐 트래블 데스크에 소량만 있으니 꼭 챙겨 오세요. 완주 후에는 안전핀 회수함에 넣어 주세요.</div></div></div>
+    <div class="check-item"><div class="ci">👕</div><div><div class="ct">탈의실 · 화장실</div><div class="cd">지정 기념품점 7곳이 탈의실입니다. <b>배번호에 따라 이용 매장이 나뉘니</b> 레이스 가이드 지도를 확인하세요. 탈의실은 옷 갈아입을 때만 쓸 수 있고 짐을 둘 수 없습니다. 출발 직전 화장실은 많이 붐비니 미리 다녀오세요.</div></div></div>
+    <div class="check-item"><div class="ci">🎒</div><div><div class="ct">짐 보관 (무료)</div><div class="cd">키트 안의 전용 봉투에 <b>배번호 스티커</b>를 붙여, 같은 번호가 적힌 보관 텐트에 <b>본인이 직접</b> 맡깁니다. 귀중품·깨지기 쉬운 물건은 맡길 수 없습니다. 봉투 추가는 500엔, 큰 짐은 1인 1개 대형 수하물 텐트 이용(전용 봉투 제시, 없으면 500엔).</div></div></div>
+    <div class="check-item warn"><div class="ci">🚫</div><div><div class="ct">후지큐 트래블 데스크는 짐 보관 불가</div><div class="cd">짐은 반드시 대회 <b>공식 짐 보관소</b>를 이용해 주세요.</div></div></div>
+    <div class="check-item"><div class="ci">🎧</div><div><div class="ct">이어폰 사용</div><div class="cd">심판·운영요원의 안내가 들리는 상태에서만 사용해 주세요.</div></div></div>
+  </div>
+  <div class="hotel-card" style="margin-top:14px">
+    <div class="hotel-header">🆘 후지큐 트래블 행사장 접수 데스크<span>07:00~16:30</span></div>
+    <div class="hotel-body"><div class="hotel-note" style="font-size:15px;color:var(--text-sub);line-height:1.7">후나쓰하마 행사장에 <b>「후지큐 트래블」 로고 간판</b>이 있습니다. 대회 중 문의나 문제가 생기면 이곳으로 가세요. 버스에서 키트를 받지 못한 경우에도 여기서 받습니다.</div></div>
+  </div>
+</section>
+
+<!-- 10 -->
+<section class="section">
+  <div class="section-head"><div class="section-num">10</div><div class="section-title">대회 후 호텔 복귀 셔틀</div></div>
+  <div class="slip-card">
+    <div class="sh"><div class="si">🚌</div><div class="st">14:30 접수 · 15:30 정시 출발</div></div>
+    <p>가와구치코역 남쪽 <b>후지큐 트래블 전용 버스 주차장</b>에서 출발합니다. 결승 지점에서 주차장까지 <b>걸어서 약 16분</b> 걸리니 여유 있게 이동해 주세요.</p>
+    <p><b>정해진 시간까지 오지 않으면 탑승을 취소한 것으로 간주</b>합니다.</p>
+  </div>
+  <div class="team-grid" style="margin-top:14px">
+    <div class="team-card"><div class="th">🙋 어라운드 코스는요?</div><div class="tb">셔틀은 <b>다 같이 이동이 원칙</b>이라, 호텔행 셔틀은 <b>풀코스 종료 시간에 맞춰</b> 출발합니다. 어라운드 코스 인원이 버스 1대를 채울 만큼 많으면 별도 배차될 수 있지만, 현재는 함께 이동이 기준입니다.</div></div>
+    <div class="team-card b"><div class="th">🙋 돌아올 때 내리는 곳은요?</div><div class="tb">대회장 ↔ <b>하치오지역</b> 왕복 셔틀이 포함된 상품입니다. 하치오지역에서 호텔까지는 <b>걸어서 약 10분</b>입니다.</div></div>
+  </div>
+  <div class="alert alert-gold"><span class="ai">⏳</span><div>어라운드 코스는 13:30에 마치시니 15:30 셔틀까지 시간이 남습니다. 행사장 엑스포(15:00까지)를 둘러보시거나, 따뜻한 곳에서 쉬며 기다리세요. 땀이 식으면 금방 추워지니 <b>갈아입을 옷</b>을 꼭 챙겨 주세요.</div></div>
+</section>
+
+<!-- 11 -->
+<section class="section">
+  <div class="section-head"><div class="section-num">11</div><div class="section-title">대회 특전 · 엑스포</div></div>
+  <div class="kit-grid">
+    <div class="kit"><b>🏅</b><span>완주 메달</span></div>
+    <div class="kit"><b>📜</b><span>완주증</span></div>
+    <div class="kit"><b>🧣</b><span>타올</span></div>
+    <div class="kit"><b>🥖</b><span>블랙 콧페빵<br>(완주자 선착순 5천명)</span></div>
+  </div>
+  <div class="prep-grid" style="margin-top:12px">
+    <div class="prep-card"><div class="icon">🛒</div><div class="title">엑스포 (후나쓰하마 주차장)</div><ul><li>12/13(일) 07:00~15:00</li><li>스포츠데포: 테이프·양말·모자·넥워머·바람막이</li><li>대회 공식 한정 기념품 판매</li></ul></div>
+    <div class="prep-card"><div class="icon">💪</div><div class="title">레이스 후 회복</div><ul><li>아미노바이탈 GOLD 배포</li><li>아식스·PIECLEX 등 후원사 부스</li><li>현지 음식 마켓</li></ul></div>
+  </div>
+  <div class="alert alert-fairway"><span class="ai">♻️</span><div>빈 페트병은 뚜껑·라벨을 떼고 재활용함에, 급수대 종이컵은 흰색 망 수거함에 넣어 주세요. 세탁한 폴리에스터 100% 러닝셔츠는 재활용 부스에서 수거합니다.</div></div>
+</section>
+
+<!-- 12 -->
+<section class="section">
+  <div class="section-head"><div class="section-num">12</div><div class="section-title">마지막 날 · 호텔 → 나리타공항</div></div>
+  <div class="alert alert-coral" style="margin-top:0;margin-bottom:14px"><span class="ai">⏰</span><div><span class="at">나리타공항에 15:45까지 도착 (출발 3시간 전)</span>호텔 조식 후 <b>10:00 체크아웃</b>, 이후 자유 일정입니다. 하치오지에서 나리타공항까지 2시간 이상 걸리니 <b>늦어도 13시 전후에는 하치오지역을 출발</b>하시길 권장합니다.</div></div>
+  <div class="route">
+    <div class="route-step"><div class="rn">🚶</div><div><div class="rt">① 호텔 → 하치오지역</div><div class="rd">도보 약 10분(650m)</div></div></div>
+    <div class="route-step"><div class="rn">🚃</div><div><div class="rt">② 하치오지역 → 신주쿠역</div><div class="rd">JR 주오선 / 게이오선 / 주오선 특급</div></div></div>
+    <div class="route-step"><div class="rn">🚄</div><div><div class="rt">③ 신주쿠역 → 나리타공항</div><div class="rd">나리타 익스프레스(N'EX)</div><span class="tag">왕복권 이용</span></div></div>
+  </div>
+  <div class="alert alert-sea"><span class="ai">🧳</span><div>체크아웃 후 자유 일정 동안 짐을 맡기고 싶으시면 <b>호텔 프런트에 짐 보관이 되는지</b> 물어보시거나, 신주쿠역 코인로커를 이용해 주세요.</div></div>
+</section>
+
+<!-- 13 -->
+<section class="section">
+  <div class="section-head"><div class="section-num">13</div><div class="section-title">일본 입국 · Visit Japan Web</div></div>
+  <div class="visa-box">
+    <div class="vtitle">📝 출발 전 Visit Japan Web(비짓재팬웹)을 등록해 주세요</div>
+    <div class="vdesc">입국심사·세관신고 정보를 미리 입력해 두면, 공항에서 종이 서류 없이 <b>QR코드와 여권만</b> 보여주고 통과할 수 있습니다. 여권은 <b>유효기간 6개월 이상</b>이어야 하며, 관광 목적은 비자가 필요 없습니다.</div>
+    <div class="vjw-flow">
+      <div><b>✍️</b>출발 전 정보 입력</div>
+      <div><b>📱</b>QR코드 캡처</div>
+      <div><b>🛂</b>공항에서 QR + 여권</div>
+    </div>
+    <div class="form-table">
+      <div class="form-row"><div class="fk">🏨 호텔</div><div class="fv">Washington R&amp;B Hotel Hachioji</div></div>
+      <div class="form-row"><div class="fk">📮 우편번호</div><div class="fv">1920046</div></div>
+      <div class="form-row"><div class="fk">🏠 그 외 주소</div><div class="fv">2-chōme-26-9 Myōjinchō</div></div>
+      <div class="form-row"><div class="fk">☎️ 일본 내 연락처</div><div class="fv">0426311515</div></div>
+    </div>
+    <a class="visa-cta" href="https://www.vjw.digital.go.jp/main/#/vjwplo001" target="_blank" rel="noopener">📝 Visit Japan Web 바로가기<span>↗</span></a>
+  </div>
+</section>
+
+<!-- 14 -->
+<section class="section">
+  <div class="section-head"><div class="section-num">14</div><div class="section-title">금제품 반입 · 면세 환급 안내</div></div>
+  <div class="slip-card">
+    <div class="sh"><div class="si">💍</div><div class="st">고가 금제품은 한국에 두고 오세요</div></div>
+    <p>일본 세관 심사가 강화되어, <b>순도·중량·착용 여부와 관계없이</b> 금이나 금제품을 가지고 들어가면 「휴대품·별송품 신고서」의 <b>금지금 또는 금제품 란에 반드시 체크</b>해야 합니다. 면세범위(20만엔)를 넘으면 소비세가 부과되고, 신고하지 않으면 처벌·압수될 수 있습니다.</p>
+  </div>
+  <div class="alert alert-gold"><span class="ai">🧾</span><div><span class="at">2026년 11월부터 면세가 "환급 방식"으로 바뀌었어요</span>면세점에서는 소비세를 포함한 금액을 먼저 내고, 일본을 떠날 때 공항 세관에서 산 물건을 확인받으면 소비세만큼 돌려받습니다. 면세 물품은 <b>출국 때 바로 보여줄 수 있게</b> 챙겨 두세요.</div></div>
+</section>
+
+<!-- 15 -->
+<section class="section">
+  <div class="section-head"><div class="section-num">15</div><div class="section-title">환전 · 결제 안내</div></div>
+  <div class="no-ex">
+    <div style="border:1.5px solid var(--coral);background:var(--coral-bg)"><b>💴</b><span style="color:var(--coral)">엔화 현금</span><br><span style="font-size:13px;font-weight:600">교통비·식비·개인경비</span></div>
+    <div><b>💳</b>신용카드<br><span style="font-size:13px;font-weight:600">대부분 사용 가능</span></div>
+  </div>
+  <div class="rate-grid">
+    <div class="rate-card"><div class="rl">100엔</div><div class="rv">약 830원</div></div>
+    <div class="rate-card"><div class="rl">한국돈 1만원</div><div class="rv">약 1,200엔</div></div>
+    <div class="rate-card"><div class="rl">N'EX 왕복</div><div class="rv">5,200엔 ≈ 4만 3천원</div></div>
+  </div>
+  <div class="alert alert-sea"><span class="ai">💡</span><div><p>불포함 사항은 <b>개인경비</b>입니다. 나리타 익스프레스 왕복(5,200엔), 신주쿠↔하치오지 전철비, 식사비 등을 고려해 엔화를 준비해 주세요.</p><p>환율은 2026년 12월 초 기준 대략적인 참고값입니다.</p></div></div>
+</section>
+
+<!-- 16 -->
+<section class="section">
+  <div class="section-head"><div class="section-num">16</div><div class="section-title">일자별 날씨</div></div>
+  <div class="weather-row" style="grid-template-columns:repeat(3,minmax(0,1fr))">
+    <div class="weather-card"><div class="date">12/12(토)</div><div class="place">도쿄·하치오지</div><div class="icon">🌤️</div><div class="high">11℃</div><div class="low">1℃</div></div>
+    <div class="weather-card kr"><div class="date">12/13(일)</div><div class="place">가와구치코 대회장</div><div class="icon">🥶</div><div class="high">8℃</div><div class="low">-3℃</div></div>
+    <div class="weather-card"><div class="date">12/14(월)</div><div class="place">도쿄·하치오지</div><div class="icon">⛅</div><div class="high">11℃</div><div class="low">1℃</div></div>
+  </div>
+  <div class="alert alert-coral"><span class="ai">🥶</span><div><p>대회장인 가와구치코는 후지산 기슭이라 <b>아침 기온이 영하</b>로 내려갑니다(평년 기온 기준 참고값). 날씨가 자주 바뀌고 갑자기 추워질 수 있습니다.</p><p>완주까지 3시간 이상 걸리면 <b>긴소매 상의</b>를 권장합니다. 출발 전까지 입을 <b>버리기 좋은 겉옷·비닐 우의</b>, 장갑·넥워머를 챙겨 주세요.</p></div></div>
+</section>
+
+<!-- 17 -->
+<section class="section">
+  <div class="section-head"><div class="section-num">17</div><div class="section-title">런트립 준비물</div></div>
+  <div class="prep-grid">
+    <div class="prep-card"><div class="icon">👟</div><div class="title">레이스 용품</div><ul><li>러닝화, 러닝복(긴소매 권장)</li><li><b>안전핀(필수)</b>, 러닝 벨트</li><li>에너지젤, 바셀린·테이핑</li></ul></div>
+    <div class="prep-card hot" style="border-color:var(--coral);background:linear-gradient(160deg,var(--coral-bg),#fff 60%)"><div class="icon">🧤</div><div class="title">방한 (필수)</div><ul><li>장갑, 넥워머, 귀 덮는 모자</li><li>출발 전 입을 겉옷·비닐 우의</li><li>완주 후 갈아입을 따뜻한 옷·핫팩</li></ul></div>
+    <div class="prep-card"><div class="icon">🎒</div><div class="title">대회 당일 가방</div><ul><li>수건, 여벌 양말·속옷</li><li>소액 현금(엔화)</li><li>스마트폰·보조배터리</li></ul></div>
+    <div class="prep-card"><div class="icon">🧳</div><div class="title">기타</div><ul><li>여권, Visit Japan Web QR 캡처</li><li>돼지코 어댑터(100V, A타입)</li><li>상비약·파스</li></ul></div>
+  </div>
+</section>
+
+<!-- 18 -->
+<section class="section">
+  <div class="section-head"><div class="section-num">18</div><div class="section-title">출발 전 체크리스트</div></div>
+  <div class="check-list">
+    <div class="check-item"><div class="ci">🛂</div><div><div class="ct">여권 유효기간 6개월 이상</div><div class="cd">관광 목적은 비자 불필요</div></div></div>
+    <div class="check-item"><div class="ci">📝</div><div><div class="ct">Visit Japan Web 등록 · QR 캡처</div><div class="cd">우편번호 1920046 / 연락처 0426311515</div></div></div>
+    <div class="check-item"><div class="ci">🏃</div><div><div class="ct">배번호(Bib Number) 확인</div><div class="cd">12/13 버스 접수 때 이름 또는 배번호로 확인합니다.</div></div></div>
+    <div class="check-item"><div class="ci">🚄</div><div><div class="ct">나리타 익스프레스 왕복권 예약</div><div class="cd">왕복 5,200엔</div></div></div>
+    <div class="check-item warn"><div class="ci">⏰</div><div><div class="ct">12/13 새벽 06:00~06:30 집합</div><div class="cd">06:30 정시 출발 · 알람 꼭 맞춰 두세요</div></div></div>
+    <div class="check-item warn"><div class="ci">📌</div><div><div class="ct">안전핀 챙기기</div><div class="cd">현장 수량이 적어 각자 지참</div></div></div>
+    <div class="check-item warn"><div class="ci">🚌</div><div><div class="ct">복귀 셔틀 15:30 정시</div><div class="cd">결승점 → 버스 주차장 도보 16분</div></div></div>
+    <div class="check-item warn"><div class="ci">💍</div><div><div class="ct">고가 금제품은 한국에 보관</div><div class="cd">가져가시면 세관신고서에 반드시 체크</div></div></div>
+    <div class="check-item"><div class="ci">🔋</div><div><div class="ct">보조배터리는 기내 휴대</div><div class="cd">위탁 수하물에 넣으면 안 됩니다.</div></div></div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer"><div class="footer-inner">
+  <div class="footer-agent">담당 이경진 실장</div>
+  <div class="footer-sub">이은정님 일행의 후지산 마라톤 완주를 응원합니다 🏃🗻</div>
+  <div class="footer-btns">
+    <a class="footer-btn tel" href="tel:1544-5714">📞 1544-5714</a>
+    <a class="footer-btn kakao" href="http://pf.kakao.com/_xhxfxlKd/chat" target="_blank" rel="noopener">💬 투어콕 카카오톡 채널</a>
+  </div>
+</div></footer>
+
+</body>
+</html>
