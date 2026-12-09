@@ -35,6 +35,9 @@ header .doc{font-size:13px;color:var(--sub);text-align:right}
 .pp-alert p{font-size:14px;margin-top:3px}
 .pp-alert p b{color:var(--red)}
 .pay-alert{margin:16px 24px 0;border:2px solid var(--red);background:#FFF5F5;border-radius:14px;padding:16px 18px}
+.pay-alert .amt{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px dashed #F0B4B7;padding-bottom:10px;margin-bottom:10px}
+.pay-alert .amt span{font-weight:700;color:var(--ink)}
+.pay-alert .amt b{font-size:24px;font-weight:800;color:var(--p)}
 .pay-alert .t{color:var(--red);font-weight:800;font-size:16px}
 .pay-alert .d{font-size:20px;font-weight:800;margin-top:2px}
 .pay-alert p{font-size:13px;color:#7a3a3e;margin-top:6px}
@@ -143,6 +146,7 @@ footer .btn.w{background:#fff;color:var(--pd)}
 </div>
 
 <div class="pay-alert">
+  <div class="amt"><span>총 결제금액</span><b>6,199,600원</b></div>
   <div class="t">결제 시한</div>
   <div class="d">2026년 12월 9일(수) 오후 2시까지</div>
   <p>결제 시한이 지나면 좌석과 요금이 보장되지 않습니다. 아래 결제 방법을 확인하시어 시간 안에 결제 부탁드립니다.</p>
@@ -207,10 +211,10 @@ footer .btn.w{background:#fff;color:var(--pd)}
 <section>
   <h2>요금 안내</h2>
   <table class="price">
-    <tr><td>상품가 (성인 1,599,900원 × 4명)</td><td>6,399,600원</td></tr>
+    <tr><td>상품가 (성인 1,549,900원 × 4명)</td><td>6,199,600원</td></tr>
     <tr><td>항공 좌석 추가요금 (1명)</td><td>90,000원</td></tr>
     <tr class="dc"><td>특별 할인 (추가요금 할인 처리)</td><td>−90,000원</td></tr>
-    <tr class="total"><td>총 결제금액</td><td>6,399,600원</td></tr>
+    <tr class="total"><td>총 결제금액</td><td>6,199,600원</td></tr>
   </table>
   <p class="note">※ 유류할증료 포함 금액이며, 유류할증료는 <b>고정</b>되어 추가 변동이 없습니다.</p>
 </section>
