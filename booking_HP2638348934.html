@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>예약확인서 | HP2638348934 구희옥 고객님</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{--p:#5C2BB8;--pd:#3E1C82;--pl:#F3EEFC;--t:#0CCED5;--tl:#E6FAFB;--ink:#222;--sub:#666;--line:#E4E0EE;--red:#E0434B}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Pretendard,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;background:#F4F2F8;color:var(--ink);font-size:15px;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:760px;margin:0 auto;background:#fff;min-height:100vh}
+header{padding:22px 24px 0;display:flex;justify-content:space-between;align-items:center}
+header img{height:34px}
+header .doc{font-size:13px;color:var(--sub);text-align:right}
+.agent{margin:14px 24px 0;display:flex;justify-content:space-between;align-items:center;gap:10px;border:1.5px solid var(--line);border-radius:12px;padding:10px 12px 10px 16px;flex-wrap:wrap}
+.agent .who small{font-size:11px;color:var(--sub);display:block;line-height:1.2}
+.agent .who b{font-size:16px;color:var(--pd)}
+.agent .acts{display:flex;gap:6px}
+.agent a{text-decoration:none;font-weight:700;font-size:14px;padding:8px 12px;border-radius:9px;white-space:nowrap}
+.agent .tel{background:var(--p);color:#fff}
+.agent .kk{background:#FEE500;color:#191919}
+.hero{margin:14px 24px 0;border-radius:16px;background:linear-gradient(135deg,var(--p) 0%,var(--pd) 100%);color:#fff;padding:26px 24px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;right:-40px;top:-40px;width:160px;height:160px;border-radius:50%;background:var(--t);opacity:.22}
+.hero .tag{display:inline-block;background:var(--t);color:#06363A;font-weight:700;font-size:12px;padding:3px 10px;border-radius:20px;margin-bottom:10px}
+.hero h1{font-size:24px;font-weight:800;letter-spacing:-.5px}
+.hero p{font-size:14px;opacity:.9;margin-top:6px}
+.hero .code{margin-top:16px;display:flex;gap:10px;flex-wrap:wrap}
+.hero .code div{background:rgba(255,255,255,.14);border-radius:10px;padding:8px 14px}
+.hero .code small{display:block;font-size:11px;opacity:.8}
+.hero .code b{font-size:17px;letter-spacing:.5px}
+.pp-alert{margin:16px 24px 0;display:flex;gap:12px;align-items:flex-start;background:var(--tl);border:2px solid var(--t);border-radius:14px;padding:14px 16px}
+.pp-alert .ic{flex:0 0 28px;height:28px;border-radius:50%;background:var(--p);color:#fff;font-weight:800;text-align:center;line-height:28px}
+.pp-alert .t{font-weight:800;font-size:16px;color:var(--pd)}
+.pp-alert p{font-size:14px;margin-top:3px}
+.pp-alert p b{color:var(--red)}
+.pay-alert{margin:16px 24px 0;border:2px solid var(--red);background:#FFF5F5;border-radius:14px;padding:16px 18px}
+.pay-alert .amt{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px dashed #F0B4B7;padding-bottom:10px;margin-bottom:10px}
+.pay-alert .amt span{font-weight:700;color:var(--ink)}
+.pay-alert .amt b{font-size:24px;font-weight:800;color:var(--p)}
+.pay-alert .t{color:var(--red);font-weight:800;font-size:16px}
+.pay-alert .d{font-size:20px;font-weight:800;margin-top:2px}
+.pay-alert .how{margin-top:12px;border-top:1px dashed #F0B4B7;padding-top:10px;font-size:15px}
+.pay-alert .how b{color:var(--pd)}
+.pay-alert .rows{font-size:14px;color:var(--sub);margin-bottom:6px}
+.pay-alert .rows div{display:flex;justify-content:space-between;padding:2px 0}
+.pay-alert .rows .done{color:#2E8B57}
+.eta{margin:16px 24px 0;border:2px solid var(--p);border-radius:14px;padding:16px 18px}
+.eta .t{font-weight:800;font-size:16px;color:var(--pd)}
+.eta .t span{font-size:12px;background:var(--p);color:#fff;border-radius:20px;padding:2px 9px;margin-left:6px;vertical-align:2px}
+.eta ol{padding-left:18px;font-size:14px;margin-top:8px}
+.eta ol li{margin:3px 0}
+.eta .warn{margin-top:10px;background:#FFF5F5;border-radius:10px;padding:10px 12px;font-size:14px;color:#7a3a3e}
+.eta .warn b{color:var(--red)}
+.pay-alert p{font-size:13px;color:#7a3a3e;margin-top:6px}
+section{padding:26px 24px 4px}
+h2{font-size:17px;font-weight:800;color:var(--p);display:flex;align-items:center;gap:8px;margin-bottom:12px}
+h2:before{content:"";width:4px;height:17px;background:var(--t);border-radius:2px}
+table.info{width:100%;border-collapse:collapse;font-size:14px}
+table.info th{width:96px;text-align:left;color:var(--sub);font-weight:600;padding:9px 0;vertical-align:top;border-bottom:1px solid var(--line)}
+table.info td{padding:9px 0;border-bottom:1px solid var(--line);font-weight:500}
+.pname{font-weight:700;color:var(--ink)}
+.chips{margin-top:6px;display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-size:12px;background:var(--pl);color:var(--p);padding:2px 9px;border-radius:20px;font-weight:600}
+.chip.t{background:var(--tl);color:#08868B}
+.flight{border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:10px}
+.flight .hd{display:flex;justify-content:space-between;font-size:13px;color:var(--sub);margin-bottom:8px}
+.flight .hd b{color:var(--p)}
+.route{display:flex;align-items:center;gap:10px}
+.route .pt{flex:0 0 auto;text-align:center}
+.route .pt b{display:block;font-size:22px;font-weight:800}
+.route .pt span{font-size:12px;color:var(--sub)}
+.route .ln{flex:1;border-top:2px dashed #CFC6E6;position:relative;text-align:center}
+.route .ln span{position:relative;top:-12px;background:#fff;padding:0 8px;font-size:12px;color:var(--sub)}
+.box{background:var(--pl);border-radius:12px;padding:14px 16px;font-size:14px}
+.box.t{background:var(--tl)}
+.box b{color:var(--pd)}
+.meet{display:flex;gap:14px;align-items:flex-start}
+.meet .big{font-size:20px;font-weight:800;color:var(--p);white-space:nowrap}
+ul.dot{list-style:none;font-size:14px}
+ul.dot li{position:relative;padding-left:14px;margin:4px 0}
+ul.dot li:before{content:"";position:absolute;left:2px;top:10px;width:5px;height:5px;border-radius:50%;background:var(--t)}
+.day{display:flex;gap:14px;padding:12px 0;border-bottom:1px solid var(--line)}
+.day:last-child{border-bottom:0}
+.day .n{flex:0 0 58px;text-align:center;background:var(--p);color:#fff;border-radius:10px;padding:6px 0;height:fit-content}
+.day .n b{display:block;font-size:15px}
+.day .n span{font-size:11px;opacity:.85}
+.day .c{font-size:14px}
+.day .c .city{font-weight:700;color:var(--pd)}
+table.price{width:100%;border-collapse:collapse;font-size:14px}
+table.price td{padding:10px 0;border-bottom:1px solid var(--line)}
+table.price td:last-child{text-align:right;font-weight:600}
+table.price tr.dc td{color:var(--p)}
+table.price tr.total td{border-bottom:0;border-top:2px solid var(--p);font-size:17px;font-weight:800;padding-top:14px}
+table.price tr.total td:last-child{color:var(--p);font-size:21px}
+.note{font-size:12.5px;color:var(--sub);margin-top:8px}
+.paycard{border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:10px}
+.paycard .lb{display:inline-block;font-size:12px;font-weight:700;color:#fff;background:var(--p);padding:2px 10px;border-radius:20px;margin-bottom:8px}
+.paycard .lb.t{background:var(--t);color:#06363A}
+.paycard .num{font-size:22px;font-weight:800;color:var(--pd);letter-spacing:.5px}
+.paycard ol{padding-left:18px;font-size:14px;margin-top:6px}
+.paycard ol li{margin:3px 0}
+.hl{background:linear-gradient(transparent 55%,#C9F3F5 55%);font-weight:700}
+.btn{display:inline-block;text-decoration:none;font-weight:700;font-size:14px;padding:10px 16px;border-radius:10px;margin-top:10px}
+.btn.p{background:var(--p);color:#fff}
+.btn.k{background:#FEE500;color:#191919}
+.btn.o{border:1.5px solid var(--p);color:var(--p)}
+table.cancel{width:100%;border-collapse:collapse;font-size:13.5px}
+table.cancel th,table.cancel td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+table.cancel th{background:var(--pl);color:var(--pd);font-weight:700}
+table.cancel td:last-child{white-space:nowrap;font-weight:700}
+table.cancel tr.now td{background:#FFF5F5;color:var(--red)}
+table.cancel tr.now td:first-child:after{content:" ← 현재";font-weight:800}
+.small{font-size:12.5px;color:var(--sub);line-height:1.65}
+footer{margin-top:28px;background:var(--pd);color:#fff;padding:26px 24px 30px;text-align:center}
+footer img{height:30px;background:#fff;padding:5px 10px;border-radius:8px}
+footer .tel{font-size:24px;font-weight:800;margin-top:12px;letter-spacing:.5px}
+footer .tel a{color:#fff;text-decoration:none}
+footer p{font-size:13px;opacity:.85;margin-top:4px}
+footer .btns{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:12px}
+footer .btn{margin-top:0}
+footer .btn.w{background:#fff;color:var(--pd)}
+@media(max-width:480px){.hero h1{font-size:21px}.route .pt b{font-size:19px}table.info th{width:80px}}
+@media print{.agent a{background:none!important;color:var(--ink)!important;padding:0 6px}body{background:#fff}.wrap{max-width:none}.btn{display:none}footer .btns{display:none}section,.flight,.paycard,.day{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAMCAgMCAgMDAwMEAwMEBQgFBQQEBQoHBwYIDAoMDAsKCwsNDhIQDQ4RDgsLEBYQERMUFRUVDA8XGBYUGBIUFRT/2wBDAQMEBAUEBQkFBQkUDQsNFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBT/wAARCAA1AMADASIAAhEBAxEB/8QAGwABAAMBAQEBAAAAAAAAAAAAAAcICQYFBAP/xAA/EAABAgUDAgMEBQoGAwAAAAABAgMABAUGEQcIEiExEyJBFBUyOCNRYYG0CRgkJXFydHWEshY2V1iR1JKVs//EABsBAQACAwEBAAAAAAAAAAAAAAADBAUGBwIB/8QALxEAAQMDAgMFCQEBAAAAAAAAAQACAwQRIQUxBhJBFDJRYZETFSJxcoGhsdEjQv/aAAwDAQACEQMRAD8A1ThCEESEIQRIQhBEhCEESEIQRIQhBEhCEESEIQRIQhBEhCEESEIQRIQhBEhCEESM89we6nUHRHdNd8pRqr7bQmjJfqWoguywBk2FK4DIU3kqUfIRkkkgxoZGSu+j5p72/ofwMvG7cJU8NVWyRTtDm8hwfqarlK0OeQ4dFf2xdyzN6aCI1HFDXKueKqWXTvaAoeKHAjIc4jy9c/Dn0+2OL0+1nue/9XKEzOTnstOW45+gSmUNEeEsjl6q7A9Seo6ARxG3akTtc2QJk6fKPTs25VnOLLCCtR/SE+giUdFtv9Ytq4qfcVcmGpJyWKlNyDZDi1FSFJ86gcDvnAz90epoKGj7U0gAhz2tvk2ti39/K4vxN78qOJ6WjoObszCx77Yb3zfmdi+B3bnyF1WnU3d5qHovuOveTkqkKzQGqiUij1TLjSE8U9G1Z5N+vRJ45OSDF5tFdTWtZNMKFeLMgumIqbbijKLcDhbUh1bahyAGRlBIOB0I6CMrd2fzH3//ADJX9qY0U2O/K3ZH7s5+MfjIcQUNNFpdNVRsAeeUEjFxyk59N912ydjRE1wGcfpTrFaNFN1lY1S3AXTp9N0ORkpGke2+HOMOLLrngTCWk5B6dQrJxFe9/tlTNr6pJuCVuyddqVzra9lt+UaWnwUNMtMlRWHOvJaegCOpJ+rrHuoWzjVDSOw3L4npmTU22hK59inza1TUqlZHVflAUASOXFSsd+oBIi0/RKF9K188w5phZlwRZ3W2c2OPBfI4WFt3HfZX53W6zVnQnSxNy0KUkZ2eM+zK+HUELU1xWFknCFJOfKPWOl0F1An9VNIbauuqMS0tP1NhTrzUolSWkkOKT5QpSjjCR3JjO+rWMKTs8n7taup+4WLgq9PbMrMMKbXIusCZDiCS4oKyXBgjGQAfXAljaFueuphuwtOE2VzoZWZT319L8BUtZX8PHoTjvHip0JrdOd2eznsebu7psG5Fieh9V8dB/n8OSCp70z3YSmpGudw6bNW4/IP0hycbNRXNhaXfZ3fDJ4cARy79ziJ8jPfa58+uo38TWvxgjQiMBrlJDRVDI4BYFjT1OTvuoJmhjgG+Cq5Wd090U7eG3pM3TaQq31TDDJm1NO+14XJofJ5eJw+JRHw9vt6xZG5aubftyq1RLQfVJSjsyGirjz4IKsZ9M4jNjcRes9pzvyrFyU2m+956nvyTrUl5vpT7vZTjygnsSen1RbfSzWit636GX3V67bn+GpmVZm5REv5/pECVCufnAPdZH3RldS0oRwUtTEwBhYzmzu4+W6lkis1rgMWChq3vyhl7Xah9dD0fmK0hggOqp8w++Gyc4CuDJxnB7/VHr/nuaqf6CVr/AMJr/rxTjR+cpcrLVMVHVKsadErb4NUuRmJgTXRWSrwnUY4+mc/EYkP3tbX+5u7v/TT3/Zjb59F06OQsbT4HlKfyLj0Vt0MYNuX9rQvQPU2u6sWQ7WritSZs6fROOSwp80HAtSEpQQ550JOCVEdseXvHxatbn9O9Fp1Mhcdb/WpSF+7pJpT76UnsVBPRGR1HIjPpmOe2g3DTKlo683SbwqF/e7519p2p1CWdYdWshLgb4uLWcALTg5x1iqGyzTig7itUL4uXUBtNdnpfhNiRmFkIedfW4VuKSDkhHAAJ7DmOnQRpcem0rpqqeoBbFDb4W3ubmw72QPnlUxG0lznbBXM0n3Tac6zVD3bb1bKavxKk06faUw8sAZJQD0XgZJCSSAMkYiON426S6NvFXtmUt6m0iebqbD7rxqbTqykoUgDjwcRj4j3zEA749KLb0EvCyLnsJAtyozTjrplJVZ4tuMKbUh5AJPHqvBA6dB075ijc7r1cGus/b01X7ZFtuU9h1tpIDmHwspJV5wO3EdvrjO6boNLUTwVkILoHh1w61wRcdN8+H3U8cDXOa8d0+K12hCEcxWNSEIQRIyV30fNPe39D+Bl41qiqm5rY3Ka03HULvoNcVSbom0Nh5idHOUmC22ltHVI5NnihIJHIdPh7mNu4Yr6fT60yVLrNLSL+dwc+itUz2xvu5eNtTvGbsPZkisSLTTs21UX0Nh4EoBU8E5IBGcZj9dLL2rl66029M1movTqw67xQo4bR9Cv4UDoPuEe5pZoVeNrbWV2PUKe03cAqS3QymZbUgtl8KC+YOMcRnHf7M9I7vSfbszY9UlK3VKgZyrMZLbMsOLLZKSk5JGVdCfq/YYu1NVRNdVyXBc9zwCMkg7fZcZ4n0/WtT4nphS83ZYyx7s2ZcPJP1OsBjJGNrrN7dn8x9/8A8yV/amNFNjvyt2R+7OfjH4jbcjsKZ1QuGq3dalbNPuCeX40xIVHzSzy8AZStI5N5x6hQz9QiadrdiVrTPQi2LauGVTJ1iQEyH2UOpcA5TLq0kKSSDlKknv69esWNZ1OlrdGgihf8TS0EdcNI9PMLtc0jXwtAOR/FC2/LQ66byetq/LOlXqlU6AC2/JyyOb3ALDjbjaO6+KuWUjJ6g46GIr1G3fX/AK6WFMaeUjTabla9U0JlZ96W8V4lORzCGvDBb5Y6lSjxBP7RolCMJS60yGGOOogEhiN2G5Fs3zbfKhbMAAHNvbZZ+62aQz2imxOkUCqqSaw7XWZ2dbbUFJadcS59GCOh4pCQSOhIOOmIs5s5+Wew/wCEc/8As5Hw7xtKri1j0kZt62JVqaqKqow+oPPJaQhtKVhSiVH05DoMnr2js9AbAqOl2j1sWtVnZd6o02XU28uUUVNFRcUrykgE/EB2ETVtc2q0oe0cPaOlLiPIjw8F6e/miyc3VG57SnXrT7X+9ryse1JtDk/VKh7POKbYdQ5LuzClghK1Y6gJPUR1p/PTuQeGfEpzKuhUPdkvj7x5/wDiL8Qg/iN8nKX00bnAAXLbnH3XztBO7QsuNLqJd1ub5bdp99zyqjdbU80qdmVP+OVFUnyQOfrhtSB9mMekXM3Q3Rq5QTRJXTS2Ja5JKcZmEVREzLB9KfgCEkFaeigV5HXOI4aoba7zq+9t/U0NSUrasvMSzyHXpkF18JkW2lBCEgkELBHm49s9embaRY1bU4pJ6Woa1r7Ri7f+QTfFhta+3RepZAXNdg4WZdbpurVt0edqtT0CsmTp0kyuYmJhy2mOLbaQSpRwvsACY8aw7g1A1Pp0xP2ronYlak5d3wHXpe2mMIXgK4nKx1wQfvjRvWe3Z+7tI7zolKYEzU6jSJqVlmStKObi2lJSnkogDJI6kgRF+y/Q25NCdPKrTLnVJien6gZxLUm8XfDR4SEYUcAcspPbI7dYyEevROonzOjYJAQA25yOp3upBOOQkgXUbbc6rrjQL6pFEqWmNGtCy5uZcdqK6XS25VIPhHCzwc7kpQM4PTAjzNTdmV/WVqXO3vorXUU5U6tbi6eZj2dxkrPJaEkjgtonqEqxjoMHGYu9CNd9+zMnM8MbW8ws5trtd8wScqv7ch3MAqM2Dsv1C1H1Dk7t1tryKgxKKSoU72gTDr4Scho8R4bbWepCc5yRgZzHgflQP8y2D/CTf97caCxVTeVtmu7cHdNoKt1ynysnIS8w3NTU++UJQVKQQAlKVKV0Sewx9ojK6XrLp9UinrHBrGBwAGGjB2HmpY5uaUOfgBWrhCEaMqSQhCCJCEIIkIQgiQhCCJCEIIkIQgiQhCCJCEIIkIQgiQhCCJCEIIkIQgi//9k=" alt="하나투어">
+  <div class="doc">발행일 2026.12.11</div>
+</header>
+
+<div class="agent">
+  <div class="who"><small>담당자</small><b>양공희 실장</b></div>
+  <div class="acts">
+    <a class="tel" href="tel:16601654">☎ 1660-1654</a>
+    <a class="kk" href="http://pf.kakao.com/_xgDxbxeX/chat" target="_blank">카톡 상담</a>
+  </div>
+</div>
+
+<div class="hero">
+  <span class="tag">예약확인서</span>
+  <h1>구희옥 고객님, 예약이 접수되었습니다</h1>
+  <p>시드니 4박 6일 &nbsp;|&nbsp; 2027.01.17(일) ~ 01.22(금)</p>
+  <div class="code">
+    <div><small>예약코드</small><b>HP2638348934</b></div>
+    <div><small>인원</small><b>성인 2명</b></div>
+    <div><small>출발</small><b>인천공항</b></div>
+  </div>
+</div>
+
+<div class="pp-alert">
+  <div class="ic">!</div>
+  <div><div class="t">여권 유효기간을 꼭 확인해 주세요</div>
+  <p>여행 출발일(2027.01.17) 기준으로 <b>유효기간이 6개월 이상</b> 반드시 남아 있어야 합니다. 부족하면 출국이 거절될 수 있으니 두 분 모두 미리 확인해 주세요.</p></div>
+</div>
+
+<div class="pay-alert">
+  <div class="rows">
+    <div><span>총 상품금액 (1,499,000원 × 2명)</span><span>2,998,000원</span></div>
+    <div class="done"><span>카드 결제 완료</span><span>−2,798,000원</span></div>
+  </div>
+  <div class="amt"><span>추가 결제금액</span><b>200,000원</b></div>
+  <div class="t">결제 시한</div>
+  <div class="d">2026년 12월 14일(월) 오전 11시까지</div>
+  <div class="how">계좌입금 · <b>국민은행 450990-12-325166</b><br>예금주 <b>(주)하나투어</b></div>
+</div>
+
+<div class="eta">
+  <div class="t">호주 비자(ETA) 꼭 받아주세요<span>출발 전 필수</span></div>
+  <p class="small" style="margin-top:4px">비자 없이는 비행기를 탈 수 없습니다. 1인 A$20(유료), 휴대폰으로 각자 신청합니다.</p>
+  <ol>
+    <li>휴대폰에서 <b>Australian ETA</b> 앱을 내려받습니다.</li>
+    <li>여권 스캔 → 본인 얼굴 사진 촬영 → 질문에 답하기(호주 연락처 등)</li>
+    <li>비자 비용 결제 후 신청서를 제출합니다.</li>
+  </ol>
+  <p class="small" style="margin-top:6px">준비물: 실물 여권, 쓰고 계신 이메일, 해외 결제되는 신용카드</p>
+  <a class="btn o" style="padding:6px 12px;font-size:13px" href="https://drive.google.com/file/d/1ogqFBxTRq9UrHGtzqE728aF0iD1URtGk/view" target="_blank">신청 방법 자세히 보기 →</a>
+  <div class="warn">승인 결과가 늦게 올 수 있으니 <b>출발 3주 전까지</b> 미리 신청해 주세요.<br>등록한 이메일로 <b>GRANTED(승인)</b> 메일이 왔는지 꼭 확인해 주세요.</div>
+</div>
+
+<section>
+  <h2>예약 정보</h2>
+  <table class="info">
+    <tr><th>예약코드</th><td><b>HP2638348934</b></td></tr>
+    <tr><th>대표자</th><td>구희옥 고객님 (총 2명)</td></tr>
+    <tr><th>상품명</th><td><span class="pname">[타임세일] 시드니 6일</span>
+      <div class="chips"><span class="chip">포트스티븐스 돌핀크루즈</span><span class="chip">블루마운틴</span><span class="chip t">4성급 호텔</span></div></td></tr>
+    <tr><th>여행기간</th><td>2027.01.17(일) ~ 2027.01.22(금) <b>4박 6일</b></td></tr>
+    <tr><th>상세일정</th><td><a class="btn o" style="margin-top:0;padding:6px 12px;font-size:13px" href="https://www.hanatour.com/gatePages/pkgSchedule?pkgCd=PAP101270117TWV&ptnCd=PH08554&expiredDate=20261225&ptnEmpn=JB9JC&flagPtn=298e7a440d9875d968a30699ac72cb7a" target="_blank">일정표 자세히 보기 →</a></td></tr>
+  </table>
+</section>
+
+<section>
+  <h2>항공 일정 · 트리니티항공(구 티웨이항공)</h2>
+  <div class="flight">
+    <div class="hd"><span><b>가는 편</b> &nbsp;2027.01.17(일)</span><span>TW0501</span></div>
+    <div class="route">
+      <div class="pt"><b>21:40</b><span>인천</span></div>
+      <div class="ln"><span>11시간 35분</span></div>
+      <div class="pt"><b>10:15</b><span>시드니 · 01.18(월)</span></div>
+    </div>
+  </div>
+  <div class="flight">
+    <div class="hd"><span><b>오는 편</b> &nbsp;2027.01.22(금)</span><span>TW0502</span></div>
+    <div class="route">
+      <div class="pt"><b>12:15</b><span>시드니</span></div>
+      <div class="ln"><span>10시간</span></div>
+      <div class="pt"><b>21:15</b><span>인천</span></div>
+    </div>
+  </div>
+  <p class="note">※ 현지 시각 기준 · 기내 좌석은 항공사가 배정하여 일행과 떨어질 수 있습니다.</p>
+</section>
+
+<section>
+  <h2>공항 미팅</h2>
+  <div class="box meet">
+    <div class="big">01/17(일)<br>오후 6:40</div>
+    <div><b>인천공항 제1여객터미널 3층</b><br>1번 출입문(A카운터 옆) <b>하나투어 21~24 테이블</b><br><span class="small">인솔자 없이 출발하며, 시드니 도착 후 현지 가이드가 마중 나옵니다.</span></div>
+  </div>
+</section>
+
+<section>
+  <h2>불포함 사항</h2>
+  <div class="box t">개인 여행경비 (물값, 자유시간 개인비용 등)</div>
+</section>
+
+<section>
+  <h2>여행 취소료 규정</h2>
+  <p class="small" style="margin-bottom:10px">본 상품은 <b>국외여행 특별약관</b>이 적용되어 표준약관보다 높은 취소료가 부과될 수 있습니다. 항공 좌석과 호텔 객실 비용을 미리 낸 상품이라 취소 시 아래 취소료가 적용됩니다.</p>
+  <table class="cancel">
+    <tr><th>통보 시점</th><th>기간</th><th>취소료</th></tr>
+    <tr class="now"><td>여행개시 32일 전까지</td><td>~ 2026.12.16</td><td>계약금 환급</td></tr>
+    <tr><td>여행개시 31일 전</td><td>2026.12.17</td><td>400,000원</td></tr>
+    <tr><td>여행개시 30~21일 전</td><td>2026.12.18 ~ 12.27</td><td>여행요금의 50%</td></tr>
+    <tr><td>여행개시 20~10일 전</td><td>2026.12.28 ~ 2027.01.07</td><td>여행요금의 70%</td></tr>
+    <tr><td>여행개시 9~0일 전</td><td>2027.01.08 ~ 01.17</td><td>여행요금의 90%</td></tr>
+  </table>
+</section>
+
+<section>
+  <h2>출발 전 꼭 확인하세요</h2>
+  <ul class="dot">
+    <li>호주는 지금 <b>여름</b>입니다. 도착하자마자 일정이 시작되니 갈아입을 옷을 꺼내기 쉬운 곳에 넣어 주세요.</li>
+    <li>생과일·채소·견과류·육류·유제품은 반입 금지입니다. 가져가는 음식은 모두 입국신고서에 신고해야 하며, 신고하지 않으면 벌금이 부과될 수 있습니다.</li>
+    <li>치약·칫솔·슬리퍼는 호텔에 없으니 따로 챙겨 주세요. 전압은 240V로 멀티 어댑터가 필요합니다.</li>
+  </ul>
+</section>
+
+<footer>
+  <img src="data:image/jpeg;base64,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" alt="하나투어">
+  <p style="margin-top:12px;font-size:15px;opacity:1">담당자 <b>양공희 실장</b></p>
+  <div class="tel" style="margin-top:2px"><a href="tel:16601654">☎ 1660-1654</a></div>
+  <p>통화가 어려우시면 카카오톡 상담도 가능합니다.</p>
+  <div class="btns">
+    <a class="btn w" href="tel:16601654">전화 상담</a>
+    <a class="btn k" href="http://pf.kakao.com/_xgDxbxeX/chat" target="_blank">카카오톡 상담</a>
+  </div>
+</footer>
+
+</div>
+</body>
+</html>
