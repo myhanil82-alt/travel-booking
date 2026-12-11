@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>대만 여행 확정서 - 정경화님 일행</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+<style>
+:root{
+  --fairway:#B8323D;
+  --fairway-dark:#4A0F18;
+  --fairway-bg:#FBEDEF;
+  --sunset:#E07B39;
+  --sunset-bg:#FDF0E6;
+  --coral:#C1443C;
+  --coral-bg:#FDF1EF;
+  --gold:#D4A631;
+  --gold-bg:#FBF4E1;
+  --sea:#0E9BB5;
+  --sea-bg:#E6F6F9;
+  --sky-top:#F8ECEE;
+  --sky-bottom:#FBF6F6;
+  --text-main:#2A1A1D;
+  --text-sub:#6B5559;
+  --text-muted:#A08A8E;
+  --border:#F0DADD;
+  --shadow:0 4px 20px rgba(184,50,61,0.10);
+  --max-w:680px;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html,body{overflow-x:clip;}
+body{font-family:'Pretendard','Malgun Gothic',sans-serif;background:linear-gradient(180deg,var(--sky-top) 0%,var(--sky-bottom) 45%,#FDFAFA 100%);color:var(--text-main);font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased;word-break:keep-all;}
+a{text-decoration:none;color:inherit;}
+b,strong{font-weight:800;}
+.hl{color:var(--coral);font-weight:800;}
+
+/* top bar */
+.top-bar{width:100%;background:rgba(74,15,24,0.95);padding:10px 20px;position:sticky;top:0;z-index:20;}
+.top-bar-inner{max-width:var(--max-w);margin:0 auto;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;}
+.agent-info{color:#FBEDEF;font-size:15px;font-weight:500;}
+.agent-info b{color:#fff;}
+.top-btns{display:flex;gap:8px;}
+.top-btn{font-size:14.5px;font-weight:700;padding:7px 13px;border-radius:20px;background:rgba(255,255,255,0.15);color:#fff;transition:transform .15s ease-out,background .2s;}
+.top-btn:hover{background:rgba(255,255,255,0.28);}
+.top-btn:active{transform:scale(0.97);}
+.top-btn.kakao{background:#FEE500;color:#391B1B;}
+
+/* header */
+.header{width:100%;padding:24px 16px 20px;}
+.header-inner{max-width:var(--max-w);margin:0 auto;text-align:center;border-radius:26px;overflow:hidden;padding:46px 22px 38px;position:relative;
+  background:
+    radial-gradient(circle at 18% 18%,rgba(14,155,181,0.35),transparent 55%),
+    radial-gradient(circle at 85% 85%,rgba(224,123,57,0.30),transparent 50%),
+    linear-gradient(160deg,#1E070C 0%,#4A0F18 55%,#6B1B26 100%);
+  box-shadow:0 14px 34px rgba(30,7,12,0.30);}
+.header-inner::after{content:"🏮";position:absolute;right:18px;top:14px;font-size:30px;opacity:.35;}
+.header-tag{display:inline-block;font-size:13.5px;font-weight:800;letter-spacing:2.5px;color:var(--gold);border:1px solid rgba(212,166,49,0.55);padding:6px 16px;border-radius:20px;margin-bottom:18px;}
+.header-title{font-size:32px;font-weight:800;color:#fff;margin-bottom:10px;letter-spacing:-0.5px;line-height:1.3;}
+.header-subtitle{font-size:16px;color:rgba(255,255,255,0.85);font-weight:500;margin-bottom:26px;}
+.header-names{font-size:22px;font-weight:800;color:#fff;background:rgba(255,255,255,0.12);display:inline-block;padding:10px 24px;border-radius:14px;margin-bottom:22px;}
+.header-cta{display:inline-flex;align-items:center;gap:8px;background:var(--sunset);color:#fff;font-weight:800;font-size:17px;padding:13px 26px;border-radius:12px;box-shadow:0 8px 20px rgba(224,123,57,0.4);transition:transform .2s ease-out;}
+.header-cta:hover{transform:translateY(-2px);}
+.header-cta:active{transform:scale(0.97);}
+
+/* trip band */
+.trip-band{max-width:var(--max-w);margin:0 auto;padding:0 16px;}
+.trip-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;}
+.trip-item{background:#fff;border-radius:16px;padding:14px 6px;text-align:center;box-shadow:var(--shadow);border:1px solid var(--border);}
+.trip-item .ti{font-size:22px;margin-bottom:2px;}
+.trip-item .label{font-size:13px;color:var(--text-muted);font-weight:700;}
+.trip-item .value{font-size:16.5px;color:var(--fairway-dark);font-weight:800;}
+
+/* layout */
+.container{max-width:var(--max-w);margin:0 auto;padding:34px 18px 60px;}
+.section{margin-bottom:38px;}
+.section-head{display:flex;align-items:center;gap:10px;margin-bottom:16px;}
+.section-num{width:32px;height:32px;border-radius:50%;background:var(--fairway-dark);color:#fff;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:800;flex-shrink:0;}
+.section-title{font-size:21px;font-weight:800;color:var(--text-main);letter-spacing:-0.3px;}
+.section-title .si{margin-right:4px;}
+
+/* product */
+.product-link-box{display:flex;justify-content:space-between;align-items:center;gap:12px;background:#fff;border:1.5px solid var(--fairway);border-radius:16px;padding:16px 18px;box-shadow:var(--shadow);transition:transform .15s ease-out;}
+.product-link-box:hover{transform:scale(1.01);}
+.product-link-box .pt{font-weight:800;color:var(--fairway-dark);font-size:16.5px;line-height:1.45;}
+.product-link-box .ps{font-size:14px;color:var(--text-muted);margin-top:3px;}
+.product-link-box .arrow{font-size:22px;color:var(--fairway);flex-shrink:0;}
+.chip-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;}
+.chip{font-size:14.5px;font-weight:700;padding:7px 12px;border-radius:20px;background:var(--fairway-bg);color:var(--fairway-dark);border:1px solid var(--border);}
+.chip.sun{background:var(--sunset-bg);color:#9C4F1E;border-color:#F5CFB2;}
+
+/* alerts */
+.alert{border-radius:14px;padding:15px 16px 15px 16px;font-size:16px;line-height:1.75;margin-top:12px;display:flex;gap:12px;align-items:flex-start;}
+.alert .ai{font-size:22px;line-height:1.3;flex-shrink:0;}
+.alert .at{display:block;font-weight:800;margin-bottom:3px;font-size:16.5px;}
+.alert p+p{margin-top:8px;}
+.alert-fairway{background:var(--fairway-bg);border:1px solid var(--fairway);color:#4A0F18;}
+.alert-sunset{background:var(--sunset-bg);border:1px solid var(--sunset);color:#7E3F15;}
+.alert-coral{background:var(--coral-bg);border:1px solid var(--coral);color:#8A2E27;}
+.alert-gold{background:var(--gold-bg);border:1px solid var(--gold);color:#6E540C;}
+.alert-sea{background:var(--sea-bg);border:1px solid var(--sea);color:#0A5566;}
+
+/* steps */
+.step-list{display:grid;gap:12px;}
+.step{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid var(--border);border-radius:16px;padding:16px;box-shadow:var(--shadow);}
+.step .sn{width:40px;height:40px;border-radius:12px;background:var(--fairway-bg);display:flex;align-items:center;justify-content:center;font-size:21px;flex-shrink:0;}
+.step .st{font-weight:800;font-size:16.5px;color:var(--fairway-dark);margin-bottom:2px;}
+.step .sd{font-size:15.5px;color:var(--text-sub);line-height:1.7;}
+
+/* flights */
+.flight-card{border-radius:18px;overflow:hidden;border:1px solid var(--border);box-shadow:var(--shadow);margin-bottom:14px;background:#fff;}
+.flight-header{background:linear-gradient(120deg,#1E070C,#6B1B26);color:#fff;padding:12px 18px;display:flex;justify-content:space-between;align-items:center;font-size:15px;font-weight:700;}
+.flight-header .code{color:var(--gold);font-weight:800;letter-spacing:.5px;}
+.flight-body{padding:20px 18px;}
+.flight-route{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px;gap:8px;}
+.flight-route .airport{text-align:center;min-width:0;}
+.flight-route .airport .code{font-size:30px;font-weight:800;color:var(--text-main);line-height:1.1;}
+.flight-route .airport .city{font-size:13.5px;color:var(--text-sub);margin-top:3px;}
+.flight-route .airport .time{font-size:16px;font-weight:800;color:var(--fairway);margin-top:4px;}
+.flight-route .mid{flex:1;text-align:center;padding:0 6px;}
+.flight-route .mid .dur{font-size:13.5px;color:var(--text-muted);font-weight:600;}
+.flight-route .mid .line{height:2px;background:var(--border);position:relative;margin:10px 0 6px;}
+.flight-route .mid .line::after{content:"✈";position:absolute;top:-11px;left:50%;transform:translateX(-50%);font-size:17px;color:var(--fairway);background:#fff;padding:0 4px;}
+.flight-badges{display:flex;flex-wrap:wrap;gap:8px;}
+.badge{font-size:14px;font-weight:700;color:var(--text-sub);background:#FBF3F4;border:1px solid var(--border);padding:5px 10px;border-radius:8px;}
+.badge.warn{background:var(--coral-bg);border-color:#F2C4BF;color:var(--coral);}
+
+/* baggage */
+.baggage-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.baggage-card{background:#fff;border:1px solid var(--border);border-radius:16px;padding:18px 16px;box-shadow:var(--shadow);}
+.baggage-card .icon{font-size:30px;margin-bottom:6px;}
+.baggage-card .title{font-size:15px;font-weight:700;color:var(--text-sub);}
+.baggage-card .amount{font-size:22px;font-weight:800;color:var(--fairway-dark);margin:2px 0 6px;}
+.baggage-card .desc{font-size:14px;color:var(--text-muted);line-height:1.6;}
+.pack-tip{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px;background:#fff;border:2px dashed var(--gold);border-radius:16px;padding:16px;margin-top:14px;text-align:center;}
+.pack-tip .pi{font-size:34px;}
+.pack-tip .pl{font-size:15px;font-weight:800;color:var(--fairway-dark);}
+.pack-tip .ps{font-size:13.5px;color:var(--text-muted);}
+.pack-tip .plus{font-size:20px;font-weight:800;color:var(--gold);}
+
+/* rounds */
+.round-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.round-card{border-radius:18px;overflow:hidden;background:#fff;box-shadow:var(--shadow);border:1px solid var(--border);}
+.round-header{background:linear-gradient(120deg,var(--fairway),#E0607A);color:#fff;padding:10px 16px;font-size:15px;font-weight:800;display:flex;justify-content:space-between;align-items:center;}
+.round-header span{font-size:13px;font-weight:700;background:rgba(255,255,255,0.18);padding:2px 9px;border-radius:10px;}
+.round-body{padding:14px 16px 16px;}
+.round-tee{font-size:13px;color:var(--text-muted);font-weight:700;}
+.round-time{font-size:34px;font-weight:800;color:var(--sunset);line-height:1.1;margin-bottom:8px;}
+.round-course{display:flex;align-items:center;gap:8px;font-size:15px;color:var(--text-sub);font-weight:600;}
+.round-course .flag{width:30px;height:30px;border-radius:50%;background:var(--fairway-bg);color:var(--fairway-dark);font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.round-card.last .round-header{background:linear-gradient(120deg,#9C4F1E,var(--sunset));}
+
+/* hotel */
+.hotel-card{border:2px solid var(--fairway);border-radius:20px;overflow:hidden;box-shadow:var(--shadow);background:#fff;}
+.hotel-header{background:linear-gradient(120deg,var(--fairway),#E0607A);color:#fff;padding:11px 18px;font-size:14.5px;font-weight:700;display:flex;justify-content:space-between;align-items:center;}
+.hotel-header span{background:#fff;color:var(--fairway);font-weight:800;padding:2px 11px;border-radius:12px;}
+.hotel-body{padding:18px;}
+.hotel-name{font-size:22px;font-weight:800;color:var(--text-main);}
+.hotel-en{font-size:14.5px;color:var(--text-muted);margin-top:2px;}
+.hotel-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:14px;}
+.hotel-fact{background:var(--fairway-bg);border-radius:12px;padding:10px 6px;text-align:center;}
+.hotel-fact .hi{font-size:20px;}
+.hotel-fact .hl2{font-size:12.5px;color:var(--text-muted);font-weight:700;}
+.hotel-fact .hv{font-size:14.5px;font-weight:800;color:var(--fairway-dark);}
+.spa-card{display:flex;gap:14px;align-items:center;background:linear-gradient(120deg,var(--sea-bg),#fff);border:1.5px solid var(--sea);border-radius:18px;padding:16px 18px;margin-top:14px;}
+.spa-card .si{font-size:40px;}
+.spa-card .stt{font-weight:800;font-size:17px;color:#0A5566;}
+.spa-card .sd{font-size:15px;color:var(--text-sub);line-height:1.6;}
+.spa-card .sd b{color:var(--coral);}
+
+/* cost */
+.cost-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.cost-card{background:#fff;border:1px solid var(--border);border-radius:16px;padding:16px;box-shadow:var(--shadow);border-top:4px solid var(--coral);}
+.cost-card .ci{font-size:26px;}
+.cost-card .ct{font-size:15px;font-weight:700;color:var(--text-sub);margin-top:4px;}
+.cost-card .cv{font-size:22px;font-weight:800;color:var(--coral);margin:2px 0;}
+.cost-card .cd{font-size:13.5px;color:var(--text-muted);line-height:1.55;}
+.calc-box{background:var(--fairway-dark);color:#fff;border-radius:18px;padding:18px;margin-top:14px;}
+.calc-box .ctitle{font-size:15px;font-weight:700;color:var(--gold);margin-bottom:10px;}
+.calc-row{display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px dashed rgba(255,255,255,0.2);font-size:15.5px;gap:10px;}
+.calc-row:last-child{border-bottom:0;}
+.calc-row .cvv{font-weight:800;font-size:17px;text-align:right;}
+.calc-row.total .cvv{color:var(--gold);font-size:20px;}
+
+/* visa */
+.visa-box{border:1.5px solid var(--fairway-dark);border-radius:20px;background:#fff;padding:20px;box-shadow:var(--shadow);}
+.visa-box .vtitle{font-weight:800;font-size:18px;color:var(--fairway-dark);margin-bottom:6px;}
+.visa-box .vdesc{font-size:15.5px;color:var(--text-sub);line-height:1.7;}
+.form-table{margin-top:14px;border:1px solid var(--border);border-radius:14px;overflow:hidden;}
+.form-row{display:grid;grid-template-columns:38% 62%;border-top:1px solid var(--border);}
+.form-row:first-child{border-top:0;}
+.form-row .fk{background:var(--fairway-bg);padding:11px 12px;font-size:14.5px;font-weight:700;color:var(--fairway-dark);display:flex;align-items:center;gap:6px;}
+.form-row .fv{padding:11px 12px;font-size:15px;font-weight:700;color:var(--text-main);overflow-wrap:anywhere;letter-spacing:.1px;}
+.visa-cta{display:flex;justify-content:space-between;align-items:center;background:linear-gradient(120deg,var(--gold),#E6BE75);color:#4A3308;font-weight:800;font-size:16px;padding:15px 18px;border-radius:14px;box-shadow:0 6px 16px rgba(212,166,49,0.35);margin:16px 0 10px;transition:transform .15s ease-out;}
+.visa-cta:active{transform:scale(0.98);}
+.visa-manual-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+.visa-manual-card{background:var(--fairway-bg);border:1px solid var(--border);border-radius:14px;padding:13px;font-size:14.5px;color:var(--fairway-dark);text-align:center;font-weight:800;transition:transform .15s ease-out;}
+.visa-manual-card:active{transform:scale(0.97);}
+.visa-manual-card .vicon{font-size:22px;margin-bottom:2px;}
+
+/* exchange */
+.pay-hero{display:flex;align-items:center;gap:16px;background:linear-gradient(120deg,#1677FF,#4EA0FF);color:#fff;border-radius:20px;padding:20px;box-shadow:0 10px 24px rgba(22,119,255,0.25);}
+.pay-hero .pi{width:58px;height:58px;border-radius:16px;background:rgba(255,255,255,0.2);display:flex;align-items:center;justify-content:center;font-size:30px;flex-shrink:0;}
+.pay-hero .pt{font-size:20px;font-weight:800;}
+.pay-hero .pd{font-size:15px;opacity:.92;}
+.no-ex{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px;}
+.no-ex div{background:#fff;border:1px solid var(--border);border-radius:14px;padding:12px;text-align:center;font-size:15px;font-weight:700;color:var(--text-sub);box-shadow:var(--shadow);}
+.no-ex div b{display:block;font-size:24px;}
+.rate-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:12px;}
+.rate-card{background:var(--gold-bg);border:1px solid #EBD9A6;border-radius:14px;padding:12px 6px;text-align:center;}
+.rate-card .rl{font-size:13px;color:#8A6E1E;font-weight:700;}
+.rate-card .rv{font-size:16.5px;font-weight:800;color:#5A440A;}
+.ap-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:12px;}
+.ap-step{background:#fff;border:1px solid var(--border);border-radius:16px;padding:14px 10px;text-align:center;box-shadow:var(--shadow);}
+.ap-step .an{display:inline-block;width:24px;height:24px;border-radius:50%;background:#1677FF;color:#fff;font-size:13px;font-weight:800;line-height:24px;}
+.ap-step .ai{font-size:26px;margin:6px 0 2px;}
+.ap-step .at{font-size:14.5px;font-weight:800;color:var(--text-main);line-height:1.4;}
+.ap-step .ad{font-size:12.5px;color:var(--text-muted);margin-top:2px;line-height:1.45;}
+
+/* data */
+.data-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;}
+.data-card{background:#fff;border:1px solid var(--border);border-radius:16px;padding:14px 10px;text-align:center;box-shadow:var(--shadow);}
+.data-card .di{font-size:26px;}
+.data-card .dtitle{font-size:15px;font-weight:800;color:var(--fairway-dark);margin:2px 0;}
+.data-card .dprice{font-size:15px;font-weight:800;color:var(--sunset);}
+.data-card .ddesc{font-size:13px;color:var(--text-muted);margin-top:6px;line-height:1.5;}
+
+/* weather */
+.weather-row{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;}
+.weather-card{background:#fff;border:1px solid var(--border);border-radius:16px;padding:14px 4px;text-align:center;box-shadow:var(--shadow);}
+.weather-card.kr{background:#EEF3FA;border-color:#D5E0F0;}
+.weather-card .date{font-size:13.5px;font-weight:800;color:var(--text-sub);}
+.weather-card .place{font-size:12px;color:var(--text-muted);margin-bottom:4px;}
+.weather-card .icon{font-size:28px;margin-bottom:6px;}
+.weather-card .high{font-size:18px;font-weight:800;color:var(--sunset);}
+.weather-card.kr .high{color:#3D6CB3;}
+.weather-card .low{font-size:14px;color:var(--text-muted);}
+
+/* prep */
+.prep-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.prep-card{background:#fff;border:1px solid var(--border);border-radius:16px;padding:16px;box-shadow:var(--shadow);}
+.prep-card.hot{border:1.5px solid var(--sea);background:linear-gradient(160deg,var(--sea-bg),#fff 60%);}
+.prep-card .icon{font-size:28px;margin-bottom:4px;}
+.prep-card .title{font-weight:800;font-size:16px;color:var(--fairway-dark);margin-bottom:6px;}
+.prep-card ul{padding-left:17px;font-size:15px;color:var(--text-sub);line-height:1.75;}
+
+/* checklist */
+.check-list{display:grid;gap:10px;}
+.check-item{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid var(--border);border-radius:16px;padding:14px 16px;box-shadow:var(--shadow);}
+.check-item .ci{width:38px;height:38px;border-radius:12px;background:var(--fairway-bg);display:flex;align-items:center;justify-content:center;font-size:20px;flex-shrink:0;}
+.check-item.warn .ci{background:var(--coral-bg);}
+.check-item .ct{font-weight:800;font-size:16px;color:var(--fairway-dark);}
+.check-item.warn .ct{color:var(--coral);}
+.check-item .cd{font-size:15px;color:var(--text-sub);line-height:1.65;}
+
+/* tips */
+.tip-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.tip-card{background:#fff;border-radius:16px;padding:16px;box-shadow:var(--shadow);border:1px solid var(--border);border-left:5px solid var(--sunset);}
+.tip-card .tt{font-weight:800;font-size:16px;color:var(--text-main);margin-bottom:4px;}
+.tip-card .td{font-size:14.5px;color:var(--text-sub);line-height:1.65;}
+
+/* footer */
+.footer{width:100%;background:#1E070C;padding:34px 20px;}
+.footer-inner{max-width:var(--max-w);margin:0 auto;text-align:center;}
+.footer-agent{color:#fff;font-size:17px;font-weight:800;margin-bottom:6px;}
+.footer-sub{color:rgba(255,255,255,0.65);font-size:15px;margin-bottom:18px;}
+.footer-btns{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;}
+.footer-btn{padding:11px 20px;border-radius:12px;font-weight:800;font-size:15.5px;transition:transform .15s ease-out;}
+.footer-btn:active{transform:scale(0.97);}
+.footer-btn.tel{background:var(--sunset);color:#fff;}
+.footer-btn.kakao{background:#FEE500;color:#391B1B;}
+
+@media (max-width:600px){
+  .weather-row{grid-template-columns:repeat(3,minmax(0,1fr));}
+  .ap-steps{grid-template-columns:1fr;}
+  .ap-step{display:flex;align-items:center;gap:12px;text-align:left;}
+  .ap-step .ai{margin:0;}
+}
+@media (max-width:480px){
+  body{font-size:17px;}
+  .container{padding-left:14px;padding-right:14px;}
+  .header-title{font-size:25px;}
+  .header-inner{padding:38px 18px 32px;}
+  .trip-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .round-grid,.prep-grid,.tip-grid,.cost-grid{grid-template-columns:1fr;}
+  .data-grid{grid-template-columns:1fr;}
+  .data-card{display:grid;grid-template-columns:40px 1fr;text-align:left;column-gap:10px;align-items:center;}
+  .data-card .di{grid-row:span 3;}
+  .data-card .ddesc{margin-top:2px;}
+  .hotel-facts{grid-template-columns:repeat(3,minmax(0,1fr));}
+  .flight-route .airport .code{font-size:25px;}
+  .agent-info{display:none;}
+  .top-bar-inner{justify-content:center;}
+  .pack-tip{grid-template-columns:1fr;gap:4px;}
+}
+@media (max-width:400px){
+  .baggage-grid,.no-ex{grid-template-columns:1fr;}
+  .form-row{grid-template-columns:1fr;}
+  .form-row .fk{padding-bottom:4px;}
+  .visa-manual-grid{grid-template-columns:1fr;}
+}
+.flight-route .mid .dur{white-space:nowrap;}
+@media (max-width:480px){
+  .flight-route .mid .dur{font-size:12px;}
+  .header-inner::after{display:none;}
+  .calc-row{flex-direction:column;align-items:flex-start;gap:2px;}
+  .calc-row .cvv{text-align:left;}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;}}
+.slip-card{border:2.5px solid var(--coral);border-radius:20px;background:linear-gradient(160deg,#FFF5F4,#fff 60%);padding:20px;box-shadow:0 10px 26px rgba(193,68,60,0.16);}
+.slip-card .sh{display:flex;align-items:center;gap:12px;margin-bottom:10px;}
+.slip-card .sh .si{width:52px;height:52px;border-radius:16px;background:var(--coral);display:flex;align-items:center;justify-content:center;font-size:28px;flex-shrink:0;}
+.slip-card .st{font-size:19px;font-weight:800;color:var(--coral);line-height:1.35;}
+.slip-card p{font-size:16px;line-height:1.75;}
+.slip-card p+p{margin-top:8px;}
+.day4{border:2px solid var(--sunset);border-radius:20px;background:#fff;box-shadow:var(--shadow);overflow:hidden;margin-top:14px;}
+.day4 .dh{background:linear-gradient(120deg,#9C4F1E,var(--sunset));color:#fff;padding:11px 18px;font-weight:800;font-size:15.5px;}
+.tl{padding:16px 18px;display:grid;gap:0;}
+.tl-item{display:grid;grid-template-columns:64px 26px minmax(0,1fr);align-items:start;}
+.tl-time{font-size:19px;font-weight:800;color:var(--sunset);padding-top:2px;}
+.tl-dot{position:relative;height:100%;}
+.tl-dot::before{content:"";position:absolute;left:11px;top:8px;width:12px;height:12px;border-radius:50%;background:var(--sunset);}
+.tl-dot::after{content:"";position:absolute;left:16px;top:24px;bottom:-4px;width:2px;background:#F1D3BE;}
+.tl-item:last-child .tl-dot::after{display:none;}
+.tl-body{padding:0 0 14px 8px;}
+.tl-body .tt{font-weight:800;font-size:16px;color:var(--text-main);}
+.tl-body .td{font-size:14.5px;color:var(--text-sub);line-height:1.6;}
+.vjw-box{border:1.5px solid var(--fairway-dark);border-radius:20px;background:#fff;padding:20px;box-shadow:var(--shadow);}
+.vjw-box .vtitle{font-weight:800;font-size:18px;color:var(--fairway-dark);margin-bottom:6px;}
+.vjw-flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:14px 0;}
+.vjw-flow div{background:var(--fairway-bg);border-radius:14px;padding:12px 6px;text-align:center;font-size:13.5px;font-weight:700;color:var(--fairway-dark);line-height:1.4;}
+.vjw-flow div b{display:block;font-size:24px;}
+@media (max-width:480px){.vjw-flow{grid-template-columns:1fr;}.tl-item{grid-template-columns:56px 24px minmax(0,1fr);}}
+.gate-map{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;align-items:center;gap:6px;background:#fff;border:1px solid var(--border);border-radius:18px;padding:18px 12px;box-shadow:var(--shadow);text-align:center;}
+.gate-map .gm{font-size:28px;}
+.gate-map .gl{font-size:14px;font-weight:800;color:var(--fairway-dark);line-height:1.35;}
+.gate-map .gs{font-size:12.5px;color:var(--text-muted);}
+.gate-map .ar{font-size:20px;color:var(--fairway);font-weight:800;}
+.picket{display:block;margin-top:14px;background:#fff;border:3px solid var(--fairway-dark);border-radius:14px;padding:16px;text-align:center;font-size:22px;font-weight:800;color:var(--fairway-dark);box-shadow:0 8px 20px rgba(74,15,24,0.15);letter-spacing:-0.3px;}
+.picket small{display:block;font-size:13px;color:var(--text-muted);font-weight:700;margin-bottom:4px;letter-spacing:1px;}
+.team-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.team-card{background:#fff;border-radius:18px;overflow:hidden;border:1px solid var(--border);box-shadow:var(--shadow);}
+.team-card .th{padding:11px 16px;color:#fff;font-weight:800;font-size:15.5px;background:linear-gradient(120deg,var(--fairway),#E0607A);}
+.team-card.b .th{background:linear-gradient(120deg,#9C4F1E,var(--sunset));}
+.team-card .tb{padding:14px 16px;font-size:15px;color:var(--text-sub);line-height:1.7;}
+.team-card .tb b{color:var(--text-main);}
+.itin-btn{display:flex;align-items:center;justify-content:space-between;gap:12px;background:linear-gradient(120deg,var(--fairway-dark),var(--fairway));color:#fff;border-radius:16px;padding:18px;box-shadow:var(--shadow);font-weight:800;font-size:17px;}
+.itin-btn small{display:block;font-size:13.5px;font-weight:500;opacity:.85;margin-top:2px;}
+@media (max-width:480px){.gate-map{grid-template-columns:1fr;}.gate-map .ar{transform:rotate(90deg);}.team-grid{grid-template-columns:1fr;}.picket{font-size:19px;}}
+</style></head>
+<body>
+
+<div class="top-bar"><div class="top-bar-inner">
+  <div class="agent-info">담당 <b>이경진 실장</b> · 모두투어 투어콕</div>
+  <div class="top-btns">
+    <a class="top-btn" href="tel:1544-5714">📞 전화상담</a>
+    <a class="top-btn kakao" href="http://pf.kakao.com/_xhxfxlKd/chat" target="_blank" rel="noopener">💬 카카오톡</a>
+  </div>
+</div></div>
+
+<header class="header"><div class="header-inner">
+  <div class="header-tag">TRAVEL CONFIRMATION</div>
+  <div class="header-title">🏮 대만 여행 확정서</div>
+  <div class="header-subtitle">타이베이·예류·스펀·지우펀·단수이 3박 4일</div>
+  <div class="header-names">정경화님 일행</div><br>
+  <a class="header-cta" href="https://www.modetour.com/package/115409350?MLoc=99&Pnum=115409350&ANO=1772510&sno=C2181215&thru=crs" target="_blank" rel="noopener">🔗 여행 일정표 확인하기</a>
+</div></header>
+
+<div class="trip-band"><div class="trip-grid">
+  <div class="trip-item"><div class="ti">🛫</div><div class="label">출발일</div><div class="value">12.16(수)</div></div>
+  <div class="trip-item"><div class="ti">🛬</div><div class="label">귀국일</div><div class="value">12.19(토)</div></div>
+  <div class="trip-item"><div class="ti">🗓️</div><div class="label">일정</div><div class="value">3박 4일</div></div>
+  <div class="trip-item"><div class="ti">🧑‍💼</div><div class="label">투어타입</div><div class="value">가이드 동행</div></div>
+</div></div>
+
+<main class="container">
+
+<!-- 1 -->
+<section class="section">
+  <div class="section-head"><div class="section-num">1</div><div class="section-title">상품 안내</div></div>
+  <a class="product-link-box" href="https://www.modetour.com/package/115409350?MLoc=99&Pnum=115409350&ANO=1772510&sno=C2181215&thru=crs" target="_blank" rel="noopener">
+    <div><div class="pt">[최찬우가이드] 대만/단수이/예류/스펀/지우펀 4일</div><div class="ps">101타워 전망대 · 4성호텔 · 천등 체험 · 특식 3회</div></div>
+    <span class="arrow">↗</span>
+  </a>
+  <div class="chip-row">
+    <span class="chip">🏙️ 101타워 전망대</span>
+    <span class="chip">🏮 스펀 천등 날리기</span>
+    <span class="chip">🥟 특식 3회</span>
+    <span class="chip sun">🏨 4성호텔 3박</span>
+  </div>
+  <div class="alert alert-sea"><span class="ai">🛍️</span><div>일정 중 <b>쇼핑센터 2회</b> 방문이 있으며, 구매는 자유입니다. 선택관광으로 <b>발마사지(30분, 1인 US$30)</b>가 있으니 원하시면 가이드에게 신청해 주세요.</div></div>
+</section>
+
+<!-- 2 -->
+<section class="section">
+  <div class="section-head"><div class="section-num">2</div><div class="section-title">인천공항 출국 안내</div></div>
+  <div class="spa-card" style="border-color:var(--fairway);background:linear-gradient(120deg,var(--fairway-bg),#fff);margin-top:0">
+    <div class="si">🛂</div>
+    <div><div class="stt" style="color:var(--fairway-dark)">별도 미팅 없이 바로 수속하시면 됩니다</div><div class="sd">인천공항 <b>제2여객터미널 진에어 카운터</b>에서 여권을 보여주고 탑승권을 받은 뒤 짐을 부치시면 됩니다.<br><b>12/16(수) 오전 6시 30분까지</b>(출발 3시간 전) 공항에 도착해 주세요.</div></div>
+  </div>
+  <div class="alert alert-coral"><span class="ai">⚠️</span><div><b>제1터미널이 아닌 제2터미널</b>입니다. 공항철도·리무진 하차 시 꼭 확인해 주세요.</div></div>
+  <div class="alert alert-sunset">
+    <span class="ai">🍽️</span>
+    <div><span class="at">기내식이 제공되지 않습니다</span><p>식사는 탑승 전 미리 드시거나 면세구역에서 구매 후 탑승해 주세요.</p><p>기내 판매 시 <b>체크카드 사용이 불가</b>하니 신용카드 또는 현금을 준비해 주세요.</p></div>
+  </div>
+</section>
+
+<!-- 3 -->
+<section class="section">
+  <div class="section-head"><div class="section-num">3</div><div class="section-title">항공편 정보</div></div>
+  <div class="flight-card">
+    <div class="flight-header"><span>🛫 가는 날 · 진에어</span><span class="code">LJ171</span></div>
+    <div class="flight-body">
+      <div class="flight-route">
+        <div class="airport"><div class="code">ICN</div><div class="city">인천 T2</div><div class="time">12.16(수) 09:35</div></div>
+        <div class="mid"><div class="dur">직항</div><div class="line"></div><div class="dur">약 2시간 50분</div></div>
+        <div class="airport"><div class="code">TPE</div><div class="city">타오위안</div><div class="time">12.16(수) 11:30</div></div>
+      </div>
+      <div class="flight-badges"><span class="badge">🧳 위탁 15kg</span><span class="badge">👜 기내 10kg</span><span class="badge warn">🍽️ 기내식 없음</span></div>
+    </div>
+  </div>
+  <div class="flight-card">
+    <div class="flight-header"><span>🛬 오는 날 · 진에어</span><span class="code">LJ172</span></div>
+    <div class="flight-body">
+      <div class="flight-route">
+        <div class="airport"><div class="code">TPE</div><div class="city">타오위안</div><div class="time">12.19(토) 12:40</div></div>
+        <div class="mid"><div class="dur">직항</div><div class="line"></div><div class="dur">약 2시간 25분</div></div>
+        <div class="airport"><div class="code">ICN</div><div class="city">인천 T2</div><div class="time">12.19(토) 16:05</div></div>
+      </div>
+      <div class="flight-badges"><span class="badge">🧳 위탁 15kg</span><span class="badge">👜 기내 10kg</span><span class="badge warn">🍽️ 기내식 없음</span></div>
+    </div>
+  </div>
+  <div class="alert alert-sea"><span class="ai">🕐</span><div>대만은 한국보다 <b>1시간 늦습니다.</b> (한국 낮 12시 = 대만 오전 11시) 표시된 시간은 모두 현지 시간입니다.</div></div>
+</section>
+
+<!-- 4 -->
+<section class="section">
+  <div class="section-head"><div class="section-num">4</div><div class="section-title">수하물 안내</div></div>
+  <div class="baggage-grid">
+    <div class="baggage-card"><div class="icon">🧳</div><div class="title">무료 위탁수하물</div><div class="amount">15kg</div><div class="desc">1인 기준 · 초과 시 공항에서 추가 요금 발생</div></div>
+    <div class="baggage-card"><div class="icon">👜</div><div class="title">허용 기내수하물</div><div class="amount">10kg</div><div class="desc">1인 기준 · 액체류 100ml 이하 용기, 1L 지퍼백 1개까지</div></div>
+  </div>
+  <div class="alert alert-gold"><span class="ai">🔋</span><div>보조배터리는 <b>부치는 짐에 넣을 수 없고</b> 기내에만 가지고 탈 수 있습니다.</div></div>
+</section>
+
+<!-- 5 -->
+<section class="section">
+  <div class="section-head"><div class="section-num">5</div><div class="section-title">가이드 &amp; 현지 연락처</div></div>
+  <div class="spa-card" style="border-color:var(--fairway);background:linear-gradient(120deg,var(--fairway-bg),#fff);margin-top:0">
+    <div class="si">🪧</div>
+    <div><div class="stt" style="color:var(--fairway-dark)">타오위안공항 도착 후 가이드 미팅</div><div class="sd">입국장으로 나오시면 <b>'모두투어 최찬우 가이드'</b> 피켓을 든 가이드가 기다리고 있습니다.</div></div>
+  </div>
+  <div class="check-list" style="margin-top:12px">
+    <div class="check-item"><div class="ci">🧑‍💼</div><div><div class="ct">가이드 · 최찬우 (남)</div><div class="cd">현지 <b>0983-698-892</b><br>한국 휴대폰으로 걸 때 <a href="tel:+886983698892"><b>+886-983-698-892</b></a></div></div></div>
+    <div class="check-item"><div class="ci">🚨</div><div><div class="ct">현지 비상연락처 · 곽신형 실장</div><div class="cd">휴대폰 <a href="tel:+886961361634"><b>+886-961-361-634</b></a><br>사무실 <a href="tel:+886225816692"><b>+886-2-2581-6692</b></a></div></div></div>
+  </div>
+  <div class="hotel-facts" style="margin-top:12px">
+    <div class="hotel-fact"><div class="hi">👥</div><div class="hl2">행사인원</div><div class="hv">23명</div></div>
+    <div class="hotel-fact"><div class="hi">🚌</div><div class="hl2">차량</div><div class="hv">45인승 버스</div></div>
+    <div class="hotel-fact"><div class="hi">🏮</div><div class="hl2">행사 형태</div><div class="hv">단독 행사</div></div>
+  </div>
+</section>
+
+<!-- 6 -->
+<section class="section">
+  <div class="section-head"><div class="section-num">6</div><div class="section-title">투숙 호텔</div></div>
+  <div class="check-list">
+    <div class="check-item"><div class="ci">🏨</div><div><div class="ct">풀론 호텔 타이베이 이스트 · 3박</div><div class="cd">Fullon Hotel Taipei, East · 4성급<br>3박 모두 같은 호텔이라 짐을 매일 쌀 필요가 없습니다.</div></div></div>
+  </div>
+  <div class="alert alert-gold"><span class="ai">🪥</span><div>대만은 환경 정책으로 호텔에서 <b>칫솔·치약·면도기 등 일회용품을 제공하지 않는 경우</b>가 많습니다. 개인 세면도구를 꼭 챙겨 주세요.</div></div>
+</section>
+
+<!-- 7 -->
+<section class="section">
+  <div class="section-head"><div class="section-num">7</div><div class="section-title">일정 한눈에 보기</div></div>
+  <div class="check-list">
+    <div class="check-item"><div class="ci">1</div><div><div class="ct">12/16(수) 고궁박물관 · 용산사 · 스린 야시장 · 101타워</div><div class="cd">조식 불포함 · 중식 현지식 · 석식 <b>딤섬(특식)</b></div></div></div>
+    <div class="check-item"><div class="ci">2</div><div><div class="ct">12/17(목) 예류 지질공원 · 지우펀 · 스펀 천등 체험</div><div class="cd">조식 호텔 · 중식 현지식 · 석식 <b>한식 불고기</b></div></div></div>
+    <div class="check-item"><div class="ci">3</div><div><div class="ct">12/18(금) 단수이 옛거리 · 홍마오청 · 진리대학 · 중정기념당 · 서문정</div><div class="cd">조식 호텔 · 중식 현지식 · 석식 <b>샤브샤브(특식)</b></div></div></div>
+    <div class="check-item"><div class="ci">4</div><div><div class="ct">12/19(토) 공항 이동 후 귀국</div><div class="cd">조식 호텔 · 중식 불포함</div></div></div>
+  </div>
+  <div class="alert alert-sunset"><span class="ai">🥪</span><div><b>첫날 아침은 포함되지 않으니</b> 출국 전 공항에서 간단히 드세요. 마지막 날 점심도 포함되지 않아 공항이나 귀국 후 해결하시면 됩니다.</div></div>
+</section>
+
+<!-- 8 -->
+<section class="section">
+  <div class="section-head"><div class="section-num">8</div><div class="section-title">불포함 사항</div></div>
+  <div class="cost-grid">
+    <div class="cost-card" style="border-top-color:var(--fairway)"><div class="ci">💵</div><div class="ct">가이드/기사 경비</div><div class="cv" style="color:var(--fairway)">1인 US$40</div><div class="cd">미국달러로 현지에서 가이드에게 지불<br>(성인·아동 동일)</div></div>
+    <div class="cost-card"><div class="ci">🦶</div><div class="ct">선택관광 · 발마사지</div><div class="cv">1인 US$30</div><div class="cd">원하시는 분만 · 30분</div></div>
+    <div class="cost-card"><div class="ci">🥤</div><div class="ct">기타 개인경비</div><div class="cv">개별 준비</div><div class="cd">야시장 간식, 음료, 기념품 등</div></div>
+  </div>
+</section>
+
+<!-- 9 -->
+<section class="section">
+  <div class="section-head"><div class="section-num">9</div><div class="section-title">대만 입국 안내</div></div>
+  <div class="slip-card" style="margin-top:0">
+    <div class="sh"><div class="si">📝</div><div class="st">온라인 입국신고서(TWAC) 미리 작성</div></div>
+    <p>대만에 들어가는 외국인 관광객은 <b>입국 전 7일 이내</b>에 온라인 입국신고서를 작성해야 합니다. 이번 일정은 <b>12/9부터 작성 가능</b>하니 출발 전에 꼭 완료해 주세요.</p>
+    <p>작성해 두면 공항에서 <b>입국심사관에게 여권만 보여주면</b> 입국 절차가 끝납니다.</p>
+    <p>숙소 주소 칸에는 <b>Fullon Hotel Taipei, East</b>를 적으시면 됩니다.</p>
+  </div>
+  <div class="check-list" style="margin-top:12px">
+    <a class="check-item" href="https://twac.immigration.gov.tw/" target="_blank" rel="noopener"><div class="ci">⭐</div><div><div class="ct">TWAC 등록 링크 ↗</div><div class="cd">대만 이민국 공식 사이트</div></div></a>
+    <a class="check-item" href="https://www.modetour.com/promotion/1272" target="_blank" rel="noopener"><div class="ci">📖</div><div><div class="ct">TWAC 작성 방법 안내 ↗</div><div class="cd">한 칸씩 따라 하는 작성 설명서</div></div></a>
+    <a class="check-item" href="https://www.youtube.com/watch?v=UXbBfMLJekk" target="_blank" rel="noopener"><div class="ci">▶️</div><div><div class="ct">TWAC 작성 가이드 영상 ↗</div><div class="cd">영상 보면서 함께 작성하기</div></div></a>
+  </div>
+  <div class="alert alert-coral"><span class="ai">🚫</span><div><p><b>육포·소시지·햄 등 고기가 들어간 가공식품</b>은 대만 반입이 금지되어 있고, 적발 시 벌금이 매우 높습니다. 컵라면도 고기 건더기가 든 제품은 피해 주세요.</p><p><b>액상형 전자담배</b>도 대만에서는 반입·사용이 금지되어 있습니다.</p></div></div>
+</section>
+
+<!-- 10 -->
+<section class="section">
+  <div class="section-head"><div class="section-num">10</div><div class="section-title">환전 · 결제 안내</div></div>
+  <div class="no-ex">
+    <div style="border:1.5px solid var(--coral);background:var(--coral-bg)"><b>💵</b><span style="color:var(--coral)">미국달러 US$40</span><br><span style="font-size:13px;font-weight:600">가이드/기사 경비</span></div>
+    <div><b>🪙</b>대만달러<br><span style="font-size:13px;font-weight:600">야시장·간식·기념품</span></div>
+  </div>
+  <div class="rate-grid">
+    <div class="rate-card"><div class="rl">100 대만달러</div><div class="rv">약 4,600원</div></div>
+    <div class="rate-card"><div class="rl">한국돈 1만원</div><div class="rv">약 220 대만달러</div></div>
+    <div class="rate-card"><div class="rl">1,000 대만달러</div><div class="rv">약 4만 6천원</div></div>
+  </div>
+  <div class="alert alert-sea"><span class="ai">💡</span><div><p>가이드 경비는 <b>미국달러로 1인 US$40</b>을 따로 준비해 주세요. 발마사지를 하실 분은 US$30을 더 준비하시면 됩니다.</p><p>개인경비는 <b>1인 2천~3천 대만달러</b> 정도면 충분합니다. 야시장과 작은 가게는 <b>현금만 받는 곳</b>이 많아요. 환율은 대략적인 참고값입니다.</p></div></div>
+</section>
+
+<!-- 11 -->
+<section class="section">
+  <div class="section-head"><div class="section-num">11</div><div class="section-title">현지 데이터 통신</div></div>
+  <div class="data-grid">
+    <div class="data-card"><div class="di">📡</div><div class="dtitle">통신사 로밍</div><div class="dprice">1일 약 1만~1.3만원</div><div class="ddesc">번호 그대로, 설정 없이 바로 사용</div></div>
+    <div class="data-card"><div class="di">💾</div><div class="dtitle">여행자 유심</div><div class="dprice">4일 약 6천~1.2만원</div><div class="ddesc">가장 저렴. 교체 중 한국 문자 수신 불가</div></div>
+    <div class="data-card"><div class="di">📶</div><div class="dtitle">이심(eSIM)</div><div class="dprice">4일 약 5천~1.2만원</div><div class="ddesc">QR로 설치, 한국 번호 유지. 지원 기종 확인</div></div>
+  </div>
+  <div class="alert alert-fairway"><span class="ai">💬</span><div>대만은 카카오톡 등 모든 앱을 제한 없이 쓸 수 있습니다. 가격은 대략적인 시세입니다.</div></div>
+</section>
+
+<!-- 12 -->
+<section class="section">
+  <div class="section-head"><div class="section-num">12</div><div class="section-title">일자별 날씨</div></div>
+  <div class="weather-row" style="grid-template-columns:repeat(4,minmax(0,1fr))">
+    <div class="weather-card"><div class="date">12/16(수)</div><div class="place">타이베이</div><div class="icon">⛅</div><div class="high">20℃</div><div class="low">15℃</div></div>
+    <div class="weather-card"><div class="date">12/17(목)</div><div class="place">예류·지우펀</div><div class="icon">🌧️</div><div class="high">18℃</div><div class="low">14℃</div></div>
+    <div class="weather-card"><div class="date">12/18(금)</div><div class="place">단수이</div><div class="icon">🌥️</div><div class="high">19℃</div><div class="low">14℃</div></div>
+    <div class="weather-card"><div class="date">12/19(토)</div><div class="place">타이베이</div><div class="icon">⛅</div><div class="high">20℃</div><div class="low">15℃</div></div>
+  </div>
+  <div class="alert alert-fairway"><span class="ai">☂️</span><div>12월 중순 타이베이는 낮 18~20℃, 아침저녁 14~15℃ 정도입니다(평년 기온 기준 참고값). 북쪽 바닷가인 <b>예류·지우펀은 비가 잦고 바람이 강해</b> 체감온도가 더 낮으니, 가벼운 패딩이나 바람막이와 <b>우산</b>을 꼭 챙겨 주세요.</div></div>
+</section>
+
+<!-- 13 -->
+<section class="section">
+  <div class="section-head"><div class="section-num">13</div><div class="section-title">여행 준비물</div></div>
+  <div class="prep-grid">
+    <div class="prep-card"><div class="icon">🧥</div><div class="title">옷차림</div><ul><li>긴팔 + 가벼운 패딩·바람막이</li><li>미끄럽지 않은 편한 운동화 (지우펀 돌계단)</li></ul></div>
+    <div class="prep-card"><div class="icon">☂️</div><div class="title">날씨 대비</div><ul><li>접이식 우산</li><li>얇은 목도리</li></ul></div>
+    <div class="prep-card"><div class="icon">💵</div><div class="title">결제</div><ul><li>미국달러 US$40 (가이드 경비)</li><li>대만달러, 신용카드</li></ul></div>
+    <div class="prep-card"><div class="icon">🎒</div><div class="title">기타</div><ul><li>여권</li><li><b>돼지코 어댑터(110V, A타입)</b></li><li>칫솔·치약 등 세면도구</li><li>보조배터리(기내 휴대), 상비약</li></ul></div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer"><div class="footer-inner">
+  <div class="footer-agent">담당 이경진 실장</div>
+  <div class="footer-sub">정경화님 일행의 즐거운 대만 여행을 응원합니다 🏮</div>
+  <div class="footer-btns">
+    <a class="footer-btn tel" href="tel:1544-5714">📞 1544-5714</a>
+    <a class="footer-btn kakao" href="http://pf.kakao.com/_xhxfxlKd/chat" target="_blank" rel="noopener">💬 투어콕 카카오톡 채널</a>
+  </div>
+</div></footer>
+
+</body>
+</html>
