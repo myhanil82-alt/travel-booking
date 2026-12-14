@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>상해 여행 확정서 - 김종수님 일행</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+<style>
+:root{
+  --fairway:#2B4C8C;
+  --fairway-dark:#152A55;
+  --fairway-bg:#ECF1FA;
+  --sunset:#E07B39;
+  --sunset-bg:#FDF0E6;
+  --coral:#C1443C;
+  --coral-bg:#FDF1EF;
+  --gold:#D4A631;
+  --gold-bg:#FBF4E1;
+  --sea:#0E9BB5;
+  --sea-bg:#E6F6F9;
+  --sky-top:#EAEFF8;
+  --sky-bottom:#F6F8FC;
+  --text-main:#1A2033;
+  --text-sub:#56607A;
+  --text-muted:#8A93AB;
+  --border:#DCE3F0;
+  --shadow:0 4px 20px rgba(43,76,140,0.10);
+  --max-w:680px;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html,body{overflow-x:clip;}
+body{font-family:'Pretendard','Malgun Gothic',sans-serif;background:linear-gradient(180deg,var(--sky-top) 0%,var(--sky-bottom) 45%,#FAFBFE 100%);color:var(--text-main);font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased;word-break:keep-all;}
+a{text-decoration:none;color:inherit;}
+b,strong{font-weight:800;}
+.hl{color:var(--coral);font-weight:800;}
+
+/* top bar */
+.top-bar{width:100%;background:rgba(21,42,85,0.94);padding:10px 20px;position:sticky;top:0;z-index:20;}
+.top-bar-inner{max-width:var(--max-w);margin:0 auto;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;}
+.agent-info{color:#ECF1FA;font-size:15px;font-weight:500;}
+.agent-info b{color:#fff;}
+.top-btns{display:flex;gap:8px;}
+.top-btn{font-size:14.5px;font-weight:700;padding:7px 13px;border-radius:20px;background:rgba(255,255,255,0.15);color:#fff;transition:transform .15s ease-out,background .2s;}
+.top-btn:hover{background:rgba(255,255,255,0.28);}
+.top-btn:active{transform:scale(0.97);}
+.top-btn.kakao{background:#FEE500;color:#391B1B;}
+
+/* header */
+.header{width:100%;padding:24px 16px 20px;}
+.header-inner{max-width:var(--max-w);margin:0 auto;text-align:center;border-radius:26px;overflow:hidden;padding:46px 22px 38px;position:relative;
+  background:
+    radial-gradient(circle at 18% 18%,rgba(14,155,181,0.35),transparent 55%),
+    radial-gradient(circle at 85% 85%,rgba(224,123,57,0.30),transparent 50%),
+    linear-gradient(160deg,#0A1430 0%,#152A55 55%,#2B4C8C 100%);
+  box-shadow:0 14px 34px rgba(10,20,48,0.30);}
+.header-inner::after{content:"⛳";position:absolute;right:18px;top:14px;font-size:30px;opacity:.35;}
+.header-tag{display:inline-block;font-size:13.5px;font-weight:800;letter-spacing:2.5px;color:var(--gold);border:1px solid rgba(212,166,49,0.55);padding:6px 16px;border-radius:20px;margin-bottom:18px;}
+.header-title{font-size:32px;font-weight:800;color:#fff;margin-bottom:10px;letter-spacing:-0.5px;line-height:1.3;}
+.header-subtitle{font-size:16px;color:rgba(255,255,255,0.85);font-weight:500;margin-bottom:26px;}
+.header-names{font-size:22px;font-weight:800;color:#fff;background:rgba(255,255,255,0.12);display:inline-block;padding:10px 24px;border-radius:14px;margin-bottom:22px;}
+.header-cta{display:inline-flex;align-items:center;gap:8px;background:var(--sunset);color:#fff;font-weight:800;font-size:17px;padding:13px 26px;border-radius:12px;box-shadow:0 8px 20px rgba(224,123,57,0.4);transition:transform .2s ease-out;}
+.header-cta:hover{transform:translateY(-2px);}
+.header-cta:active{transform:scale(0.97);}
+
+/* trip band */
+.trip-band{max-width:var(--max-w);margin:0 auto;padding:0 16px;}
+.trip-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;}
+.trip-item{background:#fff;border-radius:16px;padding:14px 6px;text-align:center;box-shadow:var(--shadow);border:1px solid var(--border);}
+.trip-item .ti{font-size:22px;margin-bottom:2px;}
+.trip-item .label{font-size:13px;color:var(--text-muted);font-weight:700;}
+.trip-item .value{font-size:16.5px;color:var(--fairway-dark);font-weight:800;}
+
+/* layout */
+.container{max-width:var(--max-w);margin:0 auto;padding:34px 18px 60px;}
+.section{margin-bottom:38px;}
+.section-head{display:flex;align-items:center;gap:10px;margin-bottom:16px;}
+.section-num{width:32px;height:32px;border-radius:50%;background:var(--fairway-dark);color:#fff;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:800;flex-shrink:0;}
+.section-title{font-size:21px;font-weight:800;color:var(--text-main);letter-spacing:-0.3px;}
+.section-title .si{margin-right:4px;}
+
+/* product */
+.product-link-box{display:flex;justify-content:space-between;align-items:center;gap:12px;background:#fff;border:1.5px solid var(--fairway);border-radius:16px;padding:16px 18px;box-shadow:var(--shadow);transition:transform .15s ease-out;}
+.product-link-box:hover{transform:scale(1.01);}
+.product-link-box .pt{font-weight:800;color:var(--fairway-dark);font-size:16.5px;line-height:1.45;}
+.product-link-box .ps{font-size:14px;color:var(--text-muted);margin-top:3px;}
+.product-link-box .arrow{font-size:22px;color:var(--fairway);flex-shrink:0;}
+.chip-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;}
+.chip{font-size:14.5px;font-weight:700;padding:7px 12px;border-radius:20px;background:var(--fairway-bg);color:var(--fairway-dark);border:1px solid var(--border);}
+.chip.sun{background:var(--sunset-bg);color:#9C4F1E;border-color:#F5CFB2;}
+
+/* alerts */
+.alert{border-radius:14px;padding:15px 16px 15px 16px;font-size:16px;line-height:1.75;margin-top:12px;display:flex;gap:12px;align-items:flex-start;}
+.alert .ai{font-size:22px;line-height:1.3;flex-shrink:0;}
+.alert .at{display:block;font-weight:800;margin-bottom:3px;font-size:16.5px;}
+.alert p+p{margin-top:8px;}
+.alert-fairway{background:var(--fairway-bg);border:1px solid var(--fairway);color:#152A55;}
+.alert-sunset{background:var(--sunset-bg);border:1px solid var(--sunset);color:#7E3F15;}
+.alert-coral{background:var(--coral-bg);border:1px solid var(--coral);color:#8A2E27;}
+.alert-gold{background:var(--gold-bg);border:1px solid var(--gold);color:#6E540C;}
+.alert-sea{background:var(--sea-bg);border:1px solid var(--sea);color:#0A5566;}
+
+/* steps */
+.step-list{display:grid;gap:12px;}
+.step{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid var(--border);border-radius:16px;padding:16px;box-shadow:var(--shadow);}
+.step .sn{width:40px;height:40px;border-radius:12px;background:var(--fairway-bg);display:flex;align-items:center;justify-content:center;font-size:21px;flex-shrink:0;}
+.step .st{font-weight:800;font-size:16.5px;color:var(--fairway-dark);margin-bottom:2px;}
+.step .sd{font-size:15.5px;color:var(--text-sub);line-height:1.7;}
+
+/* flights */
+.flight-card{border-radius:18px;overflow:hidden;border:1px solid var(--border);box-shadow:var(--shadow);margin-bottom:14px;background:#fff;}
+.flight-header{background:linear-gradient(120deg,#0A1430,#2B4C8C);color:#fff;padding:12px 18px;display:flex;justify-content:space-between;align-items:center;font-size:15px;font-weight:700;}
+.flight-header .code{color:var(--gold);font-weight:800;letter-spacing:.5px;}
+.flight-body{padding:20px 18px;}
+.flight-route{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px;gap:8px;}
+.flight-route .airport{text-align:center;min-width:0;}
+.flight-route .airport .code{font-size:30px;font-weight:800;color:var(--text-main);line-height:1.1;}
+.flight-route .airport .city{font-size:13.5px;color:var(--text-sub);margin-top:3px;}
+.flight-route .airport .time{font-size:16px;font-weight:800;color:var(--fairway);margin-top:4px;}
+.flight-route .mid{flex:1;text-align:center;padding:0 6px;}
+.flight-route .mid .dur{font-size:13.5px;color:var(--text-muted);font-weight:600;}
+.flight-route .mid .line{height:2px;background:var(--border);position:relative;margin:10px 0 6px;}
+.flight-route .mid .line::after{content:"✈";position:absolute;top:-11px;left:50%;transform:translateX(-50%);font-size:17px;color:var(--fairway);background:#fff;padding:0 4px;}
+.flight-badges{display:flex;flex-wrap:wrap;gap:8px;}
+.badge{font-size:14px;font-weight:700;color:var(--text-sub);background:#F3F6FC;border:1px solid var(--border);padding:5px 10px;border-radius:8px;}
+.badge.warn{background:var(--coral-bg);border-color:#F2C4BF;color:var(--coral);}
+
+/* baggage */
+.baggage-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.baggage-card{background:#fff;border:1px solid var(--border);border-radius:16px;padding:18px 16px;box-shadow:var(--shadow);}
+.baggage-card .icon{font-size:30px;margin-bottom:6px;}
+.baggage-card .title{font-size:15px;font-weight:700;color:var(--text-sub);}
+.baggage-card .amount{font-size:22px;font-weight:800;color:var(--fairway-dark);margin:2px 0 6px;}
+.baggage-card .desc{font-size:14px;color:var(--text-muted);line-height:1.6;}
+.pack-tip{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px;background:#fff;border:2px dashed var(--gold);border-radius:16px;padding:16px;margin-top:14px;text-align:center;}
+.pack-tip .pi{font-size:34px;}
+.pack-tip .pl{font-size:15px;font-weight:800;color:var(--fairway-dark);}
+.pack-tip .ps{font-size:13.5px;color:var(--text-muted);}
+.pack-tip .plus{font-size:20px;font-weight:800;color:var(--gold);}
+
+/* rounds */
+.round-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.round-card{border-radius:18px;overflow:hidden;background:#fff;box-shadow:var(--shadow);border:1px solid var(--border);}
+.round-header{background:linear-gradient(120deg,var(--fairway),#3A63B0);color:#fff;padding:10px 16px;font-size:15px;font-weight:800;display:flex;justify-content:space-between;align-items:center;}
+.round-header span{font-size:13px;font-weight:700;background:rgba(255,255,255,0.18);padding:2px 9px;border-radius:10px;}
+.round-body{padding:14px 16px 16px;}
+.round-tee{font-size:13px;color:var(--text-muted);font-weight:700;}
+.round-time{font-size:34px;font-weight:800;color:var(--sunset);line-height:1.1;margin-bottom:8px;}
+.round-course{display:flex;align-items:center;gap:8px;font-size:15px;color:var(--text-sub);font-weight:600;}
+.round-course .flag{width:30px;height:30px;border-radius:50%;background:var(--fairway-bg);color:var(--fairway-dark);font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.round-card.last .round-header{background:linear-gradient(120deg,#9C4F1E,var(--sunset));}
+
+/* hotel */
+.hotel-card{border:2px solid var(--fairway);border-radius:20px;overflow:hidden;box-shadow:var(--shadow);background:#fff;}
+.hotel-header{background:linear-gradient(120deg,var(--fairway),#3A63B0);color:#fff;padding:11px 18px;font-size:14.5px;font-weight:700;display:flex;justify-content:space-between;align-items:center;}
+.hotel-header span{background:#fff;color:var(--fairway);font-weight:800;padding:2px 11px;border-radius:12px;}
+.hotel-body{padding:18px;}
+.hotel-name{font-size:22px;font-weight:800;color:var(--text-main);}
+.hotel-en{font-size:14.5px;color:var(--text-muted);margin-top:2px;}
+.hotel-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:14px;}
+.hotel-fact{background:var(--fairway-bg);border-radius:12px;padding:10px 6px;text-align:center;}
+.hotel-fact .hi{font-size:20px;}
+.hotel-fact .hl2{font-size:12.5px;color:var(--text-muted);font-weight:700;}
+.hotel-fact .hv{font-size:14.5px;font-weight:800;color:var(--fairway-dark);}
+.spa-card{display:flex;gap:14px;align-items:center;background:linear-gradient(120deg,var(--sea-bg),#fff);border:1.5px solid var(--sea);border-radius:18px;padding:16px 18px;margin-top:14px;}
+.spa-card .si{font-size:40px;}
+.spa-card .stt{font-weight:800;font-size:17px;color:#0A5566;}
+.spa-card .sd{font-size:15px;color:var(--text-sub);line-height:1.6;}
+.spa-card .sd b{color:var(--coral);}
+
+/* cost */
+.cost-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.cost-card{background:#fff;border:1px solid var(--border);border-radius:16px;padding:16px;box-shadow:var(--shadow);border-top:4px solid var(--coral);}
+.cost-card .ci{font-size:26px;}
+.cost-card .ct{font-size:15px;font-weight:700;color:var(--text-sub);margin-top:4px;}
+.cost-card .cv{font-size:22px;font-weight:800;color:var(--coral);margin:2px 0;}
+.cost-card .cd{font-size:13.5px;color:var(--text-muted);line-height:1.55;}
+.calc-box{background:var(--fairway-dark);color:#fff;border-radius:18px;padding:18px;margin-top:14px;}
+.calc-box .ctitle{font-size:15px;font-weight:700;color:var(--gold);margin-bottom:10px;}
+.calc-row{display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px dashed rgba(255,255,255,0.2);font-size:15.5px;gap:10px;}
+.calc-row:last-child{border-bottom:0;}
+.calc-row .cvv{font-weight:800;font-size:17px;text-align:right;}
+.calc-row.total .cvv{color:var(--gold);font-size:20px;}
+
+/* visa */
+.visa-box{border:1.5px solid var(--fairway-dark);border-radius:20px;background:#fff;padding:20px;box-shadow:var(--shadow);}
+.visa-box .vtitle{font-weight:800;font-size:18px;color:var(--fairway-dark);margin-bottom:6px;}
+.visa-box .vdesc{font-size:15.5px;color:var(--text-sub);line-height:1.7;}
+.form-table{margin-top:14px;border:1px solid var(--border);border-radius:14px;overflow:hidden;}
+.form-row{display:grid;grid-template-columns:38% 62%;border-top:1px solid var(--border);}
+.form-row:first-child{border-top:0;}
+.form-row .fk{background:var(--fairway-bg);padding:11px 12px;font-size:14.5px;font-weight:700;color:var(--fairway-dark);display:flex;align-items:center;gap:6px;}
+.form-row .fv{padding:11px 12px;font-size:15px;font-weight:700;color:var(--text-main);overflow-wrap:anywhere;letter-spacing:.1px;}
+.visa-cta{display:flex;justify-content:space-between;align-items:center;background:linear-gradient(120deg,var(--gold),#E6BE75);color:#4A3308;font-weight:800;font-size:16px;padding:15px 18px;border-radius:14px;box-shadow:0 6px 16px rgba(212,166,49,0.35);margin:16px 0 10px;transition:transform .15s ease-out;}
+.visa-cta:active{transform:scale(0.98);}
+.visa-manual-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+.visa-manual-card{background:var(--fairway-bg);border:1px solid var(--border);border-radius:14px;padding:13px;font-size:14.5px;color:var(--fairway-dark);text-align:center;font-weight:800;transition:transform .15s ease-out;}
+.visa-manual-card:active{transform:scale(0.97);}
+.visa-manual-card .vicon{font-size:22px;margin-bottom:2px;}
+
+/* exchange */
+.pay-hero{display:flex;align-items:center;gap:16px;background:linear-gradient(120deg,#1677FF,#4EA0FF);color:#fff;border-radius:20px;padding:20px;box-shadow:0 10px 24px rgba(22,119,255,0.25);}
+.pay-hero .pi{width:58px;height:58px;border-radius:16px;background:rgba(255,255,255,0.2);display:flex;align-items:center;justify-content:center;font-size:30px;flex-shrink:0;}
+.pay-hero .pt{font-size:20px;font-weight:800;}
+.pay-hero .pd{font-size:15px;opacity:.92;}
+.no-ex{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px;}
+.no-ex div{background:#fff;border:1px solid var(--border);border-radius:14px;padding:12px;text-align:center;font-size:15px;font-weight:700;color:var(--text-sub);box-shadow:var(--shadow);}
+.no-ex div b{display:block;font-size:24px;}
+.rate-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:12px;}
+.rate-card{background:var(--gold-bg);border:1px solid #EBD9A6;border-radius:14px;padding:12px 6px;text-align:center;}
+.rate-card .rl{font-size:13px;color:#8A6E1E;font-weight:700;}
+.rate-card .rv{font-size:16.5px;font-weight:800;color:#5A440A;}
+.ap-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:12px;}
+.ap-step{background:#fff;border:1px solid var(--border);border-radius:16px;padding:14px 10px;text-align:center;box-shadow:var(--shadow);}
+.ap-step .an{display:inline-block;width:24px;height:24px;border-radius:50%;background:#1677FF;color:#fff;font-size:13px;font-weight:800;line-height:24px;}
+.ap-step .ai{font-size:26px;margin:6px 0 2px;}
+.ap-step .at{font-size:14.5px;font-weight:800;color:var(--text-main);line-height:1.4;}
+.ap-step .ad{font-size:12.5px;color:var(--text-muted);margin-top:2px;line-height:1.45;}
+
+/* data */
+.data-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;}
+.data-card{background:#fff;border:1px solid var(--border);border-radius:16px;padding:14px 10px;text-align:center;box-shadow:var(--shadow);}
+.data-card .di{font-size:26px;}
+.data-card .dtitle{font-size:15px;font-weight:800;color:var(--fairway-dark);margin:2px 0;}
+.data-card .dprice{font-size:15px;font-weight:800;color:var(--sunset);}
+.data-card .ddesc{font-size:13px;color:var(--text-muted);margin-top:6px;line-height:1.5;}
+
+/* weather */
+.weather-row{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;}
+.weather-card{background:#fff;border:1px solid var(--border);border-radius:16px;padding:14px 4px;text-align:center;box-shadow:var(--shadow);}
+.weather-card.kr{background:#EEF3FA;border-color:#D5E0F0;}
+.weather-card .date{font-size:13.5px;font-weight:800;color:var(--text-sub);}
+.weather-card .place{font-size:12px;color:var(--text-muted);margin-bottom:4px;}
+.weather-card .icon{font-size:28px;margin-bottom:6px;}
+.weather-card .high{font-size:18px;font-weight:800;color:var(--sunset);}
+.weather-card.kr .high{color:#3D6CB3;}
+.weather-card .low{font-size:14px;color:var(--text-muted);}
+
+/* prep */
+.prep-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.prep-card{background:#fff;border:1px solid var(--border);border-radius:16px;padding:16px;box-shadow:var(--shadow);}
+.prep-card.hot{border:1.5px solid var(--sea);background:linear-gradient(160deg,var(--sea-bg),#fff 60%);}
+.prep-card .icon{font-size:28px;margin-bottom:4px;}
+.prep-card .title{font-weight:800;font-size:16px;color:var(--fairway-dark);margin-bottom:6px;}
+.prep-card ul{padding-left:17px;font-size:15px;color:var(--text-sub);line-height:1.75;}
+
+/* checklist */
+.check-list{display:grid;gap:10px;}
+.check-item{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid var(--border);border-radius:16px;padding:14px 16px;box-shadow:var(--shadow);}
+.check-item .ci{width:38px;height:38px;border-radius:12px;background:var(--fairway-bg);display:flex;align-items:center;justify-content:center;font-size:20px;flex-shrink:0;}
+.check-item.warn .ci{background:var(--coral-bg);}
+.check-item .ct{font-weight:800;font-size:16px;color:var(--fairway-dark);}
+.check-item.warn .ct{color:var(--coral);}
+.check-item .cd{font-size:15px;color:var(--text-sub);line-height:1.65;}
+
+/* tips */
+.tip-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.tip-card{background:#fff;border-radius:16px;padding:16px;box-shadow:var(--shadow);border:1px solid var(--border);border-left:5px solid var(--sunset);}
+.tip-card .tt{font-weight:800;font-size:16px;color:var(--text-main);margin-bottom:4px;}
+.tip-card .td{font-size:14.5px;color:var(--text-sub);line-height:1.65;}
+
+/* footer */
+.footer{width:100%;background:#0A1430;padding:34px 20px;}
+.footer-inner{max-width:var(--max-w);margin:0 auto;text-align:center;}
+.footer-agent{color:#fff;font-size:17px;font-weight:800;margin-bottom:6px;}
+.footer-sub{color:rgba(255,255,255,0.65);font-size:15px;margin-bottom:18px;}
+.footer-btns{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;}
+.footer-btn{padding:11px 20px;border-radius:12px;font-weight:800;font-size:15.5px;transition:transform .15s ease-out;}
+.footer-btn:active{transform:scale(0.97);}
+.footer-btn.tel{background:var(--sunset);color:#fff;}
+.footer-btn.kakao{background:#FEE500;color:#391B1B;}
+
+@media (max-width:600px){
+  .weather-row{grid-template-columns:repeat(3,minmax(0,1fr));}
+  .ap-steps{grid-template-columns:1fr;}
+  .ap-step{display:flex;align-items:center;gap:12px;text-align:left;}
+  .ap-step .ai{margin:0;}
+}
+@media (max-width:480px){
+  body{font-size:17px;}
+  .container{padding-left:14px;padding-right:14px;}
+  .header-title{font-size:25px;}
+  .header-inner{padding:38px 18px 32px;}
+  .trip-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .round-grid,.prep-grid,.tip-grid,.cost-grid{grid-template-columns:1fr;}
+  .data-grid{grid-template-columns:1fr;}
+  .data-card{display:grid;grid-template-columns:40px 1fr;text-align:left;column-gap:10px;align-items:center;}
+  .data-card .di{grid-row:span 3;}
+  .data-card .ddesc{margin-top:2px;}
+  .hotel-facts{grid-template-columns:repeat(3,minmax(0,1fr));}
+  .flight-route .airport .code{font-size:25px;}
+  .agent-info{display:none;}
+  .top-bar-inner{justify-content:center;}
+  .pack-tip{grid-template-columns:1fr;gap:4px;}
+}
+@media (max-width:400px){
+  .baggage-grid,.no-ex{grid-template-columns:1fr;}
+  .form-row{grid-template-columns:1fr;}
+  .form-row .fk{padding-bottom:4px;}
+  .visa-manual-grid{grid-template-columns:1fr;}
+}
+.flight-route .mid .dur{white-space:nowrap;}
+@media (max-width:480px){
+  .flight-route .mid .dur{font-size:12px;}
+  .header-inner::after{display:none;}
+  .calc-row{flex-direction:column;align-items:flex-start;gap:2px;}
+  .calc-row .cvv{text-align:left;}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;}}
+
+/* 상해 야경 헤더 */
+.header-inner{background:
+  linear-gradient(180deg,rgba(8,14,34,0.30) 0%,rgba(8,14,34,0.55) 55%,rgba(8,14,34,0.85) 100%),
+  url('https://images.unsplash.com/photo-1572062505547-912c49028cc5?auto=format&fit=crop&w=1400&q=75') center 60%/cover no-repeat,
+  #0A1430;
+  padding:64px 22px 40px;min-height:380px;}
+.header-inner::after{content:none;}
+.header-title,.header-subtitle,.header-names{text-shadow:0 2px 12px rgba(0,0,0,0.55);}
+.header-names{background:rgba(255,255,255,0.16);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);}
+.photo-credit{position:absolute;right:14px;bottom:8px;font-size:10.5px;color:rgba(255,255,255,0.55);}
+</style>
+</head>
+<body>
+
+<div class="top-bar"><div class="top-bar-inner">
+  <div class="agent-info">담당 <b>이경진 실장</b> · 모두투어 투어콕</div>
+  <div class="top-btns">
+    <a class="top-btn" href="tel:1544-5714">📞 전화상담</a>
+    <a class="top-btn kakao" href="http://pf.kakao.com/_xhxfxlKd/chat" target="_blank" rel="noopener">💬 카카오톡</a>
+  </div>
+</div></div>
+
+<header class="header"><div class="header-inner">
+  <div class="header-tag">TRAVEL CONFIRMATION</div>
+  <div class="header-title">상해 여행 확정서</div>
+  <div class="header-subtitle">상해·주가각 3박 4일 · 노쇼핑 · 노옵션</div>
+  <div class="header-names">김종수님 일행</div><br>
+  <a class="header-cta" href="https://www.modetour.com/package/107301997?MLoc=99&Pnum=107301997&ANO=1772510&sno=C2181215&thru=crs" target="_blank" rel="noopener">🔗 여행 일정표 확인하기</a>
+  <div class="photo-credit">Photo · Scott Stefan / Unsplash</div>
+</div></header>
+
+<div class="trip-band"><div class="trip-grid">
+  <div class="trip-item"><div class="ti">🛫</div><div class="label">출발일</div><div class="value">12.16(수)</div></div>
+  <div class="trip-item"><div class="ti">🛬</div><div class="label">귀국일</div><div class="value">12.19(토)</div></div>
+  <div class="trip-item"><div class="ti">🗓️</div><div class="label">일정</div><div class="value">3박 4일</div></div>
+  <div class="trip-item"><div class="ti">🧑‍💼</div><div class="label">투어타입</div><div class="value">가이드 동행</div></div>
+</div></div>
+
+<main class="container">
+
+<!-- 1 -->
+<section class="section">
+  <div class="section-head"><div class="section-num">1</div><div class="section-title">상품 안내</div></div>
+  <a class="product-link-box" href="https://www.modetour.com/package/107301997?MLoc=99&Pnum=107301997&ANO=1772510&sno=C2181215&thru=crs" target="_blank" rel="noopener">
+    <div><div class="pt">[출발확정] [노쇼핑/노옵션/반일자유] 상해/주가각 4일</div><div class="ps">황포강 유람선 · 주가각 뱃놀이 · 2층 시티버스 · 준5성호텔</div></div>
+    <span class="arrow">↗</span>
+  </a>
+  <div class="chip-row">
+    <span class="chip">🚢 황포강 야경 유람선</span>
+    <span class="chip">🛶 주가각 뱃놀이</span>
+    <span class="chip">🚌 2층 시티버스</span>
+    <span class="chip sun">☕ 스타벅스 리저브 1인 1잔</span>
+  </div>
+  <div class="alert alert-fairway"><span class="ai">✅</span><div><b>쇼핑센터 방문과 선택관광이 없는</b> 일정입니다. 3일차 오후에는 루지아주이(푸동 빌딩숲) 일대에서 <b>반나절 자유시간</b>이 있습니다.</div></div>
+</section>
+
+<!-- 2 -->
+<section class="section">
+  <div class="section-head"><div class="section-num">2</div><div class="section-title">인천공항 출국 안내</div></div>
+  <div class="spa-card" style="border-color:var(--fairway);background:linear-gradient(120deg,var(--fairway-bg),#fff);margin-top:0">
+    <div class="si">🛂</div>
+    <div><div class="stt" style="color:var(--fairway-dark)">별도 미팅 없이 바로 수속하시면 됩니다</div><div class="sd">인천공항 <b>제2여객터미널 대한항공 카운터</b>에서 여권을 보여주고 탑승권을 받은 뒤 짐을 부치시면 됩니다.<br><b>12/16(수) 오전 5시 25분까지</b>(출발 3시간 전) 공항에 도착해 주세요.</div></div>
+  </div>
+  <div class="alert alert-coral"><span class="ai">⚠️</span><div><b>제1터미널이 아닌 제2터미널</b>입니다. 이른 아침 출발이라 공항철도·리무진 첫차 시간을 미리 확인해 주세요.</div></div>
+</section>
+
+<!-- 3 -->
+<section class="section">
+  <div class="section-head"><div class="section-num">3</div><div class="section-title">항공편 정보</div></div>
+  <div class="flight-card">
+    <div class="flight-header"><span>🛫 가는 날 · 대한항공</span><span class="code">KE881</span></div>
+    <div class="flight-body">
+      <div class="flight-route">
+        <div class="airport"><div class="code">ICN</div><div class="city">인천 T2</div><div class="time">12.16(수) 08:25</div></div>
+        <div class="mid"><div class="dur">직항</div><div class="line"></div><div class="dur">약 2시간 20분</div></div>
+        <div class="airport"><div class="code">PVG</div><div class="city">상해 푸동</div><div class="time">12.16(수) 09:45</div></div>
+      </div>
+      <div class="flight-badges"><span class="badge">🧳 위탁 23kg 1개</span><span class="badge">👜 기내 10kg</span><span class="badge">🍽️ 기내식 제공</span></div>
+    </div>
+  </div>
+  <div class="flight-card">
+    <div class="flight-header"><span>🛬 오는 날 · 대한항공</span><span class="code">KE882</span></div>
+    <div class="flight-body">
+      <div class="flight-route">
+        <div class="airport"><div class="code">PVG</div><div class="city">상해 푸동</div><div class="time">12.19(토) 11:20</div></div>
+        <div class="mid"><div class="dur">직항</div><div class="line"></div><div class="dur">약 2시간 5분</div></div>
+        <div class="airport"><div class="code">ICN</div><div class="city">인천 T2</div><div class="time">12.19(토) 14:25</div></div>
+      </div>
+      <div class="flight-badges"><span class="badge">🧳 위탁 23kg 1개</span><span class="badge">👜 기내 10kg</span><span class="badge">🍽️ 기내식 제공</span></div>
+    </div>
+  </div>
+  <div class="alert alert-sea"><span class="ai">🕐</span><div>중국은 한국보다 <b>1시간 늦습니다.</b> (한국 낮 12시 = 상해 오전 11시) 표시된 시간은 모두 현지 시간입니다.</div></div>
+</section>
+
+<!-- 4 -->
+<section class="section">
+  <div class="section-head"><div class="section-num">4</div><div class="section-title">수하물 안내</div></div>
+  <div class="baggage-grid">
+    <div class="baggage-card"><div class="icon">🧳</div><div class="title">무료 위탁수하물</div><div class="amount">23kg × 1개</div><div class="desc">1인 기준 · 초과 시 공항에서 추가 요금 발생</div></div>
+    <div class="baggage-card"><div class="icon">👜</div><div class="title">허용 기내수하물</div><div class="amount">10kg</div><div class="desc">1인 기준 · 액체류 100ml 이하 용기, 1L 지퍼백 1개까지</div></div>
+  </div>
+  <div class="alert alert-gold"><span class="ai">🔋</span><div>보조배터리는 <b>부치는 짐에 넣을 수 없고</b> 기내에만 가지고 탈 수 있습니다. 중국 공항은 용량 표시가 지워졌거나 없는 보조배터리를 압수하니, 표시가 선명한 제품으로 챙겨 주세요.</div></div>
+</section>
+
+<!-- 5 -->
+<section class="section">
+  <div class="section-head"><div class="section-num">5</div><div class="section-title">가이드 &amp; 현지 연락처</div></div>
+  <div class="spa-card" style="border-color:var(--fairway);background:linear-gradient(120deg,var(--fairway-bg),#fff);margin-top:0">
+    <div class="si">🪧</div>
+    <div><div class="stt" style="color:var(--fairway-dark)">푸동공항 도착 후 가이드 미팅</div><div class="sd">입국장으로 나오시면 <b>모두투어 미팅보드</b>를 든 가이드가 기다리고 있습니다.</div></div>
+  </div>
+  <div class="check-list" style="margin-top:12px">
+    <div class="check-item"><div class="ci">🧑‍💼</div><div><div class="ct">가이드 · 이정철 (남) LI ZHENG ZHE</div><div class="cd"><a href="tel:+8613482031155"><b>+86-134-8203-1155</b></a></div></div></div>
+    <div class="check-item"><div class="ci">🚨</div><div><div class="ct">현지 비상연락처</div><div class="cd"><a href="tel:+8613918476525"><b>+86-139-1847-6525</b></a></div></div></div>
+  </div>
+  <div class="hotel-facts" style="margin-top:12px">
+    <div class="hotel-fact"><div class="hi">👥</div><div class="hl2">행사인원</div><div class="hv">18명</div></div>
+    <div class="hotel-fact"><div class="hi">🚌</div><div class="hl2">차량</div><div class="hv">33인승</div></div>
+    <div class="hotel-fact"><div class="hi">🧭</div><div class="hl2">행사 형태</div><div class="hv">단독 행사</div></div>
+  </div>
+  <div class="alert alert-sea"><span class="ai">📌</span><div>가이드와 처음부터 끝까지 함께하는 패키지 일정이라 <b>일정 중 개별 행동은 어렵습니다.</b> 자유시간은 3일차 오후 루지아주이에서 즐기시면 됩니다.</div></div>
+</section>
+
+<!-- 6 -->
+<section class="section">
+  <div class="section-head"><div class="section-num">6</div><div class="section-title">투숙 호텔</div></div>
+  <div class="check-list">
+    <div class="check-item"><div class="ci">🏨</div><div><div class="ct">코트야드 바이 메리어트 상해 펑셴 · 3박</div><div class="cd">Courtyard by Marriott Shanghai Fengxian<br>No.1 Nanqiao Road, Nanqiao Town, Fengxian District, Shanghai<br>☎ <a href="tel:+862157429999"><b>021-5742-9999</b></a></div></div></div>
+  </div>
+  <div class="alert alert-gold"><span class="ai">🪥</span><div>상해 호텔은 시 조례로 <b>칫솔·치약·샴푸·면도기 등 일회용품을 제공하지 않습니다.</b> 개인 세면도구를 꼭 챙겨 주세요.</div></div>
+</section>
+
+<!-- 7 -->
+<section class="section">
+  <div class="section-head"><div class="section-num">7</div><div class="section-title">불포함 사항</div></div>
+  <div class="cost-grid">
+    <div class="cost-card" style="border-top-color:var(--fairway)"><div class="ci">💵</div><div class="ct">가이드/기사 경비</div><div class="cv" style="color:var(--fairway)">1인 US$40</div><div class="cd">미국달러로 현지에서 가이드에게 지불<br>(전 일정 기준)</div></div>
+    <div class="cost-card"><div class="ci">🍜</div><div class="ct">3일차 저녁 식사</div><div class="cv">개별 식사</div><div class="cd">IFC몰 지하 식당가에서 자유롭게 드시는 일정</div></div>
+    <div class="cost-card"><div class="ci">🥤</div><div class="ct">기타 개인경비</div><div class="cv">개별 준비</div><div class="cd">추가 반찬, 음료·물, 주류, 기념품 등</div></div>
+  </div>
+</section>
+
+<!-- 8 -->
+<section class="section">
+  <div class="section-head"><div class="section-num">8</div><div class="section-title">중국 입국 안내</div></div>
+  <div class="spa-card" style="border-color:var(--fairway);background:linear-gradient(120deg,var(--fairway-bg),#fff);margin:0 0 14px">
+    <div class="si">🛂</div>
+    <div><div class="stt" style="color:var(--fairway-dark)">비자 없이 입국합니다</div><div class="sd">한국인 무비자 입국이 <b>2026년 12월 31일까지</b> 시행 중입니다. 입국 심사 때 방문 목적은 <b>"관광"</b>이라고 답하시면 됩니다.</div></div>
+  </div>
+  <div class="visa-box">
+    <div class="vtitle">📝 온라인 입국신고서는 아래 내용대로 적어 주세요</div>
+    <div class="vdesc">2025년 12월부터 중국에 입국하는 모든 외국인은 온라인 입국신고서를 미리 작성해야 합니다. 아래 항목을 그대로 옮겨 적으시면 됩니다.</div>
+    <div class="form-table">
+      <div class="form-row"><div class="fk">📍 중국 입국 도시</div><div class="fv">SHANGHAI</div></div>
+      <div class="form-row"><div class="fk">✈️ 중국 입국 공항</div><div class="fv">SHANGHAI</div></div>
+      <div class="form-row"><div class="fk">🎯 목적지</div><div class="fv">SHANGHAI</div></div>
+      <div class="form-row"><div class="fk">📍 중국 출국 도시</div><div class="fv">SHANGHAI</div></div>
+      <div class="form-row"><div class="fk">✈️ 중국 출국 공항</div><div class="fv">SHANGHAI</div></div>
+      <div class="form-row"><div class="fk">🏨 호텔</div><div class="fv">Courtyard By Marriott Shanghai Fengxian</div></div>
+      <div class="form-row"><div class="fk">🏠 호텔 주소</div><div class="fv">No.1 Nanqiao Road, Nanqiao Town, Fengxian District, Shanghai</div></div>
+      <div class="form-row"><div class="fk">☎️ 호텔 연락처</div><div class="fv">021-5742-9999</div></div>
+    </div>
+    <div class="alert alert-gold">
+      <span class="ai">⏳</span>
+      <div><p>작성 후 나오는 <b>QR코드는 72시간 동안만</b> 쓸 수 있습니다. 상해 도착이 12/16(수) 오전 9시 45분이니, <b>지금 작성하시면 딱 맞습니다.</b></p><p>대표 한 분이 <b>최대 10명까지 한 번에</b> 작성할 수 있어요. 완성된 QR코드는 꼭 <b>캡처하거나 PDF로 저장</b>해 두세요.</p></div>
+    </div>
+    <a class="visa-cta" href="https://s.nia.gov.cn/ArrivalCardFillingPhone/" target="_blank" rel="noopener">📱 입국신고서 작성 (휴대폰용)<span>↗</span></a>
+    <a class="visa-cta" href="https://s.nia.gov.cn/ArrivalCardFillingPC/" target="_blank" rel="noopener" style="margin-top:8px">💻 입국신고서 작성 (컴퓨터용)<span>↗</span></a>
+    <div class="visa-manual-grid">
+      <a class="visa-manual-card" href="https://drive.google.com/file/d/1sA8In-L1gvyyVqS5RfQ2pOm3xWi4YgBy/view" target="_blank" rel="noopener"><div class="vicon">📱</div>작성방법 (휴대폰)</a>
+      <a class="visa-manual-card" href="https://drive.google.com/file/d/12zQRfjs0hfAIiNZ6SEJ7NhnRAErKdA5O/view" target="_blank" rel="noopener"><div class="vicon">💻</div>작성방법 (컴퓨터)</a>
+    </div>
+  </div>
+</section>
+
+<!-- 9 -->
+<section class="section">
+  <div class="section-head"><div class="section-num">9</div><div class="section-title">환전 · 결제 안내</div></div>
+  <div class="no-ex">
+    <div style="border:1.5px solid var(--coral);background:var(--coral-bg)"><b>💵</b><span style="color:var(--coral)">미국달러 US$40</span><br><span style="font-size:13px;font-weight:600">가이드/기사 경비</span></div>
+    <div><b>📲</b>알리페이<br><span style="font-size:13px;font-weight:600">개인경비 결제</span></div>
+  </div>
+  <div class="pay-hero" style="margin-top:14px">
+    <div class="pi">📲</div>
+    <div><div class="pt">개인경비는 알리페이로</div><div class="pd">중국은 현금보다 휴대폰 결제가 일상입니다. 3일차 저녁 식사, 음료, 기념품 등은 알리페이로 결제하시면 편리합니다.</div></div>
+  </div>
+  <div class="ap-steps">
+    <div class="ap-step"><span class="an">1</span><div class="ai">⬇️</div><div><div class="at">알리페이 앱 설치</div><div class="ad">앱스토어·플레이스토어에서 Alipay</div></div></div>
+    <div class="ap-step"><span class="an">2</span><div class="ai">🪪</div><div><div class="at">가입 · 본인 인증</div><div class="ad">휴대폰 번호 가입 후 여권으로 인증</div></div></div>
+    <div class="ap-step"><span class="an">3</span><div class="ai">💳</div><div><div class="at">카드 등록</div><div class="ad">해외결제 가능 신용·체크카드(비자·마스터)</div></div></div>
+  </div>
+  <div class="rate-grid">
+    <div class="rate-card"><div class="rl">1 위안</div><div class="rv">약 200원</div></div>
+    <div class="rate-card"><div class="rl">한국돈 1만원</div><div class="rv">약 50위안</div></div>
+    <div class="rate-card"><div class="rl">100위안</div><div class="rv">약 2만원</div></div>
+  </div>
+  <div class="alert alert-sea">
+    <span class="ai">💡</span>
+    <div><p>알리페이는 <b>한국에서 미리 설치·카드 등록까지</b> 마쳐 두셔야 현지에서 바로 쓰실 수 있습니다. 휴대폰이 안 될 때를 대비해 <b>위안화 현금도 조금</b>(1인 200~300위안) 챙기시면 좋습니다.</p><p>200위안 넘는 결제는 소액 수수료(3%)가 붙을 수 있습니다. 환율은 대략적인 참고값입니다.</p></div>
+  </div>
+</section>
+
+<!-- 10 -->
+<section class="section">
+  <div class="section-head"><div class="section-num">10</div><div class="section-title">현지 데이터 통신</div></div>
+  <div class="alert alert-coral" style="margin-top:0;margin-bottom:14px">
+    <span class="ai">🚫</span>
+    <div><span class="at">중국은 카카오톡·구글·인스타그램 접속이 제한됩니다</span>유심·이심은 반드시 <b>"카톡 가능 / VPN 불필요(우회)"</b> 문구가 있는 여행자용 상품으로 구매해 주세요. 알리페이 결제에도 데이터가 필요합니다.</div>
+  </div>
+  <div class="data-grid">
+    <div class="data-card"><div class="di">📡</div><div class="dtitle">통신사 로밍</div><div class="dprice">1일 1만~1.5만원</div><div class="ddesc">번호 그대로, 설정 없이 카톡 가능. 가장 간편</div></div>
+    <div class="data-card"><div class="di">💾</div><div class="dtitle">여행자 유심</div><div class="dprice">4일 1만~1.5만원</div><div class="ddesc">가장 저렴. 교체 중 한국 문자 수신 불가</div></div>
+    <div class="data-card"><div class="di">📶</div><div class="dtitle">이심(eSIM)</div><div class="dprice">4일 1.2만~2만원</div><div class="ddesc">QR로 설치, 한국 번호 유지. 지원 기종 확인</div></div>
+  </div>
+</section>
+
+<!-- 11 -->
+<section class="section">
+  <div class="section-head"><div class="section-num">11</div><div class="section-title">일자별 날씨</div></div>
+  <div class="weather-row" style="grid-template-columns:repeat(4,minmax(0,1fr))">
+    <div class="weather-card"><div class="date">12/16(수)</div><div class="place">상해 시내</div><div class="icon">⛅</div><div class="high">10℃</div><div class="low">3℃</div></div>
+    <div class="weather-card"><div class="date">12/17(목)</div><div class="place">상해·황포강</div><div class="icon">🌥️</div><div class="high">10℃</div><div class="low">3℃</div></div>
+    <div class="weather-card"><div class="date">12/18(금)</div><div class="place">주가각</div><div class="icon">🌦️</div><div class="high">9℃</div><div class="low">2℃</div></div>
+    <div class="weather-card"><div class="date">12/19(토)</div><div class="place">상해</div><div class="icon">⛅</div><div class="high">10℃</div><div class="low">3℃</div></div>
+  </div>
+  <div class="alert alert-fairway"><span class="ai">🧥</span><div>12월 중순 상해는 낮 9~10℃, 아침저녁 2~3℃ 정도입니다(평년 기온 기준 참고값). 습도가 높아 <b>숫자보다 더 춥게 느껴지고</b>, 황포강 유람선과 주가각 뱃놀이는 강바람이 차니 <b>두꺼운 외투와 목도리</b>를 챙겨 주세요.</div></div>
+</section>
+
+<!-- 12 -->
+<section class="section">
+  <div class="section-head"><div class="section-num">12</div><div class="section-title">여행 준비물</div></div>
+  <div class="prep-grid">
+    <div class="prep-card"><div class="icon">🧥</div><div class="title">옷차림</div><ul><li>두꺼운 외투, 목도리·장갑</li><li>오래 걸어도 편한 운동화</li></ul></div>
+    <div class="prep-card"><div class="icon">🪥</div><div class="title">세면도구 (필수)</div><ul><li>칫솔·치약, 샴푸·린스</li><li>면도기, 개인 화장품</li></ul></div>
+    <div class="prep-card"><div class="icon">📲</div><div class="title">결제 · 앱</div><ul><li>미국달러 US$40 (가이드 경비)</li><li>알리페이 설치 + 카드 등록</li><li>파파고(번역) 앱</li></ul></div>
+    <div class="prep-card"><div class="icon">🎒</div><div class="title">기타</div><ul><li>여권 (유효기간 6개월 이상)</li><li>입국신고서 QR 캡처본</li><li>멀티 어댑터, 보조배터리(기내 휴대), 상비약</li></ul></div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer"><div class="footer-inner">
+  <div class="footer-agent">담당 이경진 실장</div>
+  <div class="footer-sub">김종수님 일행의 즐거운 상해 여행을 응원합니다 🌃</div>
+  <div class="footer-btns">
+    <a class="footer-btn tel" href="tel:1544-5714">📞 1544-5714</a>
+    <a class="footer-btn kakao" href="http://pf.kakao.com/_xhxfxlKd/chat" target="_blank" rel="noopener">💬 투어콕 카카오톡 채널</a>
+  </div>
+</div></footer>
+
+</body>
+</html>
