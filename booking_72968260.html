@@ -120,6 +120,24 @@ footer .btn.w{background:#fff;color:var(--pd)}
 .fuel{margin:12px 24px 0;border:2px solid #E8A33A;background:#FFF8EC;border-radius:14px;padding:14px 16px;font-size:15px;color:#6B4510}
 .fuel .t{font-weight:800;font-size:16px;color:#B66A00;margin-bottom:4px}
 .fuel b{color:#B66A00}
+section.paysec{background:#F5F6F8;margin-top:26px;padding:22px 24px 14px;border-top:3px solid #5B6B7A;border-bottom:1px solid #E1E4E8}
+section.paysec h2{color:#3D4B58}
+section.paysec h2:before{background:#5B6B7A}
+section.paysec .paycard{background:#fff;border:1.5px solid #DADFE5;box-shadow:0 2px 8px rgba(40,50,60,.06)}
+section.paysec .paycard .lb.t{background:#5B6B7A;color:#fff}
+section.paysec .paycard .sub{color:#3D4B58}
+section.infosec{padding-top:30px}
+section.infosec table.info{border-top:2px solid var(--p)}
+section.exsec{background:#FFFBEF;margin-top:26px;padding:22px 24px 16px;border-top:3px solid #D9A21B;border-bottom:1px solid #F1E3B8}
+section.exsec h2{color:#8A6100}
+section.exsec h2:before{background:#D9A21B}
+section.exsec .box.t{background:#fff;border:1.5px solid #EED9A0}
+section.exsec .box.t b{color:#8A6100}
+section.cxsec{background:#FFF7F7;margin-top:26px;padding:22px 24px 18px;border-top:3px solid var(--red);border-bottom:1px solid #F5D3D5}
+section.cxsec h2{color:#B3262E}
+section.cxsec h2:before{background:var(--red)}
+section.cxsec table.cancel{background:#fff}
+section.cxsec table.cancel th{background:#FBE5E6;color:#8E2229}
 section.air{background:linear-gradient(180deg,var(--pl) 0%,#F6FBF7 100%);margin-top:26px;padding:22px 24px 18px;border-top:3px solid var(--p);border-bottom:1px solid var(--line)}
 section.air h2{color:var(--pd);font-size:18px}
 section.air .flight{background:#fff;border:1.5px solid #B9D7C1;box-shadow:0 2px 8px rgba(20,83,42,.08);padding:0 0 14px;overflow:hidden}
@@ -199,11 +217,8 @@ section.air .ln span{background:#fff}
   지금보다 <b>인상되면 추가금 결제를 요청</b>드리고, <b>인하되면 환불 처리</b>됩니다.
 </div>
 
-<section>
+<section class="paysec">
   <h2>결제 방법</h2>
-    예금주 (주)모두투어네트워크<br>
-    <b>현금영수증 필요하시면 꼭 말씀해 주세요.</b>
-  </div>
   <div class="paycard">
     <span class="lb t">카드 결제</span>
     <div class="sub" style="margin-top:2px">① 전화로 결제</div>
@@ -218,7 +233,7 @@ section.air .ln span{background:#fff}
   </div>
 </section>
 
-<section>
+<section class="infosec">
   <h2>예약 정보</h2>
   <table class="info" style="font-size:15px">
     <tr><th>예약번호</th><td><b>72968260</b></td></tr>
@@ -252,12 +267,12 @@ section.air .ln span{background:#fff}
   <div class="chips" style="margin-top:2px"><span class="chip">위탁 수하물 15kg</span><span class="chip">기내 수하물 10kg</span><span class="chip t">기내식 없음</span><span class="chip t">좌석 미지정</span></div>
 </section>
 
-<section>
+<section class="exsec">
   <h2>불포함 사항</h2>
   <div class="box t" style="font-size:15px"><b>기사/가이드 경비</b> 1인당 ¥4,000 (현지에서 지불)</div>
 </section>
 
-<section>
+<section class="cxsec">
   <h2>여행 취소료 규정</h2>
   <p class="small" style="font-size:14px;margin-bottom:10px">본 상품은 <b>국외여행 특별약관</b>이 적용됩니다.<br>
   취소 시 아래 기준으로 취소료가 부과됩니다.</p>
