@@ -366,6 +366,34 @@ details.fold[open] > summary .fh::after{content:" ▴";}
 details.fold[open] > summary{border-bottom:1px dashed var(--border);margin-bottom:6px;}
 details.fold > .fold-body{padding-bottom:16px;}
 .fold-label{font-size:14px;font-weight:800;color:var(--text-sub);margin:30px 0 4px;}
+
+/* ===== PC 화면 (넓은 화면) ===== */
+@media (min-width:900px){
+  :root{--max-w:1080px;}
+  body{font-size:16.5px;}
+  .header-inner{padding:64px 40px 54px;}
+  .header-title{font-size:42px;}
+  .header-subtitle{font-size:18px;}
+  .container{padding:44px 28px 80px;}
+  .section{margin-bottom:46px;}
+  .section-title{font-size:24px;}
+  .must-card{padding:26px 30px 18px;}
+  .must-card .mt{font-size:22px;}
+  .must-card{display:grid;grid-template-columns:1fr 1fr;column-gap:34px;}
+  .must-card .mt,.must-card .ms{grid-column:1/-1;}
+  .must-row .mx{font-size:16px;}
+  .section:has(> .flight-card){display:grid;grid-template-columns:1fr 1fr;column-gap:16px;align-items:start;}
+  .section:has(> .flight-card) > *:not(.flight-card){grid-column:1/-1;}
+  .check-list{grid-template-columns:1fr 1fr;}
+  .cost-grid{grid-template-columns:repeat(auto-fit,minmax(240px,1fr));}
+  .prep-grid{grid-template-columns:repeat(4,minmax(0,1fr));}
+  .data-grid{grid-template-columns:repeat(3,minmax(0,1fr));}
+  .hotel-card .hotel-body{padding:26px 30px;}
+  details.fold{padding:0 26px;}
+  .fold-group{display:grid;grid-template-columns:1fr 1fr;gap:0 18px;align-items:start;}
+  .fold-group details.fold[open]{grid-column:1/-1;}
+  img[alt]{max-height:280px;object-fit:cover;}
+}
 </style>
 </head>
 <body>
@@ -534,6 +562,7 @@ details.fold > .fold-body{padding-bottom:16px;}
 </section>
 
 <div class="fold-label">📂 더 알아두면 좋은 내용 (눌러서 펼쳐보세요)</div>
+<div class="fold-group">
 <!-- 9 -->
 <details class="fold">
   <summary><div class="section-head"><div class="section-num">9</div><div class="section-title">불포함 사항</div></div><span class="fh">눌러서 보기</span></summary>
@@ -624,6 +653,7 @@ details.fold > .fold-body{padding-bottom:16px;}
 </div>
 </details>
 
+</div>
 </main>
 
 <footer class="footer"><div class="footer-inner">
