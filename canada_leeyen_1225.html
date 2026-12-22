@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>이엔님 캐나다 여행 확정서</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+<style>
+:root{
+  --fairway:#B8323D;
+  --fairway-dark:#4A0F18;
+  --fairway-bg:#FBEDEF;
+  --sunset:#E07B39;
+  --sunset-bg:#FDF0E6;
+  --coral:#C1443C;
+  --coral-bg:#FDF1EF;
+  --gold:#D4A631;
+  --gold-bg:#FBF4E1;
+  --sea:#0E9BB5;
+  --sea-bg:#E6F6F9;
+  --sky-top:#F8ECEE;
+  --sky-bottom:#FBF6F6;
+  --text-main:#2A1A1D;
+  --text-sub:#6B5559;
+  --text-muted:#A08A8E;
+  --border:#F0DADD;
+  --shadow:0 4px 20px rgba(184,50,61,0.10);
+  --max-w:680px;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html,body{overflow-x:clip;}
+body{font-family:'Pretendard','Malgun Gothic',sans-serif;background:linear-gradient(180deg,var(--sky-top) 0%,var(--sky-bottom) 45%,#FDFAFA 100%);color:var(--text-main);font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased;word-break:keep-all;}
+a{text-decoration:none;color:inherit;}
+b,strong{font-weight:800;}
+.hl{color:var(--coral);font-weight:800;}
+
+/* top bar */
+.top-bar{width:100%;background:rgba(74,15,24,0.95);padding:10px 20px;position:sticky;top:0;z-index:20;}
+.top-bar-inner{max-width:var(--max-w);margin:0 auto;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;}
+.agent-info{color:#FBEDEF;font-size:15px;font-weight:500;}
+.agent-info b{color:#fff;}
+.top-btns{display:flex;gap:8px;}
+.top-btn{font-size:14.5px;font-weight:700;padding:7px 13px;border-radius:20px;background:rgba(255,255,255,0.15);color:#fff;transition:transform .15s ease-out,background .2s;}
+.top-btn:hover{background:rgba(255,255,255,0.28);}
+.top-btn:active{transform:scale(0.97);}
+.top-btn.kakao{background:#FEE500;color:#391B1B;}
+
+/* header */
+.header{width:100%;padding:24px 16px 20px;}
+.header-inner{max-width:var(--max-w);margin:0 auto;text-align:center;border-radius:26px;overflow:hidden;padding:46px 22px 38px;position:relative;
+  background:
+    radial-gradient(circle at 18% 18%,rgba(14,155,181,0.35),transparent 55%),
+    radial-gradient(circle at 85% 85%,rgba(224,123,57,0.30),transparent 50%),
+    linear-gradient(160deg,#1E070C 0%,#4A0F18 55%,#6B1B26 100%);
+  box-shadow:0 14px 34px rgba(30,7,12,0.30);}
+.header-inner::after{content:"🍁";position:absolute;right:18px;top:14px;font-size:30px;opacity:.35;}
+.header-tag{display:inline-block;font-size:13.5px;font-weight:800;letter-spacing:2.5px;color:var(--gold);border:1px solid rgba(212,166,49,0.55);padding:6px 16px;border-radius:20px;margin-bottom:18px;}
+.header-title{font-size:32px;font-weight:800;color:#fff;margin-bottom:10px;letter-spacing:-0.5px;line-height:1.3;}
+.header-subtitle{font-size:16px;color:rgba(255,255,255,0.85);font-weight:500;margin-bottom:26px;}
+.header-names{font-size:22px;font-weight:800;color:#fff;background:rgba(255,255,255,0.12);display:inline-block;padding:10px 24px;border-radius:14px;margin-bottom:22px;}
+.header-cta{display:inline-flex;align-items:center;gap:8px;background:var(--sunset);color:#fff;font-weight:800;font-size:17px;padding:13px 26px;border-radius:12px;box-shadow:0 8px 20px rgba(224,123,57,0.4);transition:transform .2s ease-out;}
+.header-cta:hover{transform:translateY(-2px);}
+.header-cta:active{transform:scale(0.97);}
+
+/* trip band */
+.trip-band{max-width:var(--max-w);margin:0 auto;padding:0 16px;}
+.trip-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;}
+.trip-item{background:#fff;border-radius:16px;padding:14px 6px;text-align:center;box-shadow:var(--shadow);border:1px solid var(--border);}
+.trip-item .ti{font-size:22px;margin-bottom:2px;}
+.trip-item .label{font-size:13px;color:var(--text-muted);font-weight:700;}
+.trip-item .value{font-size:16.5px;color:var(--fairway-dark);font-weight:800;}
+
+/* layout */
+.container{max-width:var(--max-w);margin:0 auto;padding:34px 18px 60px;}
+.section{margin-bottom:38px;}
+.section-head{display:flex;align-items:center;gap:10px;margin-bottom:16px;}
+.section-num{width:32px;height:32px;border-radius:50%;background:var(--fairway-dark);color:#fff;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:800;flex-shrink:0;}
+.section-title{font-size:21px;font-weight:800;color:var(--text-main);letter-spacing:-0.3px;}
+.section-title .si{margin-right:4px;}
+
+/* product */
+.product-link-box{display:flex;justify-content:space-between;align-items:center;gap:12px;background:#fff;border:1.5px solid var(--fairway);border-radius:16px;padding:16px 18px;box-shadow:var(--shadow);transition:transform .15s ease-out;}
+.product-link-box:hover{transform:scale(1.01);}
+.product-link-box .pt{font-weight:800;color:var(--fairway-dark);font-size:16.5px;line-height:1.45;}
+.product-link-box .ps{font-size:14px;color:var(--text-muted);margin-top:3px;}
+.product-link-box .arrow{font-size:22px;color:var(--fairway);flex-shrink:0;}
+.chip-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;}
+.chip{font-size:14.5px;font-weight:700;padding:7px 12px;border-radius:20px;background:var(--fairway-bg);color:var(--fairway-dark);border:1px solid var(--border);}
+.chip.sun{background:var(--sunset-bg);color:#9C4F1E;border-color:#F5CFB2;}
+
+/* alerts */
+.alert{border-radius:14px;padding:15px 16px 15px 16px;font-size:16px;line-height:1.75;margin-top:12px;display:flex;gap:12px;align-items:flex-start;}
+.alert .ai{font-size:22px;line-height:1.3;flex-shrink:0;}
+.alert .at{display:block;font-weight:800;margin-bottom:3px;font-size:16.5px;}
+.alert p+p{margin-top:8px;}
+.alert-fairway{background:var(--fairway-bg);border:1px solid var(--fairway);color:#4A0F18;}
+.alert-sunset{background:var(--sunset-bg);border:1px solid var(--sunset);color:#7E3F15;}
+.alert-coral{background:var(--coral-bg);border:1px solid var(--coral);color:#8A2E27;}
+.alert-gold{background:var(--gold-bg);border:1px solid var(--gold);color:#6E540C;}
+.alert-sea{background:var(--sea-bg);border:1px solid var(--sea);color:#0A5566;}
+
+/* steps */
+.step-list{display:grid;gap:12px;}
+.step{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid var(--border);border-radius:16px;padding:16px;box-shadow:var(--shadow);}
+.step .sn{width:40px;height:40px;border-radius:12px;background:var(--fairway-bg);display:flex;align-items:center;justify-content:center;font-size:21px;flex-shrink:0;}
+.step .st{font-weight:800;font-size:16.5px;color:var(--fairway-dark);margin-bottom:2px;}
+.step .sd{font-size:15.5px;color:var(--text-sub);line-height:1.7;}
+
+/* flights */
+.flight-card{border-radius:18px;overflow:hidden;border:1px solid var(--border);box-shadow:var(--shadow);margin-bottom:14px;background:#fff;}
+.flight-header{background:linear-gradient(120deg,#1E070C,#6B1B26);color:#fff;padding:12px 18px;display:flex;justify-content:space-between;align-items:center;font-size:15px;font-weight:700;}
+.flight-header .code{color:var(--gold);font-weight:800;letter-spacing:.5px;}
+.flight-body{padding:20px 18px;}
+.flight-route{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px;gap:8px;}
+.flight-route .airport{text-align:center;min-width:0;}
+.flight-route .airport .code{font-size:30px;font-weight:800;color:var(--text-main);line-height:1.1;}
+.flight-route .airport .city{font-size:13.5px;color:var(--text-sub);margin-top:3px;}
+.flight-route .airport .time{font-size:16px;font-weight:800;color:var(--fairway);margin-top:4px;}
+.flight-route .mid{flex:1;text-align:center;padding:0 6px;}
+.flight-route .mid .dur{font-size:13.5px;color:var(--text-muted);font-weight:600;}
+.flight-route .mid .line{height:2px;background:var(--border);position:relative;margin:10px 0 6px;}
+.flight-route .mid .line::after{content:"✈";position:absolute;top:-11px;left:50%;transform:translateX(-50%);font-size:17px;color:var(--fairway);background:#fff;padding:0 4px;}
+.flight-badges{display:flex;flex-wrap:wrap;gap:8px;}
+.badge{font-size:14px;font-weight:700;color:var(--text-sub);background:#FBF3F4;border:1px solid var(--border);padding:5px 10px;border-radius:8px;}
+.badge.warn{background:var(--coral-bg);border-color:#F2C4BF;color:var(--coral);}
+
+/* baggage */
+.baggage-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.baggage-card{background:#fff;border:1px solid var(--border);border-radius:16px;padding:18px 16px;box-shadow:var(--shadow);}
+.baggage-card .icon{font-size:30px;margin-bottom:6px;}
+.baggage-card .title{font-size:15px;font-weight:700;color:var(--text-sub);}
+.baggage-card .amount{font-size:22px;font-weight:800;color:var(--fairway-dark);margin:2px 0 6px;}
+.baggage-card .desc{font-size:14px;color:var(--text-muted);line-height:1.6;}
+.pack-tip{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px;background:#fff;border:2px dashed var(--gold);border-radius:16px;padding:16px;margin-top:14px;text-align:center;}
+.pack-tip .pi{font-size:34px;}
+.pack-tip .pl{font-size:15px;font-weight:800;color:var(--fairway-dark);}
+.pack-tip .ps{font-size:13.5px;color:var(--text-muted);}
+.pack-tip .plus{font-size:20px;font-weight:800;color:var(--gold);}
+
+/* rounds */
+.round-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.round-card{border-radius:18px;overflow:hidden;background:#fff;box-shadow:var(--shadow);border:1px solid var(--border);}
+.round-header{background:linear-gradient(120deg,var(--fairway),#E0607A);color:#fff;padding:10px 16px;font-size:15px;font-weight:800;display:flex;justify-content:space-between;align-items:center;}
+.round-header span{font-size:13px;font-weight:700;background:rgba(255,255,255,0.18);padding:2px 9px;border-radius:10px;}
+.round-body{padding:14px 16px 16px;}
+.round-tee{font-size:13px;color:var(--text-muted);font-weight:700;}
+.round-time{font-size:34px;font-weight:800;color:var(--sunset);line-height:1.1;margin-bottom:8px;}
+.round-course{display:flex;align-items:center;gap:8px;font-size:15px;color:var(--text-sub);font-weight:600;}
+.round-course .flag{width:30px;height:30px;border-radius:50%;background:var(--fairway-bg);color:var(--fairway-dark);font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.round-card.last .round-header{background:linear-gradient(120deg,#9C4F1E,var(--sunset));}
+
+/* hotel */
+.hotel-card{border:2px solid var(--fairway);border-radius:20px;overflow:hidden;box-shadow:var(--shadow);background:#fff;}
+.hotel-header{background:linear-gradient(120deg,var(--fairway),#E0607A);color:#fff;padding:11px 18px;font-size:14.5px;font-weight:700;display:flex;justify-content:space-between;align-items:center;}
+.hotel-header span{background:#fff;color:var(--fairway);font-weight:800;padding:2px 11px;border-radius:12px;}
+.hotel-body{padding:18px;}
+.hotel-name{font-size:22px;font-weight:800;color:var(--text-main);}
+.hotel-en{font-size:14.5px;color:var(--text-muted);margin-top:2px;}
+.hotel-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:14px;}
+.hotel-fact{background:var(--fairway-bg);border-radius:12px;padding:10px 6px;text-align:center;}
+.hotel-fact .hi{font-size:20px;}
+.hotel-fact .hl2{font-size:12.5px;color:var(--text-muted);font-weight:700;}
+.hotel-fact .hv{font-size:14.5px;font-weight:800;color:var(--fairway-dark);}
+.spa-card{display:flex;gap:14px;align-items:center;background:linear-gradient(120deg,var(--sea-bg),#fff);border:1.5px solid var(--sea);border-radius:18px;padding:16px 18px;margin-top:14px;}
+.spa-card .si{font-size:40px;}
+.spa-card .stt{font-weight:800;font-size:17px;color:#0A5566;}
+.spa-card .sd{font-size:15px;color:var(--text-sub);line-height:1.6;}
+.spa-card .sd b{color:var(--coral);}
+
+/* cost */
+.cost-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.cost-card{background:#fff;border:1px solid var(--border);border-radius:16px;padding:16px;box-shadow:var(--shadow);border-top:4px solid var(--coral);}
+.cost-card .ci{font-size:26px;}
+.cost-card .ct{font-size:15px;font-weight:700;color:var(--text-sub);margin-top:4px;}
+.cost-card .cv{font-size:22px;font-weight:800;color:var(--coral);margin:2px 0;}
+.cost-card .cd{font-size:13.5px;color:var(--text-muted);line-height:1.55;}
+.calc-box{background:var(--fairway-dark);color:#fff;border-radius:18px;padding:18px;margin-top:14px;}
+.calc-box .ctitle{font-size:15px;font-weight:700;color:var(--gold);margin-bottom:10px;}
+.calc-row{display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px dashed rgba(255,255,255,0.2);font-size:15.5px;gap:10px;}
+.calc-row:last-child{border-bottom:0;}
+.calc-row .cvv{font-weight:800;font-size:17px;text-align:right;}
+.calc-row.total .cvv{color:var(--gold);font-size:20px;}
+
+/* visa */
+.visa-box{border:1.5px solid var(--fairway-dark);border-radius:20px;background:#fff;padding:20px;box-shadow:var(--shadow);}
+.visa-box .vtitle{font-weight:800;font-size:18px;color:var(--fairway-dark);margin-bottom:6px;}
+.visa-box .vdesc{font-size:15.5px;color:var(--text-sub);line-height:1.7;}
+.form-table{margin-top:14px;border:1px solid var(--border);border-radius:14px;overflow:hidden;}
+.form-row{display:grid;grid-template-columns:38% 62%;border-top:1px solid var(--border);}
+.form-row:first-child{border-top:0;}
+.form-row .fk{background:var(--fairway-bg);padding:11px 12px;font-size:14.5px;font-weight:700;color:var(--fairway-dark);display:flex;align-items:center;gap:6px;}
+.form-row .fv{padding:11px 12px;font-size:15px;font-weight:700;color:var(--text-main);overflow-wrap:anywhere;letter-spacing:.1px;}
+.visa-cta{display:flex;justify-content:space-between;align-items:center;background:linear-gradient(120deg,var(--gold),#E6BE75);color:#4A3308;font-weight:800;font-size:16px;padding:15px 18px;border-radius:14px;box-shadow:0 6px 16px rgba(212,166,49,0.35);margin:16px 0 10px;transition:transform .15s ease-out;}
+.visa-cta:active{transform:scale(0.98);}
+.visa-manual-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+.visa-manual-card{background:var(--fairway-bg);border:1px solid var(--border);border-radius:14px;padding:13px;font-size:14.5px;color:var(--fairway-dark);text-align:center;font-weight:800;transition:transform .15s ease-out;}
+.visa-manual-card:active{transform:scale(0.97);}
+.visa-manual-card .vicon{font-size:22px;margin-bottom:2px;}
+
+/* exchange */
+.pay-hero{display:flex;align-items:center;gap:16px;background:linear-gradient(120deg,#1677FF,#4EA0FF);color:#fff;border-radius:20px;padding:20px;box-shadow:0 10px 24px rgba(22,119,255,0.25);}
+.pay-hero .pi{width:58px;height:58px;border-radius:16px;background:rgba(255,255,255,0.2);display:flex;align-items:center;justify-content:center;font-size:30px;flex-shrink:0;}
+.pay-hero .pt{font-size:20px;font-weight:800;}
+.pay-hero .pd{font-size:15px;opacity:.92;}
+.no-ex{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px;}
+.no-ex div{background:#fff;border:1px solid var(--border);border-radius:14px;padding:12px;text-align:center;font-size:15px;font-weight:700;color:var(--text-sub);box-shadow:var(--shadow);}
+.no-ex div b{display:block;font-size:24px;}
+.rate-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:12px;}
+.rate-card{background:var(--gold-bg);border:1px solid #EBD9A6;border-radius:14px;padding:12px 6px;text-align:center;}
+.rate-card .rl{font-size:13px;color:#8A6E1E;font-weight:700;}
+.rate-card .rv{font-size:16.5px;font-weight:800;color:#5A440A;}
+.ap-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:12px;}
+.ap-step{background:#fff;border:1px solid var(--border);border-radius:16px;padding:14px 10px;text-align:center;box-shadow:var(--shadow);}
+.ap-step .an{display:inline-block;width:24px;height:24px;border-radius:50%;background:#1677FF;color:#fff;font-size:13px;font-weight:800;line-height:24px;}
+.ap-step .ai{font-size:26px;margin:6px 0 2px;}
+.ap-step .at{font-size:14.5px;font-weight:800;color:var(--text-main);line-height:1.4;}
+.ap-step .ad{font-size:12.5px;color:var(--text-muted);margin-top:2px;line-height:1.45;}
+
+/* data */
+.data-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;}
+.data-card{background:#fff;border:1px solid var(--border);border-radius:16px;padding:14px 10px;text-align:center;box-shadow:var(--shadow);}
+.data-card .di{font-size:26px;}
+.data-card .dtitle{font-size:15px;font-weight:800;color:var(--fairway-dark);margin:2px 0;}
+.data-card .dprice{font-size:15px;font-weight:800;color:var(--sunset);}
+.data-card .ddesc{font-size:13px;color:var(--text-muted);margin-top:6px;line-height:1.5;}
+
+/* weather */
+.weather-row{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;}
+.weather-card{background:#fff;border:1px solid var(--border);border-radius:16px;padding:14px 4px;text-align:center;box-shadow:var(--shadow);}
+.weather-card.kr{background:#EEF3FA;border-color:#D5E0F0;}
+.weather-card .date{font-size:13.5px;font-weight:800;color:var(--text-sub);}
+.weather-card .place{font-size:12px;color:var(--text-muted);margin-bottom:4px;}
+.weather-card .icon{font-size:28px;margin-bottom:6px;}
+.weather-card .high{font-size:18px;font-weight:800;color:var(--sunset);}
+.weather-card.kr .high{color:#3D6CB3;}
+.weather-card .low{font-size:14px;color:var(--text-muted);}
+
+/* prep */
+.prep-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.prep-card{background:#fff;border:1px solid var(--border);border-radius:16px;padding:16px;box-shadow:var(--shadow);}
+.prep-card.hot{border:1.5px solid var(--sea);background:linear-gradient(160deg,var(--sea-bg),#fff 60%);}
+.prep-card .icon{font-size:28px;margin-bottom:4px;}
+.prep-card .title{font-weight:800;font-size:16px;color:var(--fairway-dark);margin-bottom:6px;}
+.prep-card ul{padding-left:17px;font-size:15px;color:var(--text-sub);line-height:1.75;}
+
+/* checklist */
+.check-list{display:grid;gap:10px;}
+.check-item{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid var(--border);border-radius:16px;padding:14px 16px;box-shadow:var(--shadow);}
+.check-item .ci{width:38px;height:38px;border-radius:12px;background:var(--fairway-bg);display:flex;align-items:center;justify-content:center;font-size:20px;flex-shrink:0;}
+.check-item.warn .ci{background:var(--coral-bg);}
+.check-item .ct{font-weight:800;font-size:16px;color:var(--fairway-dark);}
+.check-item.warn .ct{color:var(--coral);}
+.check-item .cd{font-size:15px;color:var(--text-sub);line-height:1.65;}
+
+/* tips */
+.tip-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.tip-card{background:#fff;border-radius:16px;padding:16px;box-shadow:var(--shadow);border:1px solid var(--border);border-left:5px solid var(--sunset);}
+.tip-card .tt{font-weight:800;font-size:16px;color:var(--text-main);margin-bottom:4px;}
+.tip-card .td{font-size:14.5px;color:var(--text-sub);line-height:1.65;}
+
+/* footer */
+.footer{width:100%;background:#1E070C;padding:34px 20px;}
+.footer-inner{max-width:var(--max-w);margin:0 auto;text-align:center;}
+.footer-agent{color:#fff;font-size:17px;font-weight:800;margin-bottom:6px;}
+.footer-sub{color:rgba(255,255,255,0.65);font-size:15px;margin-bottom:18px;}
+.footer-btns{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;}
+.footer-btn{padding:11px 20px;border-radius:12px;font-weight:800;font-size:15.5px;transition:transform .15s ease-out;}
+.footer-btn:active{transform:scale(0.97);}
+.footer-btn.tel{background:var(--sunset);color:#fff;}
+.footer-btn.kakao{background:#FEE500;color:#391B1B;}
+
+@media (max-width:600px){
+  .weather-row{grid-template-columns:repeat(3,minmax(0,1fr));}
+  .ap-steps{grid-template-columns:1fr;}
+  .ap-step{display:flex;align-items:center;gap:12px;text-align:left;}
+  .ap-step .ai{margin:0;}
+}
+@media (max-width:480px){
+  body{font-size:17px;}
+  .container{padding-left:14px;padding-right:14px;}
+  .header-title{font-size:25px;}
+  .header-inner{padding:38px 18px 32px;}
+  .trip-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .round-grid,.prep-grid,.tip-grid,.cost-grid{grid-template-columns:1fr;}
+  .data-grid{grid-template-columns:1fr;}
+  .data-card{display:grid;grid-template-columns:40px 1fr;text-align:left;column-gap:10px;align-items:center;}
+  .data-card .di{grid-row:span 3;}
+  .data-card .ddesc{margin-top:2px;}
+  .hotel-facts{grid-template-columns:repeat(3,minmax(0,1fr));}
+  .flight-route .airport .code{font-size:25px;}
+  .agent-info{display:none;}
+  .top-bar-inner{justify-content:center;}
+  .pack-tip{grid-template-columns:1fr;gap:4px;}
+}
+@media (max-width:400px){
+  .baggage-grid,.no-ex{grid-template-columns:1fr;}
+  .form-row{grid-template-columns:1fr;}
+  .form-row .fk{padding-bottom:4px;}
+  .visa-manual-grid{grid-template-columns:1fr;}
+}
+.flight-route .mid .dur{white-space:nowrap;}
+@media (max-width:480px){
+  .flight-route .mid .dur{font-size:12px;}
+  .header-inner::after{display:none;}
+  .calc-row{flex-direction:column;align-items:flex-start;gap:2px;}
+  .calc-row .cvv{text-align:left;}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;}}
+.slip-card{border:2.5px solid var(--coral);border-radius:20px;background:linear-gradient(160deg,#FFF5F4,#fff 60%);padding:20px;box-shadow:0 10px 26px rgba(193,68,60,0.16);}
+.slip-card .sh{display:flex;align-items:center;gap:12px;margin-bottom:10px;}
+.slip-card .sh .si{width:52px;height:52px;border-radius:16px;background:var(--coral);display:flex;align-items:center;justify-content:center;font-size:28px;flex-shrink:0;}
+.slip-card .st{font-size:19px;font-weight:800;color:var(--coral);line-height:1.35;}
+.slip-card p{font-size:16px;line-height:1.75;}
+.slip-card p+p{margin-top:8px;}
+.day4{border:2px solid var(--sunset);border-radius:20px;background:#fff;box-shadow:var(--shadow);overflow:hidden;margin-top:14px;}
+.day4 .dh{background:linear-gradient(120deg,#9C4F1E,var(--sunset));color:#fff;padding:11px 18px;font-weight:800;font-size:15.5px;}
+.tl{padding:16px 18px;display:grid;gap:0;}
+.tl-item{display:grid;grid-template-columns:64px 26px minmax(0,1fr);align-items:start;}
+.tl-time{font-size:19px;font-weight:800;color:var(--sunset);padding-top:2px;}
+.tl-dot{position:relative;height:100%;}
+.tl-dot::before{content:"";position:absolute;left:11px;top:8px;width:12px;height:12px;border-radius:50%;background:var(--sunset);}
+.tl-dot::after{content:"";position:absolute;left:16px;top:24px;bottom:-4px;width:2px;background:#F1D3BE;}
+.tl-item:last-child .tl-dot::after{display:none;}
+.tl-body{padding:0 0 14px 8px;}
+.tl-body .tt{font-weight:800;font-size:16px;color:var(--text-main);}
+.tl-body .td{font-size:14.5px;color:var(--text-sub);line-height:1.6;}
+.vjw-box{border:1.5px solid var(--fairway-dark);border-radius:20px;background:#fff;padding:20px;box-shadow:var(--shadow);}
+.vjw-box .vtitle{font-weight:800;font-size:18px;color:var(--fairway-dark);margin-bottom:6px;}
+.vjw-flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:14px 0;}
+.vjw-flow div{background:var(--fairway-bg);border-radius:14px;padding:12px 6px;text-align:center;font-size:13.5px;font-weight:700;color:var(--fairway-dark);line-height:1.4;}
+.vjw-flow div b{display:block;font-size:24px;}
+@media (max-width:480px){.vjw-flow{grid-template-columns:1fr;}.tl-item{grid-template-columns:56px 24px minmax(0,1fr);}}
+.gate-map{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;align-items:center;gap:6px;background:#fff;border:1px solid var(--border);border-radius:18px;padding:18px 12px;box-shadow:var(--shadow);text-align:center;}
+.gate-map .gm{font-size:28px;}
+.gate-map .gl{font-size:14px;font-weight:800;color:var(--fairway-dark);line-height:1.35;}
+.gate-map .gs{font-size:12.5px;color:var(--text-muted);}
+.gate-map .ar{font-size:20px;color:var(--fairway);font-weight:800;}
+.picket{display:block;margin-top:14px;background:#fff;border:3px solid var(--fairway-dark);border-radius:14px;padding:16px;text-align:center;font-size:22px;font-weight:800;color:var(--fairway-dark);box-shadow:0 8px 20px rgba(74,15,24,0.15);letter-spacing:-0.3px;}
+.picket small{display:block;font-size:13px;color:var(--text-muted);font-weight:700;margin-bottom:4px;letter-spacing:1px;}
+.team-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.team-card{background:#fff;border-radius:18px;overflow:hidden;border:1px solid var(--border);box-shadow:var(--shadow);}
+.team-card .th{padding:11px 16px;color:#fff;font-weight:800;font-size:15.5px;background:linear-gradient(120deg,var(--fairway),#E0607A);}
+.team-card.b .th{background:linear-gradient(120deg,#9C4F1E,var(--sunset));}
+.team-card .tb{padding:14px 16px;font-size:15px;color:var(--text-sub);line-height:1.7;}
+.team-card .tb b{color:var(--text-main);}
+.itin-btn{display:flex;align-items:center;justify-content:space-between;gap:12px;background:linear-gradient(120deg,var(--fairway-dark),var(--fairway));color:#fff;border-radius:16px;padding:18px;box-shadow:var(--shadow);font-weight:800;font-size:17px;}
+.itin-btn small{display:block;font-size:13.5px;font-weight:500;opacity:.85;margin-top:2px;}
+@media (max-width:480px){.gate-map{grid-template-columns:1fr;}.gate-map .ar{transform:rotate(90deg);}.team-grid{grid-template-columns:1fr;}.picket{font-size:19px;}}
+
+/* 핵심 요약 카드 */
+.must-card{background:#fff;border:2px solid var(--fairway);border-radius:20px;padding:20px 18px 14px;box-shadow:var(--shadow);margin:22px 0 8px;}
+.must-card .mt{font-size:19px;font-weight:800;color:var(--fairway-dark);margin-bottom:4px;}
+.must-card .ms{font-size:13.5px;color:var(--text-muted);margin-bottom:12px;}
+.must-row{display:flex;gap:12px;align-items:flex-start;padding:11px 0;border-top:1px dashed var(--border);}
+.must-row .mi{font-size:24px;line-height:1;flex:0 0 30px;text-align:center;margin-top:2px;}
+.must-row .mx{font-size:15.5px;line-height:1.55;color:var(--text-main);}
+.must-row .mx b{color:var(--coral);}
+/* 접는 항목 */
+details.fold{background:#fff;border:1px solid var(--border);border-radius:18px;box-shadow:var(--shadow);padding:0 16px;margin-top:14px;}
+details.fold > summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:16px 0;}
+details.fold > summary::-webkit-details-marker{display:none;}
+details.fold > summary .section-head{margin:0;}
+details.fold > summary .fh{font-size:12.5px;color:var(--text-muted);white-space:nowrap;}
+details.fold > summary .fh::after{content:" ▾";}
+details.fold[open] > summary .fh::after{content:" ▴";}
+details.fold[open] > summary{border-bottom:1px dashed var(--border);margin-bottom:6px;}
+details.fold > .fold-body{padding-bottom:16px;}
+.fold-label{font-size:14px;font-weight:800;color:var(--text-sub);margin:30px 0 4px;}
+
+/* ===== PC 화면 (넓은 화면) ===== */
+@media (min-width:900px){
+  :root{--max-w:1080px;}
+  body{font-size:16.5px;}
+  .header-inner{padding:64px 40px 54px;}
+  .header-title{font-size:42px;}
+  .header-subtitle{font-size:18px;}
+  .container{padding:44px 28px 80px;}
+  .section{margin-bottom:46px;}
+  .section-title{font-size:24px;}
+  .must-card{padding:26px 30px 18px;}
+  .must-card .mt{font-size:22px;}
+  .must-card{display:grid;grid-template-columns:1fr 1fr;column-gap:34px;}
+  .must-card .mt,.must-card .ms{grid-column:1/-1;}
+  .must-row .mx{font-size:16px;}
+  .section:has(> .flight-card){display:grid;grid-template-columns:1fr 1fr;column-gap:16px;align-items:start;}
+  .section:has(> .flight-card) > *:not(.flight-card){grid-column:1/-1;}
+  .check-list{grid-template-columns:1fr 1fr;}
+  .cost-grid{grid-template-columns:repeat(auto-fit,minmax(240px,1fr));}
+  .prep-grid{grid-template-columns:repeat(4,minmax(0,1fr));}
+  .data-grid{grid-template-columns:repeat(3,minmax(0,1fr));}
+  .hotel-card .hotel-body{padding:26px 30px;}
+  details.fold{padding:0 26px;}
+  .fold-group{display:grid;grid-template-columns:1fr 1fr;gap:0 18px;align-items:start;}
+  .fold-group details.fold[open]{grid-column:1/-1;}
+  img[alt]{max-height:280px;object-fit:cover;}
+}
+
+</style>
+</head>
+<body>
+
+<div class="top-bar"><div class="top-bar-inner">
+  <div class="agent-info">담당 <b>이경진 실장</b> · 모두투어 투어콕</div>
+  <div class="top-btns">
+    <a class="top-btn" href="tel:1544-5714">📞 전화상담</a>
+    <a class="top-btn kakao" href="http://pf.kakao.com/_xhxfxlKd/chat" target="_blank" rel="noopener">💬 카카오톡</a>
+  </div>
+</div></div>
+
+<header class="header"><div class="header-inner">
+  <div class="header-tag">TRAVEL CONFIRMATION</div>
+  <div class="header-title">캐나다 여행 확정서</div>
+  <div class="header-subtitle">옐로나이프 오로라 · 캐나다 로키 6박 8일</div>
+  <div class="header-names">이엔님</div><br>
+  <a class="header-cta" href="https://www.modetour.com/package/111169615?MLoc=99&amp;Pnum=111169615&amp;ANO=1772510&amp;sno=C2181215&amp;thru=crs" target="_blank" rel="noopener">🔗 여행 일정표 확인하기</a>
+</div></header>
+
+<div class="trip-band"><div class="trip-grid">
+  <div class="trip-item"><div class="ti">🛫</div><div class="label">출발일</div><div class="value">12.25(금)</div></div>
+  <div class="trip-item"><div class="ti">🛬</div><div class="label">귀국일</div><div class="value">1.1(금)</div></div>
+  <div class="trip-item"><div class="ti">🗓️</div><div class="label">일정</div><div class="value">6박 8일</div></div>
+  <div class="trip-item"><div class="ti">🌌</div><div class="label">오로라</div><div class="value">3회</div></div>
+</div></div>
+
+<main class="container">
+<div class="must-card">
+  <div class="mt">✅ 이것만 꼭 확인해 주세요</div>
+  <div class="ms">자세한 내용은 아래 항목에서 확인하실 수 있어요</div>
+  <div class="must-row"><div class="mi">⏰</div><div class="mx">12/25(금) <b>오후 3시 55분까지</b> 인천공항 <b>1터미널 에어캐나다 카운터</b>에서 직접 체크인 (공항 미팅 없음)</div></div>
+  <div class="must-row"><div class="mi">🛂</div><div class="mx">캐나다 <b>eTA '승인 완료'</b> 다시 확인 · <b>밴쿠버에서 입국심사</b> 후 옐로나이프행으로 갈아타기 (환승 약 2시간)</div></div>
+  <div class="must-row"><div class="mi">🧥</div><div class="mx">방한복 대여용 <b>키·허리·발 사이즈</b>를 담당자에게 보내셨는지 확인 (출발 3일 전까지 필수)</div></div>
+  <div class="must-row"><div class="mi">🍽️</div><div class="mx"><b>옐로나이프 3박은 식사가 모두 불포함</b>이에요 · 신용카드 준비</div></div>
+  <div class="must-row"><div class="mi">💵</div><div class="mx">캐나다달러 현금 <b>1인 CAD 128</b> (캘거리에서 가이드에게) · 옐로나이프→캘거리 <b>위탁수하물 비용</b>은 공항에서 따로 결제</div></div>
+  <div class="must-row"><div class="mi">🎁</div><div class="mx">인천 체크인 때 <b>밴쿠버 공항 라운지 쿠폰</b> 받기 · 가는 비행기 <b>기내 와이파이 쿠폰</b> 아래 6번 참고</div></div>
+</div>
+
+<section class="section">
+  <div class="section-head"><div class="section-num">1</div><div class="section-title">상품 안내</div></div>
+  <a class="itin-btn" href="https://www.modetour.com/package/111169615?MLoc=99&amp;Pnum=111169615&amp;ANO=1772510&amp;sno=C2181215&amp;thru=crs" target="_blank" rel="noopener">
+    <div>🗓️ 모두투어 여행 일정표 보기<small>[출발확정] 캐나다 로키 옐로나이프 8일</small></div><span>↗</span>
+  </a>
+  <div class="chip-row">
+    <span class="chip">🌌 오로라 3회</span>
+    <span class="chip">🐕 개썰매 체험</span>
+    <span class="chip">🏔️ 밴프 2박 · 설퍼산 곤돌라</span>
+    <span class="chip sun">🫧 미네완카 호수 아이스버블</span>
+  </div>
+  <div class="alert alert-fairway"><span class="ai">✔️</span><div><p>앞의 3박은 <b>옐로나이프에서 오로라와 개썰매</b>, 뒤의 3박은 <b>캐나다 로키(밴프·레이크 루이스)</b>를 여행하는 일정입니다.</p><p>옐로나이프는 현지 투어 업체(영어 진행), 캘거리부터는 <b>한국인 가이드</b>와 함께합니다. 로키 일정 중 <b>쇼핑센터 1회</b> 방문이 있으며, 구매는 자유입니다.</p></div></div>
+</section>
+
+<section class="section">
+  <div class="section-head"><div class="section-num">2</div><div class="section-title">인천공항 체크인 · 항공편</div></div>
+  <div class="alert alert-coral" style="margin-top:0;margin-bottom:14px">
+    <span class="ai">⏰</span>
+    <div><span class="at">공항 미팅이 없습니다 · 출발 3시간 전까지 도착</span>12/25(금) 18:55 출발이라 <b>오후 3시 55분까지</b> <b>인천공항 1터미널 에어캐나다 카운터</b>로 오셔서 여권을 보여주고 직접 체크인하시면 됩니다.</div>
+  </div>
+  <div class="flight-card">
+    <div class="flight-header"><span>🛫 가는 날 · 에어캐나다</span><span class="code">AC064 → AC254</span></div>
+    <div class="flight-body">
+      <div class="flight-route">
+        <div class="airport"><div class="code">ICN</div><div class="city">인천 1터미널</div><div class="time">12.25(금) 18:55</div></div>
+        <div class="mid"><div class="dur">밴쿠버 경유</div><div class="line"></div><div class="dur">환승 약 2시간</div></div>
+        <div class="airport"><div class="code">YZF</div><div class="city">옐로나이프</div><div class="time">12.25(금) 17:24</div></div>
+      </div>
+      <div class="flight-badges"><span class="badge">밴쿠버 도착 12:45</span><span class="badge">밴쿠버 출발 14:50</span><span class="badge">🍽️ 국제선 기내식 무료</span></div>
+    </div>
+  </div>
+  <div class="flight-card">
+    <div class="flight-header"><span>🛬 오는 날 · 에어캐나다</span><span class="code">AC205 → AC063</span></div>
+    <div class="flight-body">
+      <div class="flight-route">
+        <div class="airport"><div class="code">YYC</div><div class="city">캘거리</div><div class="time">12.31(목) 09:00</div></div>
+        <div class="mid"><div class="dur">밴쿠버 경유</div><div class="line"></div><div class="dur">환승 약 3시간 30분</div></div>
+        <div class="airport"><div class="code">ICN</div><div class="city">인천</div><div class="time">1.1(금) 17:10</div></div>
+      </div>
+      <div class="flight-badges"><span class="badge">밴쿠버 도착 09:47</span><span class="badge">밴쿠버 출발 13:20</span><span class="badge">🍽️ 국제선 기내식 무료</span></div>
+    </div>
+  </div>
+  <div class="alert alert-coral"><span class="ai">🔁</span><div><p><b>캐나다 입국심사는 밴쿠버에서</b> 받습니다. 입국심사와 세관을 마친 뒤 옐로나이프행(국내선)으로 갈아타는데, 환승 시간이 <b>약 2시간</b>이라 여유가 많지 않아요. 내리시면 바로 <b>"Connections(환승)"</b> 표지판을 따라 이동해 주세요.</p><p>밴쿠버에서 <b>짐을 한 번 찾았다가 다시 맡겨야 할 수 있으니</b>, 인천 체크인 때 직원에게 "옐로나이프까지 짐이 가는지" 꼭 물어봐 주세요.</p></div></div>
+  <div class="alert alert-gold"><span class="ai">✈️</span><div><p><b>12/28(월) 옐로나이프 → 캘거리</b>는 국내선(웨스트젯 WS684 예정, 14:25 출발 → 16:40 도착)으로 이동합니다. 이 구간은 <b>위탁수하물 비용이 포함되어 있지 않아</b> 공항 체크인 때 직접 결제하셔야 해요(1개당 약 CAD 30~60, 카드 결제).</p><p>국내선 편명과 시간은 좌석 사정에 따라 바뀔 수 있습니다.</p></div></div>
+  <div class="alert alert-sea"><span class="ai">🕐</span><div><p>옐로나이프·캘거리·밴프는 한국보다 <b>16시간 느리고</b>, 밴쿠버는 <b>17시간 느립니다</b>. 그래서 12/25 저녁에 출발해도 같은 날 저녁에 옐로나이프에 도착해요.</p></div></div>
+  <div class="baggage-grid" style="margin-top:14px">
+    <div class="baggage-card"><div class="icon">🧳</div><div class="title">무료 위탁수하물 (국제선)</div><div class="amount">1개 · 23kg</div><div class="desc">세 변 합 158cm 이내</div></div>
+    <div class="baggage-card"><div class="icon">👜</div><div class="title">허용 기내수하물</div><div class="amount">1개 · 10kg</div><div class="desc">세 변 합 118cm 이내 (바퀴·손잡이 포함)</div></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-head"><div class="section-num">3</div><div class="section-title">옐로나이프 도착 · 오로라 일정</div></div>
+  <div class="spa-card" style="border-color:var(--fairway);background:linear-gradient(120deg,var(--fairway-bg),#fff);margin-top:0">
+    <div class="si">🪧</div>
+    <div><div class="stt" style="color:var(--fairway-dark)">12/25(금) 17:24 도착 · 내 이름이 적힌 웰컴사인</div><div class="sd">옐로나이프 공항에 내리시면 <b>"AURORA DREAM"</b> 직원이 <b>이엔님 이름이 적힌 오로라 웰컴사인</b>을 들고 기다립니다.</div></div>
+  </div>
+  <div class="check-list" style="margin-top:14px">
+    <div class="check-item"><div class="ci">1</div><div><div class="ct">12/25(금) 밤 · 오로라 헌팅</div><div class="cd">버스를 타고 오로라가 잘 보이는 곳을 찾아다니며 약 2~3시간 관람</div></div></div>
+    <div class="check-item"><div class="ci">2</div><div><div class="ct">12/26(토) · 시내관광 + 개썰매 체험 · 밤 오로라 헌팅</div><div class="cd">호텔 로비에서 픽업 · 밤 10시 이후 오로라 관람 출발</div></div></div>
+    <div class="check-item"><div class="ci">3</div><div><div class="ct">12/27(일) · 자유일정 · 밤 오로라 뷰잉</div><div class="cd">캐빈과 원주민 천막(티피)에서 따뜻하게 기다리며 관람 · 시내투어는 2일차 또는 3일차에 진행</div></div></div>
+    <div class="check-item"><div class="ci">4</div><div><div class="ct">12/28(월) · 오전 자유 → 캘거리로 이동</div><div class="cd">방한복은 마지막 날 공항이나 호텔에서 반납</div></div></div>
+  </div>
+  <div class="alert alert-gold"><span class="ai">🧥</span><div><p><b>방한복·방한화(캐나다구스)는 무료 대여</b>예요. 미리 보내주신 사이즈로 준비되며, <b>현지에서 바꾸면 추가 요금</b>이 있습니다. 색상과 디자인은 고를 수 없어요.</p></div></div>
+  <div class="alert alert-sea"><span class="ai">🗣️</span><div><p>옐로나이프 투어는 <b>현지 가이드가 영어로</b> 진행합니다. 픽업 장소는 모두 <b>호텔 로비</b>이고, 15분 정도 늦어질 수 있으니 로비에서 기다려 주세요. <b>15분 넘게 차가 안 오면</b> 아래 번호로 연락하시면 됩니다.</p></div></div>
+  <div class="check-list">
+    <div class="check-item warn"><div class="ci">🌌</div><div><div class="ct">오로라 헌팅·뷰잉·시내투어 · AURORA DREAM</div><div class="cd"><a href="tel:+18674443888"><b>+1-867-444-3888</b></a> · 공항 픽업 때 탔던 AURORA DREAM 버스</div></div></div>
+    <div class="check-item warn"><div class="ci">🐕</div><div><div class="ct">개썰매 투어 · BECK'S KENNEL</div><div class="cd"><a href="tel:+18674466323"><b>+1-867-446-6323</b></a> · 차에 BECK'S KENNEL이라고 적힌 버스</div></div></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-head"><div class="section-num">4</div><div class="section-title">캐나다 로키 가이드 &amp; 연락처</div></div>
+  <div class="check-list" style="margin-top:0">
+    <div class="check-item"><div class="ci">🏔️</div><div><div class="ct">12/28 캘거리 도착 ~ 12/31 공항 · 오수영 부장</div><div class="cd"><a href="tel:+14034777065"><b>+1-403-477-7065</b></a> · 캘거리 공항 도착 후 미팅</div></div></div>
+  </div>
+  <div class="alert alert-sea"><span class="ai">📱</span><div>한국 휴대폰으로 위 번호(+1)를 누르시면 바로 연결됩니다. 로키 산속은 전화가 잘 안 터지는 곳이 많으니 번호를 미리 저장해 두세요.</div></div>
+</section>
+
+<section class="section">
+  <div class="section-head"><div class="section-num">5</div><div class="section-title">날짜별 투숙 호텔</div></div>
+  <div class="check-list" style="margin-top:0">
+    <div class="check-item"><div class="ci">1</div><div><div class="ct">12/25 ~ 12/27 (3박) · 퀄리티 인 앤 스위트 옐로나이프</div><div class="cd">Quality Inn &amp; Suites Yellowknife</div></div></div>
+    <div class="check-item"><div class="ci">2</div><div><div class="ct">12/28 ~ 12/29 (2박) · 밴프 레드 카펫 인 (밴프 시내)</div><div class="cd">Banff Red Carpet Inn</div></div></div>
+    <div class="check-item"><div class="ci">3</div><div><div class="ct">12/30 (1박) · 더블트리 바이 힐튼 캘거리 노스</div><div class="cd">DoubleTree by Hilton Calgary North</div></div></div>
+  </div>
+  <div class="alert alert-gold"><span class="ai">📄</span><div><p>따로 보내드린 <b>옐로나이프 호텔 예약확인서</b>를 휴대폰에 저장해 두시고, <b>체크인할 때 보여주세요.</b></p><p>입국심사에서 숙소를 물으면 첫 호텔 <b>Quality Inn &amp; Suites Yellowknife</b>를 말씀하시면 됩니다.</p></div></div>
+</section>
+
+<section class="section">
+  <div class="section-head"><div class="section-num">6</div><div class="section-title">라운지 · 기내 와이파이 쿠폰</div></div>
+  <div class="check-list" style="margin-top:0">
+    <div class="check-item"><div class="ci">🛋️</div><div><div class="ct">밴쿠버 공항 라운지 쿠폰 (돌아오는 길)</div><div class="cd"><b>인천공항 체크인할 때</b> 항공사에서 전달해 드립니다. 12/31 밴쿠버 환승(약 3시간 30분) 때 사용하세요.</div></div></div>
+    <div class="check-item"><div class="ci">📶</div><div><div class="ct">기내 와이파이 쿠폰 (인천 → 밴쿠버 1회)</div><div class="cd">쿠폰번호 <b style="font-size:17px;letter-spacing:.5px;user-select:all">6fuq3vw1grs7ca</b><br>사용 방법은 따로 보내드린 안내문(PDF)을 참고해 주세요.</div></div></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-head"><div class="section-num">7</div><div class="section-title">출발 전 꼭 확인! 캐나다 eTA</div></div>
+  <div class="slip-card" style="margin-top:0">
+    <div class="sh"><div class="si">🛂</div><div class="st">eTA '승인 완료'인지 다시 한번 확인해 주세요</div></div>
+    <p>캐나다는 비행기로 입국하거나 환승할 때 <b>전자여행허가(eTA)</b>가 꼭 있어야 합니다. <b>신청만 하고 승인이 안 된 상태로는 비행기를 탈 수 없습니다.</b></p>
+    <p>승인 메일에서 <b>'승인(Approved)'</b> 상태인지, <b>여권번호가 가져가실 여권과 똑같은지</b> 확인해 주세요. 여권을 새로 만드셨다면 eTA도 다시 신청해야 합니다.</p>
+    <a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/eta.html" target="_blank" rel="noopener" style="display:inline-block;margin-top:8px;color:var(--coral);font-weight:800;text-decoration:underline">캐나다 eTA 공식 사이트 ↗</a>
+  </div>
+  <div class="alert alert-gold"><span class="ai">📋</span><div>입국심사 때 <b>왕복 항공권, 일정표, 호텔 이름과 주소, 현지 연락처</b>를 물어볼 수 있으니 휴대폰에 저장해 두세요. 최종 입국 여부는 입국심사관이 결정하며, eTA가 있어도 입국이 보장되지는 않습니다.</div></div>
+</section>
+
+<div class="fold-label">📂 더 알아두면 좋은 내용 (눌러서 펼쳐보세요)</div>
+<div class="fold-group">
+
+<details class="fold">
+  <summary><div class="section-head"><div class="section-num">8</div><div class="section-title">불포함 사항 · 선택관광 · 쇼핑</div></div><span class="fh">눌러서 보기</span></summary>
+  <div class="fold-body">
+  <div class="cost-grid">
+    <div class="cost-card" style="border-top-color:var(--coral)"><div class="ci">💵</div><div class="ct">가이드·기사 경비</div><div class="cv">1인 CAD 128</div><div class="cd">캘거리 도착 후 캐나다달러로 가이드에게 지불</div></div>
+    <div class="cost-card"><div class="ci">🍴</div><div class="ct">옐로나이프 식사</div><div class="cv">전부 불포함</div><div class="cd">12/25 저녁 ~ 12/28 점심 · 로키 일정 중 일부 식사도 불포함</div></div>
+    <div class="cost-card"><div class="ci">🧳</div><div class="ct">국내선 위탁수하물</div><div class="cv">약 CAD 30~60</div><div class="cd">옐로나이프→캘거리, 1개당 · 공항에서 직접 결제</div></div>
+  </div>
+  <div class="check-list" style="margin-top:14px">
+    <div class="check-item"><div class="ci">⛸️</div><div><div class="ct">레이크 루이스 스케이팅 · CAD 60</div><div class="cd">약 2시간 · 스케이트 대여 · 안 하시면 근처 자유시간</div></div></div>
+    <div class="check-item"><div class="ci">🥾</div><div><div class="ct">스노우슈잉(눈신 신고 걷기) · CAD 25</div><div class="cd">30~40분 · 안 하시면 근처 자유시간</div></div></div>
+    <div class="check-item"><div class="ci">🛍️</div><div><div class="ct">쇼핑센터 1회 · 캔모어 건강식품점</div><div class="cd">12/30 방문 · 구매는 자유입니다</div></div></div>
+  </div>
+  <div class="alert alert-sea"><span class="ai">💬</span><div>선택관광은 원하시는 분만 하시며, 가이드는 함께 들어가지 않습니다. <b>날씨에 따라 운영이 안 될 수 있고</b>, 그럴 때는 호수 관광으로 대신합니다.</div></div>
+  </div>
+</details>
+
+<details class="fold">
+  <summary><div class="section-head"><div class="section-num">9</div><div class="section-title">캐나다 세관 · 반입 주의</div></div><span class="fh">눌러서 보기</span></summary>
+  <div class="fold-body">
+  <div class="slip-card" style="margin-top:0">
+    <div class="sh"><div class="si">🥫</div><div class="st">음식물은 모두 신고해 주세요</div></div>
+    <p><b>모든 식품</b>은 세관에 신고해야 합니다. 고기·유제품·과일·채소·씨앗, <b>고기 성분이 든 라면</b> 등은 반입이 제한되며, 신고하지 않으면 압수되고 벌금이 부과될 수 있습니다.</p>
+  </div>
+  </div>
+</details>
+
+<details class="fold">
+  <summary><div class="section-head"><div class="section-num">10</div><div class="section-title">환전 · 결제 안내</div></div><span class="fh">눌러서 보기</span></summary>
+  <div class="fold-body">
+  <div class="no-ex">
+    <div style="border:1.5px solid var(--coral);background:var(--coral-bg)"><b>💵</b><span style="color:var(--coral)">캐나다달러 1인 CAD 128</span><br><span style="font-size:13px;font-weight:600">가이드·기사 경비 (현금)</span></div>
+    <div><b>💳</b>신용카드<br><span style="font-size:13px;font-weight:600">옐로나이프 식사 · 수하물 · 선택관광</span></div>
+  </div>
+  <div class="rate-grid">
+    <div class="rate-card"><div class="rl">1 캐나다달러</div><div class="rv">약 1,000원</div></div>
+    <div class="rate-card"><div class="rl">CAD 128</div><div class="rv">약 13만원</div></div>
+    <div class="rate-card"><div class="rl">한국돈 10만원</div><div class="rv">약 CAD 100</div></div>
+  </div>
+  <div class="alert alert-sea"><span class="ai">💡</span><div><p>가이드 경비 <b>CAD 128은 캐나다달러 현금</b>으로 따로 준비해 주세요. 그 외에는 신용카드가 거의 모든 곳에서 됩니다.</p><p>옐로나이프에서 식사를 직접 하셔야 하니 <b>해외결제 되는 카드</b>를 꼭 챙겨 주세요. 식당에서는 보통 음식값의 15~18%를 팁으로 냅니다. 환율은 대략적인 참고값입니다.</p></div></div>
+  </div>
+</details>
+
+<details class="fold">
+  <summary><div class="section-head"><div class="section-num">11</div><div class="section-title">현지 데이터 통신</div></div><span class="fh">눌러서 보기</span></summary>
+  <div class="fold-body">
+  <div class="data-grid">
+    <div class="data-card"><div class="di">📡</div><div class="dtitle">통신사 로밍</div><div class="dprice">1일 약 1.2만~1.5만원</div><div class="ddesc">번호 그대로, 설정 없이 바로 사용</div></div>
+    <div class="data-card"><div class="di">💾</div><div class="dtitle">여행자 유심</div><div class="dprice">7일 약 2만~3.5만원</div><div class="ddesc">교체 중 한국 문자 수신 불가</div></div>
+    <div class="data-card"><div class="di">📶</div><div class="dtitle">이심(eSIM)</div><div class="dprice">7일 약 2만~3.5만원</div><div class="ddesc">QR로 설치, 한국 번호 유지. 지원 기종 확인</div></div>
+  </div>
+  <div class="alert alert-fairway"><span class="ai">🏔️</span><div>오로라 관측지와 로키 산속은 <b>전화·데이터가 잘 안 터지는 곳</b>이 많습니다. 비상연락처를 미리 저장해 두세요. 가격은 대략적인 시세입니다.</div></div>
+  </div>
+</details>
+
+<details class="fold">
+  <summary><div class="section-head"><div class="section-num">12</div><div class="section-title">일자별 날씨</div></div><span class="fh">눌러서 보기</span></summary>
+  <div class="fold-body">
+  <div class="weather-row" style="grid-template-columns:repeat(3,minmax(0,1fr))">
+    <div class="weather-card"><div class="date">12/25~27</div><div class="place">옐로나이프</div><div class="icon">❄️</div><div class="high">-20℃</div><div class="low">-30℃</div></div>
+    <div class="weather-card"><div class="date">12/28~29</div><div class="place">밴프</div><div class="icon">🌨️</div><div class="high">-5℃</div><div class="low">-15℃</div></div>
+    <div class="weather-card"><div class="date">12/30</div><div class="place">레이크 루이스·캘거리</div><div class="icon">❄️</div><div class="high">-4℃</div><div class="low">-15℃</div></div>
+  </div>
+  <div class="alert alert-coral"><span class="ai">🧊</span><div><p>옐로나이프 밤은 <b>영하 30℃ 안팎</b>까지 내려가는 아주 추운 날씨예요(평년 기온 기준 참고값). 오로라는 밤에 오래 밖에 있어야 하니 대여 방한복 안에 <b>내복과 두꺼운 옷</b>을 겹쳐 입으세요.</p><p>존스턴 캐년은 얼음길이라 <b>신발 아이젠이 꼭 필요</b>합니다.</p></div></div>
+  </div>
+</details>
+
+<details class="fold">
+  <summary><div class="section-head"><div class="section-num">13</div><div class="section-title">여행 준비물</div></div><span class="fh">눌러서 보기</span></summary>
+  <div class="fold-body">
+  <div class="prep-grid">
+    <div class="prep-card hot"><div class="icon">🛂</div><div class="title">서류 (필수)</div><ul><li><b>여권</b> (eTA 신청한 여권)</li><li><b>eTA 승인 메일</b> 확인·저장</li><li>옐로나이프 호텔 예약확인서 저장</li></ul></div>
+    <div class="prep-card hot"><div class="icon">🥶</div><div class="title">한겨울 대비</div><ul><li><b>내복 위아래, 두꺼운 양말</b></li><li>털모자·목도리·장갑, 핫팩 넉넉히</li><li><b>신발 아이젠</b> (존스턴 캐년)</li></ul></div>
+    <div class="prep-card"><div class="icon">💵</div><div class="title">결제</div><ul><li>캐나다달러 CAD 128 (가이드 경비)</li><li>해외결제 신용카드</li></ul></div>
+    <div class="prep-card"><div class="icon">🎒</div><div class="title">기타</div><ul><li><b>돼지코 어댑터(110V, A타입)</b></li><li>보습크림·립밤 (매우 건조)</li><li>보조배터리(기내 휴대) · 추위에 빨리 닳아요</li></ul></div>
+  </div>
+  </div>
+</details>
+</div>
+
+</main>
+
+<footer class="footer"><div class="footer-inner">
+  <div class="footer-agent">담당 이경진 실장</div>
+  <div class="footer-sub">이엔님의 즐거운 캐나다 오로라 여행을 응원합니다 🍁</div>
+  <div class="footer-btns">
+    <a class="footer-btn tel" href="tel:1544-5714">📞 1544-5714</a>
+    <a class="footer-btn kakao" href="http://pf.kakao.com/_xhxfxlKd/chat" target="_blank" rel="noopener">💬 투어콕 카카오톡 채널</a>
+  </div>
+</div></footer>
+
+</body>
+</html>
