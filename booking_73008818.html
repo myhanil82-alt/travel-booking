@@ -153,6 +153,51 @@ section.cxsec table.cancel th{background:#FBE5E6;color:#8E2229}
 .tk-box{margin:16px 24px 0;border:2px solid var(--red)!important;border-radius:14px;padding:14px 16px;font-size:15px}
 footer{margin-top:24px}
 @media(max-width:480px){section{margin:14px 16px 0;padding:16px 14px 14px}.pp-alert,.pay-alert,.fuel,.tk-box,.hero,.agent{margin-left:16px;margin-right:16px}.pp-alert,.pay-alert,.fuel,.tk-box{margin-top:14px}}
+
+/* 결제 2건 분리 */
+.split{margin:16px 24px 0;border:2px solid #C9D0D8;background:#F7F8FA;border-radius:14px;padding:16px 18px}
+.split .t{font-weight:800;font-size:17px;color:#3D4B58;margin-bottom:4px}
+.split .sub2{font-size:14px;color:var(--sub);margin-bottom:10px}
+.split .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.split .mini{background:#fff;border-radius:12px;padding:12px 14px;border:2px solid}
+.split .mini.a{border-color:var(--p)}
+.split .mini.b{border-color:#8E7CC3}
+.split .mini .no{display:inline-block;font-size:14px;font-weight:800;color:#fff;border-radius:20px;padding:2px 10px;margin-bottom:6px}
+.split .mini.a .no{background:var(--p)}
+.split .mini.b .no{background:#6A4FB5}
+.split .mini .who{font-weight:700;font-size:15px}
+.split .mini .won{font-size:21px;font-weight:800;margin-top:2px}
+.split .mini.a .won{color:var(--pd)}
+.split .mini.b .won{color:#5B3FA0}
+.split .mini .dl{font-size:14px;color:var(--red);font-weight:700;margin-top:2px}
+.pgroup{margin:16px 24px 0;border-radius:14px;padding:0 0 16px;border:2px solid;overflow:hidden;background:#fff}
+.pgroup .head{padding:12px 18px;color:#fff;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.pgroup .head b{font-size:17px}
+.pgroup .head span{font-size:14px;font-weight:700;background:rgba(255,255,255,.2);padding:3px 10px;border-radius:20px;white-space:nowrap}
+.pgroup .body{padding:14px 18px 0}
+.pgroup.a{border-color:var(--p)}
+.pgroup.a .head{background:var(--p)}
+.pgroup.b{border-color:#8E7CC3}
+.pgroup.b .head{background:#6A4FB5}
+.pgroup .rows{font-size:15px;color:var(--sub)}
+.pgroup .rows div{display:flex;justify-content:space-between;gap:10px;padding:3px 0}
+.pgroup .rows div span:last-child{white-space:nowrap;color:var(--ink);font-weight:600}
+.pgroup .line{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:10px 0;border-top:1px dashed #D5DBE1}
+.pgroup .line .k{font-weight:700;font-size:15px}
+.pgroup .line .k small{display:block;font-size:14px;color:var(--sub);font-weight:600}
+.pgroup .line .v{font-size:21px;font-weight:800;white-space:nowrap}
+.pgroup .line .v.tot{color:var(--pd);font-size:23px}
+.pgroup .line .v.ok{color:#2E8B57}
+.pgroup .line .v.due{color:var(--red)}
+.pgroup.b .line .v.tot{color:#5B3FA0}
+.pgroup .howto{margin-top:6px;background:#F7F8FA;border-radius:12px;padding:12px 14px;font-size:15px}
+.pgroup .howto .lb{display:inline-block;font-size:14px;font-weight:700;color:#fff;background:#5B6B7A;padding:2px 10px;border-radius:20px;margin:4px 0 6px}
+.pgroup .howto .num{font-size:18px;font-weight:800;color:var(--pd)}
+.pgroup.b .howto .num{color:#5B3FA0}
+.pgroup .howto ol{padding-left:18px;margin-top:4px}
+.pgroup .warn{margin-top:10px;background:#FFF5F5;border-radius:10px;padding:10px 12px;font-size:15px;color:#7a3a3e}
+.pgroup .warn b{color:var(--red)}
+@media(max-width:480px){.split,.pgroup{margin-left:16px;margin-right:16px}.split .two{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -190,63 +235,77 @@ footer{margin-top:24px}
 </div>
 
 <div class="box red tk-box">
-  <b>장운기 고객님 항공권</b>은 <b>12월 23일(수) 오후 5시까지</b> 결제가 완료되어야 발권됩니다.<br>
-  결제 방법은 아래 "장운기 고객님 항공권 결제" 칸을 확인해 주세요.
+  <b>풀억세스 객실 파이널(확정)이 내일 12월 23일(수)부터 시작</b>됩니다.<br>
+  이후 취소하시면 여행 취소료와 <b>별도로 풀억세스 2방 패널티 1,575,000원</b>이 추가로 발생합니다.
 </div>
 
-<div class="pay-alert">
-  <div class="rows" style="font-size:15px">
-    <div><span>박현우·엄가예·곽병숙 (1,029,000원 + 항공 추가 190,000원) × 3</span><span>3,657,000원</span></div>
-    <div><span>엄가림·엄근종·김지완 1,029,000원 × 3</span><span>3,087,000원</span></div>
-    <div><span>박지오 (아동, 간이침대 미사용)</span><span>943,998원</span></div>
-    <div><span>장운기 (항공권 제외 행사비)</span><span>520,000원</span></div>
-    <div><span>풀억세스 객실 546,750원 × 2방</span><span>1,093,500원</span></div>
+<div class="split">
+  <div class="t">이번 예약은 결제가 두 건으로 나뉩니다</div>
+  <div class="sub2">계좌가 서로 다르니 꼭 나눠서 결제해 주세요.</div>
+  <div class="two">
+    <div class="mini a">
+      <span class="no">결제 ①</span>
+      <div class="who">여행경비 잔금 (8명)</div>
+      <div class="won">7,701,498원</div>
+      <div class="dl">12/23(수) 오후 5시까지</div>
+    </div>
+    <div class="mini b">
+      <span class="no">결제 ②</span>
+      <div class="who">장운기 고객님 항공권</div>
+      <div class="won">899,200원</div>
+      <div class="dl">12/23(수) 오후 5시까지</div>
+    </div>
   </div>
-  <div class="amt" style="margin-top:0;margin-bottom:0"><span>총 행사비용</span><b style="color:var(--p)">9,301,498원</b></div>
-  <div class="due">
-    <div class="l"><small>예약금</small><b style="color:#2E8B57">결제 완료</b></div>
-    <div class="r" style="color:#2E8B57">1,600,000원</div>
-  </div>
-  <div class="due">
-    <div class="l"><small>남은 잔금</small><b>행사비용 잔금</b></div>
-    <div class="r">7,701,498원</div>
-  </div>
-  <p class="small" style="margin-top:6px;font-size:14px">※ 장운기 고객님 항공권 899,200원은 위 금액과 별도로 결제합니다.</p>
 </div>
 
-<div class="fuel" style="border-color:var(--red);background:#FFF7F7;color:var(--ink)">
-  <div class="t" style="color:#B3262E">장운기 고객님 항공권 결제</div>
-  <div class="due" style="display:flex;justify-content:space-between;align-items:center;padding:4px 0 8px">
-    <span style="font-weight:700">항공권 (2박 4일 일정)</span><b style="font-size:21px;color:var(--red)">899,200원</b>
+<div class="pgroup a">
+  <div class="head"><b>결제 ① 여행경비</b><span>8명</span></div>
+  <div class="body">
+    <div class="rows">
+      <div><span>박현우·엄가예·곽병숙<br>(1,029,000원 + 항공 추가 190,000원) × 3</span><span>3,657,000원</span></div>
+      <div><span>엄가림·엄근종·김지완<br>1,029,000원 × 3</span><span>3,087,000원</span></div>
+      <div><span>박지오 (아동, 간이침대 미사용)</span><span>943,998원</span></div>
+      <div><span>장운기 (항공권 제외 행사비)</span><span>520,000원</span></div>
+      <div><span>풀억세스 객실 546,750원 × 2방</span><span>1,093,500원</span></div>
+    </div>
+    <div class="line"><span class="k">총 여행경비</span><span class="v tot">9,301,498원</span></div>
+    <div class="line"><span class="k">예약금<small>결제 완료</small></span><span class="v ok">− 1,600,000원</span></div>
+    <div class="line"><span class="k">남은 잔금<small style="color:var(--red)">12월 23일(수) 오후 5시까지</small></span><span class="v due">7,701,498원</span></div>
+    <div class="howto">
+      <span class="lb">현금</span>
+      <div class="num">신한은행 562173-93-740059</div>
+      예금주 (주)모두투어네트워크 · 현금영수증 필요하시면 말씀해 주세요.<br>
+      <span class="lb">카드</span><br>
+      ① 담당자(☎ 1544-5714)에게 카드 정보를 불러주시면 결제해 드립니다.<br>
+      ② 모두투어 홈페이지·앱에서 직접 결제 (회원 로그인)
+      <ol>
+        <li>모두투어 홈페이지(www.modetour.com) 또는 앱 접속 후 <b>로그인</b></li>
+        <li><b>마이페이지 → 예약내역</b> 조회</li>
+        <li>예약번호 <b>73008818</b> 확인 후 <b>결제하기</b></li>
+        <li>결제할 금액으로 수정 후 결제</li>
+      </ol>
+    </div>
   </div>
-  결제 기한은 <b style="color:var(--red)">12월 23일(수) 오후 5시까지</b>입니다.<br>
-  <b style="color:var(--red)">본인 명의 카드 또는 현금</b>으로만 결제할 수 있습니다.<br>
-  현금은 <b style="color:var(--pd)">신한은행 562173-93-788621</b> (예금주 (주)모두투어네트워크)으로 입금해 주세요.<br>
-  카드는 담당자(☎ 1544-5714)에게 카드 정보를 알려주시면 결제해 드립니다.
 </div>
 
-
-<section class="paysec">
-  <h2>행사비용 결제 방법</h2>
-  <div class="paycard" style="margin-bottom:10px">
-    <span class="lb">현금 결제</span>
-    <div class="num">신한은행 562173-93-740059</div>
-    예금주 (주)모두투어네트워크<br>
-    <b>현금영수증 필요하시면 꼭 말씀해 주세요.</b>
+<div class="pgroup b">
+  <div class="head"><b>결제 ② 장운기 고객님 항공권</b><span>별도 결제</span></div>
+  <div class="body">
+    <div class="rows">
+      <div><span>장운기 고객님 항공권 (2박 4일 일정)</span><span>899,200원</span></div>
+    </div>
+    <div class="line"><span class="k">결제할 금액<small style="color:var(--red)">12월 23일(수) 오후 5시까지 결제해야 발권</small></span><span class="v tot">899,200원</span></div>
+    <div class="warn"><b>본인 명의 카드 또는 현금</b>으로만 결제할 수 있습니다.</div>
+    <div class="howto">
+      <span class="lb">현금</span>
+      <div class="num">신한은행 562173-93-788621</div>
+      예금주 (주)모두투어네트워크<br>
+      <b style="color:var(--red)">결제 ① 여행경비 계좌와 다른 계좌</b>입니다.<br>
+      <span class="lb">카드</span><br>
+      담당자(☎ 1544-5714)에게 카드 정보를 알려주시면 결제해 드립니다.
+    </div>
   </div>
-  <div class="paycard">
-    <span class="lb t">카드 결제</span>
-    <div class="sub" style="margin-top:2px">① 전화로 결제</div>
-    담당자(☎ 1544-5714)에게 카드 정보를 불러주시면 결제해 드립니다.
-    <div class="sub">② 모두투어 홈페이지·앱에서 직접 결제 (회원 로그인)</div>
-    <ol>
-      <li>모두투어 홈페이지(www.modetour.com) 또는 앱 접속 후 <b>로그인</b></li>
-      <li><b>마이페이지 → 예약내역</b> 조회</li>
-      <li>예약번호 <b>73008818</b> 확인 후 <b>결제하기</b></li>
-      <li>결제할 금액으로 수정 후 결제</li>
-    </ol>
-  </div>
-</section>
+</div>
 
 <section class="infosec">
   <h2>예약 정보</h2>
@@ -302,6 +361,7 @@ footer{margin-top:24px}
 <section class="cxsec">
   <h2>여행 취소 안내</h2>
   <ul class="dot" style="margin-top:12px;font-size:15px">
+    <li>풀억세스 객실 파이널(12월 23일)부터는 취소 시 여행 취소료와 별도로 <b>풀억세스 2방 패널티 1,575,000원</b>이 발생합니다.</li>
     <li>인터넷에서는 예약·결제 취소나 여행자 정보 변경이 안 됩니다.<br>꼭 담당자에게 연락해 주세요.</li>
     <li>취소는 <b>업무시간(평일 09:00~18:00, 주말·공휴일 제외)</b> 안에 접수된 건만 당일로 처리됩니다.<br>업무시간 이후 접수는 다음 영업일 접수로 봅니다.<br>취소료 날짜도 영업일 기준으로 계산됩니다.</li>
     <li><b>일요일 출발 상품</b>이라 출발 직전 금요일 업무시간이 끝난 뒤 취소하시면 <b>당일 취소로 처리</b>됩니다.</li>
