@@ -423,25 +423,36 @@ details.fold > .fold-body{padding-bottom:16px;}
 </div></div>
 
 <main class="container">
-<div class="must-card">
-  <div class="mt">✅ 이것만 꼭 확인해 주세요</div>
-  <div class="ms">자세한 내용은 아래 항목에서 확인하실 수 있어요</div>
-  <div class="must-row"><div class="mi">⏰</div><div class="mx"><b>극성수기라 공항이 아주 붐벼요</b> · 12/30(수) <b>오전 4시 55분까지</b>(출발 3시간 전) <b>인천공항 1터미널 3층 B카운터 트리니티항공</b> 도착 (공항 미팅 없음)</div></div>
-  <div class="must-row"><div class="mi">📲</div><div class="mx"><b>출발 24시간 전(12/29 오전 7시 55분)</b>부터 <b>온라인 체크인</b> 가능 · 좌석은 직접 골라 주세요 · 예약번호 <b>BN8SJL</b></div></div>
-  <div class="must-row"><div class="mi">🏨</div><div class="mx">공항에서 호텔까지 <b>직접 이동</b> · 호텔 체크인은 <b>오후 3시부터</b> · 숙박세는 <b>호텔에서 직접 결제</b></div></div>
-  <div class="must-row"><div class="mi">📱</div><div class="mx">입국 전 <b>비짓재팬웹(Visit Japan Web)</b> 등록해 두기</div></div>
-  <div class="must-row"><div class="mi">💍</div><div class="mx"><b>금 목걸이·반지 등 금제품</b>은 한국에 두고 가세요 (일본 세관 신고 대상)</div></div>
-  <div class="must-row"><div class="mi">✈️</div><div class="mx">돌아오는 날 1/1(금) <b>오전 9시 15분까지</b> 간사이공항 도착 · 면세품은 <b>짐 부치기 전에</b> 세관 확인 먼저</div></div>
+<style>
+.qk{margin:22px 0 6px}
+.qk h2{font-size:18px;font-weight:800;color:var(--navy,#1A2366);margin:0 0 12px}
+.qk-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.qk-card{background:#fff;border:1.5px solid #DCE0F2;border-radius:16px;padding:16px 14px;box-shadow:0 2px 8px rgba(26,35,102,.06)}
+.qk-card.hot{border-color:var(--coral);background:var(--coral-bg)}
+.qk-card .qi{font-size:26px;line-height:1}
+.qk-card .qt{font-size:15.5px;font-weight:800;margin-top:10px;line-height:1.35;color:#1B1F33}
+.qk-card.hot .qt{color:var(--coral)}
+.qk-card .qd{font-size:13px;color:#535A75;margin-top:6px;line-height:1.45}
+@media(min-width:900px){.qk-grid{grid-template-columns:repeat(4,1fr)}}
+</style>
+<div class="qk">
+  <h2>✅ 이것만 꼭 확인해 주세요</h2>
+  <div class="qk-grid">
+    <div class="qk-card hot"><div class="qi">⏰</div><div class="qt">12/30 새벽 5시까지<br>공항 도착 필수</div><div class="qd">인천공항 1터미널 3층 B카운터</div></div>
+    <div class="qk-card"><div class="qi">📲</div><div class="qt">온라인 체크인<br>12/29 오전 7시 55분부터</div><div class="qd">항공사 예약번호 <b>BN8SJL</b></div></div>
+    <div class="qk-card"><div class="qi">🏨</div><div class="qt">호텔 체크인<br>오후 3시</div><div class="qd">체크인할 때 숙박세 결제</div></div>
+    <div class="qk-card"><div class="qi">📱</div><div class="qt">비짓재팬웹<br>등록 진행</div><div class="qd">입력 정보는 아래 4번 참고</div></div>
+  </div>
 </div>
 
 <section class="section">
   <div class="section-head"><div class="section-num">1</div><div class="section-title">상품 안내</div></div>
   <a class="itin-btn" href="https://www.modetour.com/package/114256157?MLoc=99&amp;Pnum=114256157&amp;ANO=1772510&amp;sno=C2181215&amp;thru=crs" target="_blank" rel="noopener">
-    <div>🗓️ 모두투어 여행 일정표 보기<small>[오사카 자유3일] 코코 호텔 오사카 난바급</small></div><span>↗</span>
+    <div>🗓️ 모두투어 여행 일정표 보기<small>[오사카 자유3일] 코코 호텔 오사카 남바</small></div><span>↗</span>
   </a>
   <div class="chip-row">
     <span class="chip">✈️ 왕복 항공</span>
-    <span class="chip">🏨 코코 호텔 난바급 2박</span>
+    <span class="chip">🏨 코코 호텔 오사카 남바 2박</span>
     <span class="chip">🛏️ 트윈룸</span>
     <span class="chip sun">🗺️ 전 일정 자유</span>
   </div>
@@ -452,7 +463,7 @@ details.fold > .fold-body{padding-bottom:16px;}
   <div class="section-head"><div class="section-num">2</div><div class="section-title">인천공항 체크인 · 항공편</div></div>
   <div class="alert alert-coral" style="margin-top:0;margin-bottom:14px">
     <span class="ai">⏰</span>
-    <div><span class="at">극성수기 · 출발 3시간 전 공항 도착</span>연말연시 극성수기라 공항에 사람이 아주 많이 몰려요. 12/30(수) 07:55 출발이니 <b>오전 4시 55분까지</b> <b>인천공항 1터미널 3층 B카운터</b>로 오세요. 공항 미팅은 없고, 여권을 보여주고 직접 체크인하시면 됩니다. <b>정확한 카운터 번호는 당일 공항 전광판</b>에서 확인해 주세요.</div>
+    <div><span class="at">극성수기 · 출발 3시간 전 공항 도착</span>연말연시 극성수기라 공항에 사람이 아주 많이 몰려요. 12/30(수) 07:55 출발이니 <b>새벽 5시까지</b> <b>인천공항 1터미널 3층 B카운터</b>로 오세요. 공항 미팅은 없고, 여권을 보여주고 직접 체크인하시면 됩니다. <b>정확한 카운터 번호는 당일 공항 전광판</b>에서 확인해 주세요.</div>
   </div>
   <div class="alert alert-gold" style="margin-bottom:14px"><span class="ai">📲</span><div><span class="at">출발 24시간 전 온라인 체크인</span><b>12/29(화) 오전 7시 55분</b>부터 트리니티항공 앱이나 홈페이지에서 온라인 체크인을 하실 수 있어요. 좌석은 <b>손님께서 직접 선택</b>하시면 됩니다. 체크인을 해도 <b>부치는 짐은 공항에서 맡겨야</b> 하니 출발 3시간 전 도착은 꼭 지켜 주세요.</div></div>
   <div class="check-list" style="margin-bottom:14px">
@@ -489,17 +500,20 @@ details.fold > .fold-body{padding-bottom:16px;}
     <div class="check-item"><div class="ci">2</div><div><div class="ct">짐 보관</div><div class="cd">오전 9시 55분에 도착해서 호텔 체크인(오후 3시) 전까지 시간이 남아요. <b>호텔 프런트에 짐을 먼저 맡기고</b> 가볍게 다니시면 좋아요.</div></div></div>
     <div class="check-item"><div class="ci">3</div><div><div class="ct">호텔 체크인 · 오후 3시부터</div><div class="cd"><b>여권을 보여주시면</b> 예약 확인이 됩니다. 이때 <b>숙박세</b>를 내시면 돼요.</div></div></div>
   </div>
-  <div class="alert alert-sea"><span class="ai">🧭</span><div>길 찾기는 구글 지도에 <b>확정된 호텔 이름</b>을 검색하시면 가장 정확해요.</div></div>
+  <div class="alert alert-sea"><span class="ai">🧭</span><div>길 찾기는 구글 지도에 <b>KOKO HOTEL Osaka Namba</b>를 검색하시면 가장 정확해요. 에비스초역에서 가깝고, 난바역에서는 걸어서 15분 정도예요.</div></div>
 </section>
 
 <section class="section">
   <div class="section-head"><div class="section-num">4</div><div class="section-title">호텔 · 비짓재팬웹</div></div>
   <div class="check-list" style="margin-top:0">
-    <div class="check-item"><div class="ci">🏨</div><div><div class="ct">12/30 ~ 12/31 (2박) · 코코 호텔 오사카 난바급</div><div class="cd">트윈룸 · 체크인 오후 3시 · 식사 불포함</div></div></div>
+    <div class="check-item"><div class="ci">🏨</div><div><div class="ct">12/30 ~ 12/31 (2박) · 코코 호텔 오사카 남바</div><div class="cd"><b>KOKO HOTEL Osaka Namba</b> · 트윈룸 · 체크인 오후 3시 · 식사 불포함<br>5-chōme-8-25 Nipponbashi, Naniwa Ward, Osaka, 556-0005<br>☎ <a href="tel:+81666309860"><b>+81 6-6630-9860</b></a></div></div></div>
   </div>
   <div class="slip-card">
-    <div class="sh"><div class="si">📱</div><div class="st">비짓재팬웹(Visit Japan Web) 미리 등록</div></div>
-    <p>입국심사와 세관신고를 미리 해 두는 일본 공식 사이트예요. 여권 정보와 <b>호텔 이름·주소</b>를 넣고 등록하시면 됩니다.</p>
+    <div class="sh"><div class="si">📱</div><div class="st">비짓재팬웹(Visit Japan Web) 체류지 입력</div></div>
+    <p><b>호텔 이름</b> : KOKO HOTEL Osaka Namba</p>
+    <p><b>우편번호</b> : 5560005</p>
+    <p><b>그 외 주소</b> : 5-8-25 Nipponbashi, Naniwa-ku</p>
+    <p><b>일본 내 연락처</b> : 81666309860</p>
     <a href="https://www.vjw.digital.go.jp/" target="_blank" rel="noopener" style="display:inline-block;margin-top:8px;color:var(--coral);font-weight:800;text-decoration:underline">비짓재팬웹 바로가기 ↗</a>
   </div>
   <div class="alert alert-gold"><span class="ai">📷</span><div>등록을 마치면 나오는 <b>QR코드를 화면 캡처</b>해 두세요. 공항에서 인터넷이 안 될 때도 바로 보여줄 수 있어요.</div></div>
@@ -513,7 +527,7 @@ details.fold > .fold-body{padding-bottom:16px;}
   <summary><div class="section-head"><div class="section-num">5</div><div class="section-title">불포함 사항 · 숙박세</div></div><span class="fh">눌러서 보기</span></summary>
   <div class="fold-body">
   <div class="cost-grid">
-    <div class="cost-card" style="border-top-color:var(--coral)"><div class="ci">🏨</div><div class="ct">오사카 숙박세</div><div class="cv">1인 1박 ¥200~400</div><div class="cd">숙박 요금에 따라 달라요 · 호텔에서 직접 결제</div></div>
+    <div class="cost-card" style="border-top-color:var(--coral)"><div class="ci">🏨</div><div class="ct">오사카 숙박세</div><div class="cv">1인 1박 ¥100~300</div><div class="cd">체크인 또는 체크아웃 때 부과 · 호텔·룸타입·출발일 기준으로 달라요 · 현지에서 직접 지불 (사전 포함 불가)</div></div>
     <div class="cost-card"><div class="ci">🍜</div><div class="ct">식사</div><div class="cv">전 일정 불포함</div><div class="cd">아침·점심·저녁 모두 자유식</div></div>
     <div class="cost-card"><div class="ci">🚆</div><div class="ct">교통 · 관광</div><div class="cv">개별 부담</div><div class="cd">공항 전철, 지하철, 입장료 등</div></div>
   </div>
