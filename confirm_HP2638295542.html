@@ -213,6 +213,15 @@ details[open] summary:after{content:"▲"}
 .schbox{margin:16px 24px 0;text-align:center}
 .schbox .btn{display:block;margin-top:0;font-size:16px;padding:13px}
 .schbox p{font-size:13.5px;color:var(--sub);margin-top:8px}
+.fixed{margin:14px 24px 0;border:2.5px solid var(--t);background:var(--tl);border-radius:16px;padding:14px 16px}
+.fixed .ft{font-size:17px;font-weight:800;color:#08767B;margin-bottom:6px}
+.fixed .row{display:flex;gap:12px;padding:9px 0;border-top:1px dashed #A9E6E9}
+.fixed .ic{font-size:24px;flex:0 0 30px;text-align:center}
+.fixed small{display:block;font-size:12.5px;color:#08868B;font-weight:700}
+.fixed b{display:block;font-size:16px}
+.fixed em{font-style:normal;font-size:13px;color:var(--sub)}
+.fixed .call{display:block;text-align:center;background:var(--p);color:#fff;font-weight:800;font-size:16px;border-radius:12px;padding:12px;margin-top:8px;text-decoration:none}
+.fixed p{font-size:13.5px;color:var(--sub);margin-top:8px}
 </style>
 </head>
 <body>
@@ -220,7 +229,7 @@ details[open] summary:after{content:"▲"}
 
 <header>
   <img src="data:image/jpeg;base64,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" alt="하나투어">
-  <div class="doc">발행일 2026.12.21</div>
+  <div class="doc">발행일 2026.12.30</div>
 </header>
 
 <div class="agent">
@@ -249,7 +258,14 @@ details[open] summary:after{content:"▲"}
 
 <div class="schbox">
   <a class="btn p" href="https://www.hanatour.com/trp/pkg/CHPC0PKG0200M200?_layout=empty&inpPathCd=PPP&pkgCd=CNP1312612307C1&ptnCd=PH08554&type=A" target="_blank">🗺️ 일정표 자세히 보기 →</a>
-  <p>🏨 호텔과 가이드는 출발 2~3일 전에 정해지면 바로 알려드려요.</p>
+  </div>
+
+<div class="fixed">
+  <div class="ft">✅ 호텔 · 가이드가 확정되었어요</div>
+  <div class="row"><span class="ic">🏨</span><div><small>투숙 호텔</small><b>다이너스티 홀리 랜드 핫 스프링 호텔</b><b>풋볼 호텔</b></div></div>
+  <div class="row"><span class="ic">🙋‍♂️</span><div><small>현지 가이드</small><b>이영조 가이드님 (남)</b><em>LI YONG CHAO</em></div></div>
+  <a class="call" href="tel:+8618504339339">📞 가이드 연락처 185-0433-9339</a>
+  <p>연길 공항에 도착하시면 가이드님이 마중 나와 계세요. 한국 휴대폰으로 거실 때는 앞에 <b>+86</b>을 붙여 주세요.</p>
 </div>
 
 <section>
