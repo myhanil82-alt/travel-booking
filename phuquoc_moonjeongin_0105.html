@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>문정인 · 노영남 · 노선이님 푸꾸옥 여행 확정서</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{--p:#1F7A3A;--pd:#14532A;--pl:#EAF6EE;--t:#7EC832;--tl:#F2FAE8;--ink:#222;--sub:#666;--line:#DDE9E0;--red:#E0434B}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Pretendard,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;background:#F1F6F2;color:var(--ink);font-size:15px;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:760px;margin:0 auto;background:#fff;min-height:100vh}
+header{padding:22px 24px 0;display:flex;justify-content:space-between;align-items:center}
+header img{height:34px}
+header .doc{font-size:13px;color:var(--sub);text-align:right}
+.agent{margin:14px 24px 0;display:flex;justify-content:space-between;align-items:center;gap:10px;border:1.5px solid var(--line);border-radius:12px;padding:10px 12px 10px 16px;flex-wrap:wrap}
+.agent .who small{font-size:11px;color:var(--sub);display:block;line-height:1.2}
+.agent .who b{font-size:16px;color:var(--pd)}
+.agent .acts{display:flex;gap:6px}
+.agent a{text-decoration:none;font-weight:700;font-size:14px;padding:8px 12px;border-radius:9px;white-space:nowrap}
+.agent .tel{background:var(--p);color:#fff}
+.agent .kk{background:#FEE500;color:#191919}
+.hero{margin:14px 24px 0;border-radius:16px;background:linear-gradient(135deg,var(--p) 0%,var(--pd) 100%);color:#fff;padding:26px 24px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;right:-40px;top:-40px;width:160px;height:160px;border-radius:50%;background:var(--t);opacity:.22}
+.hero .tag{display:inline-block;background:var(--t);color:#173D08;font-weight:700;font-size:12px;padding:3px 10px;border-radius:20px;margin-bottom:10px}
+.hero h1{font-size:24px;font-weight:800;letter-spacing:-.5px}
+.hero p{font-size:14px;opacity:.9;margin-top:6px}
+.hero .code{margin-top:16px;display:flex;gap:10px;flex-wrap:wrap}
+.hero .code div{background:rgba(255,255,255,.14);border-radius:10px;padding:8px 14px}
+.hero .code small{display:block;font-size:11px;opacity:.8}
+.hero .code b{font-size:17px;letter-spacing:.5px}
+.pp-alert{margin:16px 24px 0;display:flex;gap:12px;align-items:flex-start;background:var(--tl);border:2px solid var(--t);border-radius:14px;padding:14px 16px}
+.pp-alert .ic{flex:0 0 28px;height:28px;border-radius:50%;background:var(--p);color:#fff;font-weight:800;text-align:center;line-height:28px}
+.pp-alert .t{font-weight:800;font-size:16px;color:var(--pd)}
+.pp-alert p{font-size:14px;margin-top:3px}
+.pp-alert p b{color:var(--red)}
+.pay-alert{margin:16px 24px 0;border:2px solid var(--red);background:#FFF5F5;border-radius:14px;padding:16px 18px}
+.pay-alert .amt{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px dashed #F0B4B7;padding-bottom:10px;margin-bottom:10px}
+.pay-alert .amt span{font-weight:700;color:var(--ink)}
+.pay-alert .amt b{font-size:24px;font-weight:800;color:var(--p)}
+.pay-alert .t{color:var(--red);font-weight:800;font-size:16px}
+.pay-alert .d{font-size:20px;font-weight:800;margin-top:2px}
+.pay-alert .how{margin-top:12px;border-top:1px dashed #F0B4B7;padding-top:10px;font-size:15px}
+.pay-alert .how b{color:var(--pd)}
+.pay-alert .rows{font-size:14px;color:var(--sub);margin-bottom:6px}
+.pay-alert .rows div{display:flex;justify-content:space-between;padding:2px 0}
+.pay-alert .rows .done{color:#2E8B57}
+.eta{margin:16px 24px 0;border:2px solid var(--p);border-radius:14px;padding:16px 18px}
+.eta .t{font-weight:800;font-size:16px;color:var(--pd)}
+.eta .t span{font-size:12px;background:var(--p);color:#fff;border-radius:20px;padding:2px 9px;margin-left:6px;vertical-align:2px}
+.eta ol{padding-left:18px;font-size:14px;margin-top:8px}
+.eta ol li{margin:3px 0}
+.eta .warn{margin-top:10px;background:#FFF5F5;border-radius:10px;padding:10px 12px;font-size:14px;color:#7a3a3e}
+.eta .warn b{color:var(--red)}
+.wait{margin:16px 24px 0;background:#FFF8E6;border:2px solid #F2B640;border-radius:14px;padding:14px 16px}
+.wait .t{font-weight:800;font-size:16px;color:#8A5A00}
+.wait p{font-size:14px;margin-top:4px;color:#5C4300}
+.pay-step{border:1px solid #F0B4B7;background:#fff;border-radius:10px;padding:10px 12px;margin-top:8px}
+.pay-step .r{display:flex;justify-content:space-between;align-items:baseline}
+.pay-step .lb{font-weight:800;color:var(--pd);font-size:15px}
+.pay-step .v{font-weight:800;font-size:19px;color:var(--p)}
+.pay-step .dl{font-size:13.5px;color:var(--red);font-weight:700;margin-top:2px}
+.pay-step.sub .v{font-size:16px;color:var(--ink)}
+.pay-step.sub .dl{color:var(--sub);font-weight:600}
+.pm{margin-top:12px;border-top:1px dashed #F0B4B7;padding-top:10px;font-size:14px}
+.pm div{margin-top:6px}
+.pm .k{display:inline-block;font-size:12px;font-weight:700;color:#fff;background:var(--p);border-radius:20px;padding:1px 9px;margin-right:6px}
+.pm .k.t{background:var(--t);color:#173D08}
+.todo{margin:16px 24px 0;border:2px solid var(--p);border-radius:14px;padding:14px 16px}
+.todo .t{font-weight:800;font-size:16px;color:var(--pd)}
+.todo p{font-size:14px;margin-top:4px}
+.pay-alert p{font-size:13px;color:#7a3a3e;margin-top:6px}
+section{padding:26px 24px 4px}
+h2{font-size:17px;font-weight:800;color:var(--p);display:flex;align-items:center;gap:8px;margin-bottom:12px}
+h2:before{content:"";width:4px;height:17px;background:var(--t);border-radius:2px}
+table.info{width:100%;border-collapse:collapse;font-size:14px}
+table.info th{width:96px;text-align:left;color:var(--sub);font-weight:600;padding:9px 0;vertical-align:top;border-bottom:1px solid var(--line)}
+table.info td{padding:9px 0;border-bottom:1px solid var(--line);font-weight:500}
+.pname{font-weight:700;color:var(--ink)}
+.chips{margin-top:6px;display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-size:12px;background:var(--pl);color:var(--p);padding:2px 9px;border-radius:20px;font-weight:600}
+.chip.t{background:var(--tl);color:#1F7A3A}
+.flight{border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:10px}
+.flight .hd{display:flex;justify-content:space-between;font-size:13px;color:var(--sub);margin-bottom:8px}
+.flight .hd b{color:var(--p)}
+.route{display:flex;align-items:center;gap:10px}
+.route .pt{flex:0 0 auto;text-align:center}
+.route .pt b{display:block;font-size:22px;font-weight:800}
+.route .pt span{font-size:12px;color:var(--sub)}
+.route .ln{flex:1;border-top:2px dashed #BFD8C6;position:relative;text-align:center}
+.route .ln span{position:relative;top:-12px;background:#fff;padding:0 8px;font-size:12px;color:var(--sub)}
+.box{background:var(--pl);border-radius:12px;padding:14px 16px;font-size:14px}
+.box.t{background:var(--tl)}
+.box b{color:var(--pd)}
+.meet{display:flex;gap:14px;align-items:flex-start}
+.meet .big{font-size:20px;font-weight:800;color:var(--p);white-space:nowrap}
+ul.dot{list-style:none;font-size:14px}
+ul.dot li{position:relative;padding-left:14px;margin:4px 0}
+ul.dot li:before{content:"";position:absolute;left:2px;top:10px;width:5px;height:5px;border-radius:50%;background:var(--t)}
+.day{display:flex;gap:14px;padding:12px 0;border-bottom:1px solid var(--line)}
+.day:last-child{border-bottom:0}
+.day .n{flex:0 0 58px;text-align:center;background:var(--p);color:#fff;border-radius:10px;padding:6px 0;height:fit-content}
+.day .n b{display:block;font-size:15px}
+.day .n span{font-size:11px;opacity:.85}
+.day .c{font-size:14px}
+.day .c .city{font-weight:700;color:var(--pd)}
+table.price{width:100%;border-collapse:collapse;font-size:14px}
+table.price td{padding:10px 0;border-bottom:1px solid var(--line)}
+table.price td:last-child{text-align:right;font-weight:600}
+table.price tr.dc td{color:var(--p)}
+table.price tr.total td{border-bottom:0;border-top:2px solid var(--p);font-size:17px;font-weight:800;padding-top:14px}
+table.price tr.total td:last-child{color:var(--p);font-size:21px}
+.note{font-size:12.5px;color:var(--sub);margin-top:8px}
+.paycard{border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:10px}
+.paycard .lb{display:inline-block;font-size:12px;font-weight:700;color:#fff;background:var(--p);padding:2px 10px;border-radius:20px;margin-bottom:8px}
+.paycard .lb.t{background:var(--t);color:#173D08}
+.paycard .num{font-size:22px;font-weight:800;color:var(--pd);letter-spacing:.5px}
+.paycard ol{padding-left:18px;font-size:14px;margin-top:6px}
+.paycard ol li{margin:3px 0}
+.hl{background:linear-gradient(transparent 55%,#D7F0B8 55%);font-weight:700}
+.btn{display:inline-block;text-decoration:none;font-weight:700;font-size:14px;padding:10px 16px;border-radius:10px;margin-top:10px}
+.btn.p{background:var(--p);color:#fff}
+.btn.k{background:#FEE500;color:#191919}
+.btn.o{border:1.5px solid var(--p);color:var(--p)}
+table.cancel{width:100%;border-collapse:collapse;font-size:13.5px}
+table.cancel th,table.cancel td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+table.cancel th{background:var(--pl);color:var(--pd);font-weight:700}
+table.cancel td:last-child{white-space:nowrap;font-weight:700}
+table.cancel tr.now td{background:#FFF5F5;color:var(--red)}
+table.cancel tr.now td:first-child:after{content:" ← 현재(26.12.14)";font-weight:800}
+.small{font-size:12.5px;color:var(--sub);line-height:1.65}
+footer{margin-top:28px;background:var(--pd);color:#fff;padding:26px 24px 30px;text-align:center}
+footer img{height:30px;background:#fff;padding:5px 10px;border-radius:8px}
+footer .tel{font-size:24px;font-weight:800;margin-top:12px;letter-spacing:.5px}
+footer .tel a{color:#fff;text-decoration:none}
+footer p{font-size:13px;opacity:.85;margin-top:4px}
+footer .btns{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:12px}
+footer .btn{margin-top:0}
+footer .btn.w{background:#fff;color:var(--pd)}
+@media(max-width:480px){.hero h1{font-size:21px}.route .pt b{font-size:19px}table.info th{width:80px}}
+@media print{.agent a{background:none!important;color:var(--ink)!important;padding:0 6px}body{background:#fff}.wrap{max-width:none}.btn{display:none}footer .btns{display:none}section,.flight,.paycard,.day{break-inside:avoid}}
+
+.meetbox{border:2px solid var(--p);border-radius:14px;padding:16px 18px}
+.meetbox .when small{display:block;font-size:13px;color:var(--sub)}
+.meetbox .when b{font-size:28px;font-weight:800;color:var(--p)}
+.meetbox .where{font-size:15px;margin-top:6px}
+.meetbox .where b{color:var(--pd)}
+.meetbox img{width:100%;border-radius:10px;margin-top:12px;border:1px solid var(--line)}
+.meetbox .t1{margin-top:10px;background:#FFF5F5;border-radius:10px;padding:9px 12px;font-size:14px;color:#7a3a3e}
+.meetbox .t1 b{color:var(--red)}
+.guide{margin-top:10px;background:var(--pl);border-radius:12px;padding:12px 16px}
+.guide .r,.money .r{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap}
+.guide .r span,.money .r span{font-size:13px;color:var(--sub);font-weight:600}
+.guide .r b{font-size:17px;color:var(--pd)}
+.guide p,.money p{font-size:14px;margin-top:4px}
+.notice{margin-top:10px;background:var(--pl);border-radius:12px;padding:12px 14px;font-size:14px}
+.notice b{color:var(--pd)}
+.notice.red{background:#FFF5F5;border:1.5px solid #F0B4B7}
+.notice.red b{color:var(--red)}
+.hotel{display:flex;gap:14px;padding:12px 0;border-bottom:1px solid var(--line)}
+.hotel .d{flex:0 0 58px;text-align:center;background:var(--p);color:#fff;border-radius:10px;padding:6px 0;height:fit-content}
+.hotel .d b{display:block;font-size:14px}.hotel .d span{font-size:11px;opacity:.85}
+.hotel .c .city{display:block;font-size:12.5px;color:#1F7A3A;font-weight:700}
+.hotel .c b{font-size:16px;color:var(--ink)}
+.hotel .c small{display:block;font-size:12.5px;color:var(--sub);margin-top:3px}
+.money{border:2px solid var(--t);background:var(--tl);border-radius:14px;padding:14px 16px}
+.money .r b{font-size:20px;color:var(--pd)}
+.wx{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px}
+.wx div{background:var(--tl);border-radius:12px;padding:10px 12px}
+.wx small{display:block;font-size:12px;color:#1F7A3A;font-weight:700}.wx b{font-size:14.5px}
+.check{display:flex;flex-wrap:wrap;gap:6px}
+.check span{font-size:13.5px;border:1.5px solid var(--line);border-radius:20px;padding:4px 12px}
+
+.tax{border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.tax .ba{display:flex;align-items:center;gap:10px;font-size:14px}
+.tax .ba>div{flex:1;background:var(--pl);border-radius:10px;padding:8px 10px;text-align:center}
+.tax .ba>div.ar{flex:0;background:none;font-weight:800;color:var(--p)}
+.tax .ba small{display:block;font-size:11.5px;color:var(--sub)}
+.tax .ba b{color:var(--pd)}
+.tax p{font-size:14px;margin-top:10px}
+@media(max-width:480px){.wx{grid-template-columns:1fr}.meetbox .when b{font-size:24px}}
+@media print{.hotel,.meetbox,.notice{break-inside:avoid}}
+.sch{margin:0 0 12px;display:block;text-align:center}
+.wx div{position:relative;padding-right:44px}
+.wx .wi{position:absolute;right:10px;top:50%;transform:translateY(-50%);font-size:26px}
+ul.dot li.e{padding-left:28px}
+ul.dot li.e:before{content:attr(data-e);background:none;width:auto;height:auto;top:0;left:0;font-size:16px}
+.notice.gold{border:2px solid var(--red);padding-left:52px;position:relative}
+.notice.gold .big{position:absolute;left:14px;top:12px;font-size:26px}
+
+.todo2{margin:16px 24px 0;border:2.5px solid var(--p);border-radius:16px;padding:16px 16px 8px;background:#fff}
+.todo2 .tt{font-size:19px;font-weight:800;color:var(--pd);margin-bottom:8px}
+.todo2 .it{display:flex;gap:12px;align-items:flex-start;padding:11px 0;border-top:1px solid var(--line)}
+.todo2 .ic{font-size:26px;line-height:1.1;flex:0 0 32px;text-align:center}
+.todo2 b{font-size:17px;display:block;line-height:1.4}
+.todo2 small{font-size:13.5px;color:var(--sub);display:block;margin-top:1px}
+.todo2 .it.red b{color:var(--red)}
+.flow{position:relative}
+.flow .st{display:flex;gap:12px;padding:9px 0;align-items:flex-start}
+.flow .d{flex:0 0 52px;text-align:center;background:var(--pl);color:var(--pd);font-weight:800;font-size:13px;line-height:1.3;border-radius:10px;padding:6px 0}
+.flow .st.now .d{background:var(--p);color:#fff}
+.flow b{font-size:15.5px;display:block}
+.flow small{font-size:13px;color:var(--sub)}
+details{border:1px solid var(--line);border-radius:12px;margin-bottom:8px;overflow:hidden}
+summary{list-style:none;cursor:pointer;padding:13px 16px;font-weight:700;font-size:15px;display:flex;justify-content:space-between;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"▼";font-size:11px;color:var(--p)}
+details[open] summary{background:var(--pl)}
+details[open] summary:after{content:"▲"}
+.dv{padding:12px 16px 14px;font-size:14px}
+.dv p{margin-top:8px}
+@media print{details{break-inside:avoid}details .dv{display:block}}
+.schbox{margin:16px 24px 0;text-align:center}
+.schbox .btn{display:block;margin-top:0;font-size:16px;padding:13px}
+.schbox p{font-size:13.5px;color:var(--sub);margin-top:8px}
+
+.hero.center{text-align:center}
+.hero.center .tag{display:inline-block}
+ol.steps{padding-left:22px;font-size:14px}
+ol.steps li{margin:3px 0}
+.dv .btn{display:block;text-align:center;margin-top:8px}
+.fixed{margin:14px 24px 0;border:2.5px solid var(--t);background:var(--tl);border-radius:16px;padding:14px 16px}
+.fixed .ft{font-size:17px;font-weight:800;color:#14532A;margin-bottom:6px}
+.fixed .row{display:flex;gap:12px;padding:9px 0;border-top:1px dashed #BFD8C6}
+.fixed .ic{font-size:24px;flex:0 0 30px;text-align:center}
+.fixed small{display:block;font-size:12.5px;color:#1F7A3A;font-weight:700}
+.fixed .row b{display:block;font-size:16px}
+.fixed em{font-style:normal;font-size:13px;color:var(--sub)}
+.fixed .call{display:block;text-align:center;background:var(--p);color:#fff;font-weight:800;font-size:16px;border-radius:12px;padding:12px;margin-top:8px;text-decoration:none}
+.fixed p{font-size:13.5px;color:var(--sub);margin-top:8px}
+
+.fixed .row.arr{margin-top:6px}
+.todo2 b.pnr{display:inline;font-size:inherit;color:var(--pd);letter-spacing:.5px}
+.hotelinfo{margin-top:10px;background:var(--pl);border-radius:10px;padding:10px 12px;font-size:13.5px}
+.hotelinfo b{font-size:16px;color:var(--pd)}
+.cur{background:var(--pl);border-radius:12px;padding:10px 12px;margin-bottom:8px}
+.cur .ch{font-weight:800;color:var(--pd);font-size:15px;margin-bottom:4px}
+.cur .ch span{display:block;font-weight:600;font-size:12.5px;color:var(--sub)}
+
+.hero.center h1{font-size:22px}
+.mt1{margin:16px 24px 0;border:3px solid var(--red);border-radius:18px;padding:16px;text-align:center;background:#fff}
+.mt1 .big{font-size:40px;line-height:1}
+.mt1 .when{font-size:20px;margin-top:4px}
+.mt1 .when b{font-size:26px;color:var(--red);font-weight:800}
+.mt1 .where{font-size:15px;margin-top:6px;line-height:1.55}
+.mt1 .where b{color:var(--pd)}
+.mt1 .warn{margin-top:10px;background:#FFF5F5;border-radius:10px;padding:8px 10px;font-size:13.5px;color:#7a3a3e}
+.mt1 .warn b{color:var(--red)}
+.tiles{margin:14px 24px 0;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tl{border-radius:16px;padding:14px 12px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:3px}
+.tl .e{font-size:34px;line-height:1.1}
+.tl b{font-size:15.5px;line-height:1.35;color:var(--ink)}
+.tl small{font-size:12.5px;color:var(--sub);line-height:1.4}
+.c1{background:#EEF2FF}.c2{background:#F1F5F9}.c3{background:#E9FBF3}.c4{background:#FFF8E1}.c5{background:#FFF0F4}.c6{background:#EAF6FF}
+.c7{background:#FFF0F0;border:2px solid var(--red)}.c7 b{color:var(--red)}
+.fixed .hn{font-size:19px;font-weight:800;color:var(--ink);margin-top:2px}
+.ba2{display:flex;align-items:center;gap:8px;font-size:13.5px}
+.ba2>div{flex:1;background:var(--pl);border-radius:10px;padding:8px;text-align:center}
+.ba2>div.ar{flex:0;background:none;font-weight:800;color:var(--p)}
+.ba2 small{display:block;font-size:11.5px;color:var(--sub)}
+.ba2 b{color:var(--pd)}
+</style><style>.fixed{border-color:#BFD8C6;background:var(--pl)}.fixed .row{border-top-color:#BFD8C6}.tl{word-break:keep-all;padding:14px 8px!important}.tl small{font-size:14.5px!important;font-weight:700;color:#22302A!important;line-height:1.45!important}.tl b{font-size:16.5px!important}.logo{display:inline-flex;align-items:center;gap:8px;line-height:1;white-space:nowrap;background:#fff;padding:6px 0;border-radius:10px}.logo b{font-size:24px;font-weight:900;color:var(--pd);letter-spacing:-1.5px;-webkit-text-stroke:.6px var(--pd)}.logo span{font-size:13px;font-weight:900;color:#fff;background:var(--p);letter-spacing:1px;padding:4px 7px;border-radius:6px}footer .logo{padding:8px 14px}header .brand{font-size:19px;font-weight:800;color:var(--pd);letter-spacing:-.3px}header .brand span{color:var(--p)}.fixed .row{align-items:flex-start}.fixed .row a{color:var(--pd);font-weight:800;text-decoration:none}</style>
+
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="logo"><b>모두투어</b><span>MODETOUR</span></div>
+  <div class="doc">발행일 2026.12.31</div>
+</header>
+
+<div class="agent">
+  <div class="who"><small>담당자</small><b>이경진 실장</b></div>
+  <div class="acts">
+    <a class="tel" href="tel:15445714">☎ 1544-5714</a>
+    <a class="kk" href="http://pf.kakao.com/_xhxfxlKd/chat" target="_blank">카톡 상담</a>
+  </div>
+</div>
+
+<div class="hero center">
+  <span class="tag">최종 확정서</span>
+  <h1>문정인 · 노영남 · 노선이 고객님<br>푸꾸옥 여행 최종 확정서 🏝️</h1>
+  <p>래디슨 블루 5일 · 호핑투어 · 마사지 1회<br>2027.01.05(화) 부산 출발 · ✅ 출발 확정</p>
+</div>
+
+<div class="mt1">
+  <div class="big">⏰</div>
+  <div class="when">1/5(화) <b>오전 5시 35분</b>까지</div>
+  <div class="where"><b>김해국제공항 국제선</b><br><b>비엣젯항공 카운터</b>에서 <b>개별 티켓팅</b>해 주세요<br><span style="font-size:13.5px;color:#666">공항 미팅은 없어요 · 여권 보여주고 직접 체크인</span></div>
+  <div class="warn">⚠️ 출발 <b>2시간 전</b>까지 오세요. 카운터 번호는 <b>당일 전광판</b>에서 확인해 주세요.</div>
+</div>
+
+<div class="tiles">
+  <div class="tl c1"><span class="e">✈️</span><b>가는 날 07:35 출발</b><small>비엣젯항공<br>김해 → 푸꾸옥</small></div>
+  <div class="tl c1"><span class="e">💺</span><b>좌석은 공항에서</b><small>선착순 배정<br>미리 지정할 수 없어요</small></div>
+  <div class="tl c2"><span class="e">🧳</span><b>짐 20kg</b><small>기내 가방은 7kg까지</small></div>
+  <div class="tl c2"><span class="e">🍙</span><b>기내식 없어요</b><small>공항에서 미리 드세요</small></div>
+  <div class="tl c3"><span class="e">📝</span><b>전자입국신고<br>직접 작성</b><small>입국 3일 전부터<br>1인 1QR<br>입력 정보는 아래 참고</small></div>
+  <div class="tl c3"><span class="e">📞</span><b>배병오 가이드</b><small>+84 98 534 1513<br>카톡 ID : bae1513</small></div>
+  <div class="tl c4"><span class="e">💵</span><b>가이드·기사 경비</b><small>1인 $50<br>성인·소아 동일<br>현지 지불</small></div>
+  <div class="tl c4"><span class="e">💱</span><b>환전</b><small>달러 1인 $200~300<br>베트남 동 5만원어치</small></div>
+  <div class="tl c5"><span class="e">🚤</span><b>호핑투어 포함</b><small>줄낚시 · 스노쿨링<br>마사지 1회</small></div>
+  <div class="tl c6"><span class="e">☀️</span><b>한여름 날씨</b><small>낮 31~32도<br>반팔 · 선크림 · 수영복</small></div>
+  <div class="tl c7" style="grid-column:span 2"><span class="e">🚭</span><b>전자담배 · 가열담배 ✕</b><small>기기·액상 모두 반입 금지<br>적발 시 처벌될 수 있어요</small></div>
+</div>
+
+<div class="fixed">
+  <div class="ft">🏨 투숙 호텔</div>
+  <div class="hn">래디슨 블루 리조트 푸꾸옥</div>
+  <p style="margin-top:2px">Radisson Blu Resort Phu Quoc</p>
+  <div class="row"><span class="ic">📝</span><div><small>전자입국신고 입력 정보</small><b>Radisson Blu Resort Phu Quoc</b><em>주소 : Phu Quoc Special Zone, An Giang Province<br>주/시 : An Giang Province<br>구역/코뮌 : Phu Quoc Special Zone</em></div></div>
+  <a class="call" href="https://prearrival.immigration.gov.vn/" target="_blank">📝 전자입국신고 작성하러 가기 →</a>
+  <div class="row arr"><span class="ic">🚨</span><div><small>현지 비상연락처</small><b>송지운 사원 <a href="tel:+84941743657">+84 94 174 3657</a></b></div></div>
+  <div class="row"><span class="ic">👥</span><div><small>행사 인원</small><b>8명</b></div></div>
+</div>
+
+<div class="schbox">
+  <a class="btn p" href="https://www.modetour.com/package/109576260?MLoc=99&amp;Pnum=109576260&amp;ANO=1772510&amp;sno=C2181215&amp;thru=crs" target="_blank">🗺️ 일정표 자세히 보기 →</a>
+</div>
+
+<section>
+  <h2>📖 더 궁금하시면 눌러 보세요</h2>
+
+  <details>
+    <summary>💱 환전 자세히</summary>
+    <div class="dv">
+      <div class="cur"><div class="ch">💵 미국 달러 · 1인 $200~300<span>가이드·기사 경비, 선택관광, 매너팁용</span></div>$100짜리 1~2장 · $10짜리 9장 · $1짜리 10장</div>
+      <div class="cur"><div class="ch">🪙 베트남 동 · 한국돈 5만원어치<span>간식 · 작은 가게용</span></div>나머지 개인경비는 신용카드나 트래블카드로 쓰셔도 돼요.</div>
+      <p>가이드·기사 경비는 1인 전 일정 <b>$50</b>(성인·소아 동일)이고 현지에서 내시면 돼요.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>📝 베트남 전자입국신고 작성 방법</summary>
+    <div class="dv">
+      <ol class="steps">
+        <li>오른쪽 위에서 <b>한국어</b> 선택</li>
+        <li>여권 정보 입력 (<b>발행일</b>까지)</li>
+        <li>비자 항목에서 <b>‘단방향 면제’</b> 선택</li>
+        <li>나온 <b>QR을 캡처</b>해서 입국심사 때 보여주기</li>
+      </ol>
+      <p>종이 신고서는 쓸 수 없고, 일정이 바뀌면 다시 작성해야 해요.</p>
+      <a class="btn p" href="https://prearrival.immigration.gov.vn/" target="_blank">🔗 전자입국신고 바로가기</a>
+      <a class="btn o" href="https://www.modetour.com/promotion/1319" target="_blank">📖 모두투어 작성 방법 보기</a>
+    </div>
+  </details>
+
+  <details>
+    <summary>🧳 준비물</summary>
+    <div class="dv">
+      <div class="check"><span>🛂 여권 (6개월 이상)</span><span>📱 입국신고 QR 캡처</span><span>🩱 수영복 · 선크림</span><span>💵 달러 소액권</span><span>🤿 물놀이 옷 · 아쿠아슈즈</span><span>🔋 보조배터리 (기내로)</span></div>
+    </div>
+  </details>
+</section>
+
+<footer>
+  <div class="logo"><b>모두투어</b><span>MODETOUR</span></div>
+  <p style="margin-top:8px">담당자 <b>이경진 실장</b></p>
+  <div class="tel"><a href="tel:15445714">☎ 1544-5714</a></div>
+  <p>🏝️ 즐겁고 편안한 푸꾸옥 여행 되세요</p>
+  <div class="btns">
+    <a class="btn w" href="tel:15445714">전화 상담</a>
+    <a class="btn k" href="http://pf.kakao.com/_xhxfxlKd/chat" target="_blank">카카오톡 상담</a>
+  </div>
+</footer>
+
+</div>
+</body></html>
