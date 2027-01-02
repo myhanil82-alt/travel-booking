@@ -1,4 +1,4 @@
-# 2027-01-04 주 카드뉴스: 상담실 #04 (설 연휴, 1/5 아침 단독), #05 (5/17 크루즈 취소료, 1/8 아침 단독)
+# 2027-01-04 주 카드뉴스: 상담실 #04 겨울방학(1/5), #05 설 연휴(1/7), #06 5/17 크루즈 취소료(1/9) — 모두 아침 8시 단독
 # card_01_example.py 와 같은 디자인. 실행: python3 card_week_1221.py  (작업폴더 = 이 파일 위치 기준)
 import asyncio, os, shutil
 from playwright.async_api import async_playwright
@@ -52,8 +52,38 @@ def make(series, total):
 <div class=ft><span>@knowtip_lee</span><span>{n} / {total}</span></div></body></html>"""
     return page, tip, end
 
-# ---------- #04 설 연휴 (12/24 #02 다시 쓰기, 날짜는 2027 월력요항으로 다시 확인: 2/6~2/9) ----------
+# ---------- #04 겨울방학 해외여행 (실장님 요청 2027-01-02) ----------
 page, tip, end = make("#04", 7)
+cover04w = f"""<html><head><style>{CSS}
+body{{background:#1F2A44}}
+.row{{position:absolute;left:72px;right:72px;top:170px;display:flex;gap:16px}}
+.bx{{flex:1;border-radius:28px;padding:36px 30px;height:360px}}
+.bx .a{{font-size:30px;font-weight:700}}
+.bx .b{{font-size:92px;font-weight:900;line-height:1.15;margin-top:18px}}
+.bx .c{{font-size:28px;margin-top:8px}}
+.k{{background:#2C3857;color:#C9C2B4}} .e{{background:#E2674A;color:#fff}}
+.tag{{position:absolute;left:72px;top:640px;background:#E2674A;color:#fff;font-size:30px;font-weight:700;padding:10px 24px;border-radius:40px}}
+.big{{position:absolute;left:72px;right:60px;top:730px;color:#fff;font-size:88px;font-weight:900;line-height:1.2}}
+.sub{{position:absolute;left:72px;top:1030px;color:#E9E2D4;font-size:34px;line-height:1.5}}
+.ft2{{position:absolute;bottom:52px;left:72px;color:#B9B2A4;font-size:24px}}
+</style></head><body>
+<div class=row><div class="bx k"><div class=a>어린이집·유치원</div><div class=b>일주일</div><div class=c>안팎</div></div>
+<div class="bx e"><div class=a>초등·중학생</div><div class=b>두 달</div><div class=c>넘는 곳도</div></div></div>
+<div class=tag>이실장의 여행 상담실 #04</div>
+<div class=big>겨울방학 해외여행,<br>아이 나이 따라 달라요</div>
+<div class=sub>방학 길이별로 날짜 잡는 법 5가지</div>
+<div class=ft2>여행컨설턴트 이실장 · @knowtip_lee</div></body></html>"""
+p04w = [cover04w,
+ tip(2, "01", "어린이집·유치원은<br>날짜가 먼저예요", "방학이 <b>보통 일주일 안팎</b>이라<br>그 안에 다녀와야 해요.<br>엄마 아빠 휴가랑 겹치는 날부터 정하고<br>여행지는 그다음에 고르세요.<br><br>짧은 방학엔 <b>비행 4~5시간 안쪽</b>이 편해요."),
+ tip(3, "02", "초등·중학생은<br>골라 갈 수 있어요", "방학이 길어서 <b>두 달이 넘는 학교</b>도 있어요.<br>학교마다 다르니 방학 날짜부터 확인하세요.<br><br>날짜를 골라 갈 수 있다는 게 제일 큰 장점이에요.<br>사람 몰리는 날만 피해도 요금이 달라져요."),
+ tip(4, "03", "설 연휴는<br>피할 수 있으면 피하세요", "올해 설 연휴는 <b>2월 6일(토)~9일(화)</b>.<br>이때는 온 가족이 다 움직여서<br>요금이 제일 비싸고 자리도 먼저 나가요.<br><br>방학이 긴 아이라면 <b>연휴 앞뒤 평일</b>로<br>옮겨 보세요. 같이 비교해 드릴게요."),
+ tip(5, "04", "따뜻한 곳이냐<br>눈 보는 곳이냐", "겨울엔 두 갈래예요.<br><b>물놀이하는 동남아</b>(베트남·태국·필리핀)냐,<br><b>눈 구경하는 일본</b>이냐.<br><br>아이가 어리면 이동이 짧고<br>호텔에서 쉬는 시간이 많은 일정이 좋아요."),
+ tip(6, "05", "아이 여권<br>날짜 꼭 보세요", "어린이 여권은 <b>유효기간이 5년</b>이라 금방 끝나요.<br>남은 기간이 6개월이 안 되면<br>못 들어가는 나라가 있어요.<br><br>엄마나 아빠 한 분만 데리고 가면<br>나라에 따라 서류가 더 필요할 수 있어요.<br><b>출발 전 꼭 확인</b>하세요."),
+ end("아이 나이와<br>방학 날짜만 알려 주세요", "방학 기간, 아이 나이, 인원만 말씀해 주시면<br>날짜 맞는 상품으로 골라 드려요.", "설 연휴(2/6~2/9)를 피하면 요금과 자리가 훨씬 나아요", 7),
+]
+
+# ---------- #05 설 연휴 (12/24 #02 다시 쓰기, 날짜는 2027 월력요항으로 다시 확인: 2/6~2/9) ----------
+page, tip, end = make("#05", 7)
 days = [("5", "금", ""), ("6", "토", "on"), ("7", "일", "on"), ("8", "월", "on"), ("9", "화", "on"), ("10", "수", "")]
 cal = "".join(f"<div class='d {c}'><div class=w>{w}</div><div class=n>{n}</div>{'<div class=s>설날</div>' if n=='7' else ('<div class=s>대체휴일</div>' if n=='9' else '')}</div>" for n, w, c in days)
 cover04 = f"""<html><head><style>{CSS}
@@ -71,7 +101,7 @@ body{{background:#1F2A44}}
 .ft2{{position:absolute;bottom:52px;left:72px;color:#B9B2A4;font-size:24px}}
 </style></head><body>
 <div class=mo>2027년 2월</div><div class=cal>{cal}</div>
-<div class=tag>이실장의 여행 상담실 #04</div>
+<div class=tag>이실장의 여행 상담실 #05</div>
 <div class=big>설 연휴 나흘,<br>해외 갈까 말까?</div>
 <div class=sub>연휴까지 한 달, 지금 정하면 좋은 이유 5가지</div>
 <div class=ft2>여행컨설턴트 이실장 · @knowtip_lee</div></body></html>"""
@@ -84,8 +114,8 @@ p04 = [cover04,
  end("가고 싶은 곳만<br>말씀해 주세요", "날짜, 인원, 대략의 예산만 알려 주시면<br>연휴에 맞는 일정으로 찾아 드려요.", "연휴 출발 표는 빨리 빠져요 · 날짜와 인원부터 정해 두세요", 7),
 ]
 
-# ---------- #05 5/17 부산 출발 크루즈 취소료 (실장님 자료 '크루즈 여행 취소 안내' 기준) ----------
-page, tip, end = make("#05", 7)
+# ---------- #06 5/17 부산 출발 크루즈 취소료 (실장님 자료 '크루즈 여행 취소 안내' 기준) ----------
+page, tip, end = make("#06", 7)
 cover05 = f"""<html><head><style>{CSS}
 body{{background:#1F2A44}}
 .bg{{position:absolute;inset:0;background:url(20260528_100327.jpg) 45% center/cover}}
@@ -95,7 +125,7 @@ body{{background:#1F2A44}}
 .sub{{position:absolute;left:72px;top:1140px;color:#E9E2D4;font-size:34px}}
 .ft2{{position:absolute;bottom:52px;left:72px;color:#B9B2A4;font-size:24px}}
 </style></head><body><div class=bg></div><div class=gr></div>
-<div class=tag>이실장의 여행 상담실 #05</div>
+<div class=tag>이실장의 여행 상담실 #06</div>
 <div class=big>크루즈 취소하면<br>얼마 돌려받을까?</div>
 <div class=sub>5월 17일 부산 출발 · 날짜별로 정리했어요</div>
 <div class=ft2>여행컨설턴트 이실장 · @knowtip_lee</div></body></html>"""
@@ -126,7 +156,7 @@ p05 = [cover05,
 async def main():
     async with async_playwright() as p:
         b = await p.chromium.launch(); pg = await b.new_page(viewport={'width': 1080, 'height': 1350})
-        for date, pages in (("2027-01-05", p04), ("2027-01-08", p05)):
+        for date, pages in (("2027-01-05", p04w), ("2027-01-07", p04), ("2027-01-09", p05)):
             out = f"{ROOT}/posts/{date}"; os.makedirs(out, exist_ok=True)
             for i, h in enumerate(pages, 1):
                 hp = f"{WORK}/{date}_{i}.html"; open(hp, "w").write(h)
